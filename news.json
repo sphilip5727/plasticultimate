@@ -1,7 +1,64 @@
 {
-  "updated": "2026-11-30",
-  "count": 296,
+  "updated": "2026-12-04",
+  "count": 301,
   "articles": [
+    {
+      "title": "Erstmalig Deutsche Ultimate-Meisterschaften für Mädchen",
+      "url": "https://www.frisbeesportverband.de/erstmalig-deutsche-ultimate-meisterschaften-fuer-maedchen/",
+      "summary": "Erstmalig in der Geschichte des DFV wurden Ende November 2026 Deutsche Ultimate-Meisterschaften für Mädchen ausgerichtet. Parallel dazu fanden auch die …",
+      "source": "Deutscher Frisbeesport-Verband",
+      "source_key": "dfv",
+      "region": "Germany",
+      "lang": "de",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The 2026 “Summer of Flying Disc” Reshapes Ultimate World Rankings",
+      "url": "https://wfdf.sport/2026/12/the-2026-summer-of-flying-disc-reshapes-ultimate-world-rankings/",
+      "summary": "WFDF has released the updated 2026 Ultimate World Rankings following a record-breaking Summer of Flying Disc. The United States and Canada remain at the top, while Japan climbs to third place for its highest-ever ranking since 2016. Discover the latest…",
+      "source": "WFDF",
+      "source_key": "wfdf",
+      "region": "Global",
+      "lang": "en",
+      "published": "2026-12-02",
+      "added": "2026-12-04",
+      "image": "https://wfdf.sport/wp-content/uploads/2026/12/Ultimate-Rankings-scaled.jpg"
+    },
+    {
+      "title": "December Discounts on Annual Memberships",
+      "url": "https://usaultimate.org/news/2026/12/december-discounts-on-annual-memberships/",
+      "summary": "Colorado Springs, Colo. (December 2, 2026) – USA Ultimate Annual Memberships for 2027 and beyond are now available for purchase with incentives offered for adults, college and youth athletes if purchased this month. The December-only membership specials…",
+      "source": "USA Ultimate",
+      "source_key": "usau",
+      "region": "USA",
+      "lang": "en",
+      "published": "2026-12-02",
+      "added": "2026-12-04",
+      "image": "https://usaultimate.org/wp-content/uploads/2026/12/Official-Disc2-header-1200x450.jpg"
+    },
+    {
+      "title": "最新版WFDFアルティメット世界ランキングが公開されました（日本 第3位）",
+      "url": "https://www.jfda.or.jp/2026/12/01/ultimate-world-ranking-202609/",
+      "summary": "世界フライングディスク連盟（WFDF）が、2026年9月時点のアルティメット世界ランキングを公開しました。 主に直近4年間に開催された各種国際大会の結果が反映されており、日本は第3位となっています。 WFDFアルティメッ[...] The post 最新版WFDFアルティメット世界ランキングが公開されました（日本 第3位） first appeared on JFDA .",
+      "source": "Japan Flying Disc Association",
+      "source_key": "jfda",
+      "region": "Japan",
+      "lang": "ja",
+      "published": "2026-12-01",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Nouveau module de la WFDF Academy : « Girls Positive and Safe Coaching »",
+      "url": "https://www.ff-flyingdisc.fr/2026/12/01/nouveau-module-de-la-wfdf-academy-girls-positive-and-safe-coaching/",
+      "summary": "La Fédération mondiale de Flying Disc (WFDF) lancera début 2027, avec TAFISA (The Association for Sport for All), une version gratuite et à suivre à son rythme de sa formation certifiante « Girls Positive and Safe Coaching », sur la plateforme WFDF Academy…",
+      "source": "FFDF France",
+      "source_key": "ffdf",
+      "region": "France",
+      "lang": "fr",
+      "published": "2026-12-01",
+      "added": "2026-12-04"
+    },
     {
       "title": "Update Indoor-Saison: Junior:innen Mixed",
       "url": "https://www.frisbeesportverband.de/update-indoor-saison-juniorinnen-mixed/",
