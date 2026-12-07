@@ -1,7 +1,88 @@
 {
-  "updated": "2026-12-04",
-  "count": 301,
+  "updated": "2026-12-07",
+  "count": 308,
   "articles": [
+    {
+      "title": "年末年始休業のお知らせ",
+      "url": "https://www.jfda.or.jp/2026/12/07/new-year-holiday/",
+      "summary": "平素より格別のご愛顧を賜り、誠にありがとうございます。 以下の期間につきまして、年末年始休業とさせていただきます。 【年末年始休業期間】 2026年12月30日（水）～2027年1月4日（月） 2027年1月5日（火）よ[...] The post 年末年始休業のお知らせ first appeared on JFDA .",
+      "source": "Japan Flying Disc Association",
+      "source_key": "jfda",
+      "region": "Japan",
+      "lang": "ja",
+      "published": "2026-12-07",
+      "added": "2026-12-07"
+    },
+    {
+      "title": "UFA Championship Weekend to Return to Minnesota in 2027",
+      "url": "https://ultiworld.com/2026/12/07/ufa-championship-weekend-to-return-to-minnesota-in-2027/",
+      "summary": "Minnesota's huge fan base draws Championship Weekend back to TCO Stadium.",
+      "source": "Ultiworld",
+      "source_key": "ultiworld",
+      "region": "USA",
+      "lang": "en",
+      "published": "2026-12-07",
+      "added": "2026-12-07",
+      "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2022/12/TCO-Stadium.jpeg"
+    },
+    {
+      "title": "Calendario federale 2027: tutte le date della nuova stagione",
+      "url": "https://flyingdisc.it/news/2026/6082/",
+      "summary": "Campionati italiani, raduni delle nazionali, formazione e appuntamenti internazionali: è disponibile il programma della stagione 2027 di Flying Disc Italia. È disponibile il calendario federale 2027 di Flying Disc Italia, Dipartimento Flying Disc FIGeST. Il…",
+      "source": "FIFD Italia",
+      "source_key": "fifd",
+      "region": "Italy",
+      "lang": "it",
+      "published": "2026-12-07",
+      "added": "2026-12-07",
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/12/cropped-Copertine-Articolo-Blog-11.webp"
+    },
+    {
+      "title": "Ultiworld 2026 Club Awards Voting Breakdown",
+      "url": "https://ultiworld.com/2026/12/04/ultiworld-2026-club-awards-voting-breakdown/",
+      "summary": "How our staff voted in the 2026 Club Awards.",
+      "source": "Ultiworld",
+      "source_key": "ultiworld",
+      "region": "USA",
+      "lang": "en",
+      "published": "2026-12-04",
+      "added": "2026-12-07",
+      "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/11/Club_Champs_20261024101706KWL_3657-ZF-4750-19401-1-002.jpg"
+    },
+    {
+      "title": "Ultimate Tryout-Wochenenden in Darmstadt",
+      "url": "https://www.frisbeesportverband.de/ultimate-tryout-wochenenden-in-darmstadt/",
+      "summary": "Zwei Wochenenden, drei Divisionen, ein Ziel: Im November haben die Ultimate-Nationalteams der Erwachsenen in Darmstadt ihre Kader der Nationalteams Frauen, …",
+      "source": "Deutscher Frisbeesport-Verband",
+      "source_key": "dfv",
+      "region": "Germany",
+      "lang": "de",
+      "published": "2026-12-04",
+      "added": "2026-12-07"
+    },
+    {
+      "title": "Frisbeesport-Nachrichtensplitter 1, Dezember 2026",
+      "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-1-dezember-2026/",
+      "summary": "World Games 2029 präsentieren Planungsstand beim DOSB Erfolgreiches Planungsmeeting für Ultimate Nationalteamcoaches Bettina Schäfer erhält NRW-Preis für Mädchen und Frauen Leipzig bekommt eigenen Discgolf-Parcours",
+      "source": "Deutscher Frisbeesport-Verband",
+      "source_key": "dfv",
+      "region": "Germany",
+      "lang": "de",
+      "published": "2026-12-04",
+      "added": "2026-12-07"
+    },
+    {
+      "title": "Campionati Italiani Mixed 2026: Risultati Finali",
+      "url": "https://flyingdisc.it/news/ultimate/2026/6071/",
+      "summary": "Argento a 360 Mixed A e bronzo a EFEXTO. In Serie B vincono i METACARPI, promossi insieme a Discobolo. BFD Mix White si confermano campioni italiani di Ultimate Mixed. La formazione bolognese ha conquistato il titolo per il secondo anno consecutivo battendo…",
+      "source": "FIFD Italia",
+      "source_key": "fifd",
+      "region": "Italy",
+      "lang": "it",
+      "published": "2026-12-04",
+      "added": "2026-12-07",
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/12/Copertine-Articolo-Blog-10.webp"
+    },
     {
       "title": "Erstmalig Deutsche Ultimate-Meisterschaften für Mädchen",
       "url": "https://www.frisbeesportverband.de/erstmalig-deutsche-ultimate-meisterschaften-fuer-maedchen/",
