@@ -31,9 +31,12 @@ APPLY_URL = (
     "1FAIpQLSejl_A42zerhqujVrLGKBe6hxJUETIFZT-razD8FwH_9sLFWQ/viewform"
 )
 
-# Native-language sources get a country flag so mixed-language headlines read as
-# deliberate international coverage rather than a mistake.
-LANG_LABEL = {"de": "🇩🇪 German", "it": "🇮🇹 Italian", "fr": "🇫🇷 French", "ja": "🇯🇵 Japanese"}
+# Non-English sources are machine-translated; the flag notes the original language so
+# readers know the headline is a translation of international coverage.
+LANG_LABEL = {
+    "de": "🇩🇪 From German", "it": "🇮🇹 From Italian",
+    "fr": "🇫🇷 From French", "ja": "🇯🇵 From Japanese",
+}
 
 
 def esc(text):

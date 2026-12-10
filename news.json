@@ -3,15 +3,18 @@
   "count": 308,
   "articles": [
     {
-      "title": "年末年始休業のお知らせ",
+      "title": "Notice of year-end and New Year holidays",
       "url": "https://www.jfda.or.jp/2026/12/07/new-year-holiday/",
-      "summary": "平素より格別のご愛顧を賜り、誠にありがとうございます。 以下の期間につきまして、年末年始休業とさせていただきます。 【年末年始休業期間】 2026年12月30日（水）～2027年1月4日（月） 2027年1月5日（火）よ[...] The post 年末年始休業のお知らせ first appeared on JFDA .",
+      "summary": "Thank you very much for your continued patronage. We will be closed during the year-end and New Year holidays for the following period. [New Year's holiday period] December 30, 2026 (Wednesday) - January 4, 2027 (Monday) January 5, 2027 (Tuesday)",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-12-07",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "original_title": "年末年始休業のお知らせ",
+      "original_summary": "平素より格別のご愛顧を賜り、誠にありがとうございます。 以下の期間につきまして、年末年始休業とさせていただきます。 【年末年始休業期間】 2026年12月30日（水）～2027年1月4日（月） 2027年1月5日（火）よ[...] The post 年末年始休業のお知らせ first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "UFA Championship Weekend to Return to Minnesota in 2027",
@@ -26,16 +29,19 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2022/12/TCO-Stadium.jpeg"
     },
     {
-      "title": "Calendario federale 2027: tutte le date della nuova stagione",
+      "title": "Federal calendar 2027: all the dates of the new season",
       "url": "https://flyingdisc.it/news/2026/6082/",
-      "summary": "Campionati italiani, raduni delle nazionali, formazione e appuntamenti internazionali: è disponibile il programma della stagione 2027 di Flying Disc Italia. È disponibile il calendario federale 2027 di Flying Disc Italia, Dipartimento Flying Disc FIGeST. Il…",
+      "summary": "Italian championships, national team rallies, training and international events: the program for the 2027 season of Flying Disc Italia is available. The 2027 federal calendar of Flying Disc Italia, FIGeST Flying Disc Department, is available. The…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-12-07",
       "added": "2026-12-07",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/12/cropped-Copertine-Articolo-Blog-11.webp"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/12/cropped-Copertine-Articolo-Blog-11.webp",
+      "original_title": "Calendario federale 2027: tutte le date della nuova stagione",
+      "original_summary": "Campionati italiani, raduni delle nazionali, formazione e appuntamenti internazionali: è disponibile il programma della stagione 2027 di Flying Disc Italia. È disponibile il calendario federale 2027 di Flying Disc Italia, Dipartimento Flying Disc FIGeST. Il…",
+      "translated": true
     },
     {
       "title": "Ultiworld 2026 Club Awards Voting Breakdown",
@@ -50,49 +56,61 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/11/Club_Champs_20261024101706KWL_3657-ZF-4750-19401-1-002.jpg"
     },
     {
-      "title": "Ultimate Tryout-Wochenenden in Darmstadt",
+      "title": "Ultimate tryout weekends in Darmstadt",
       "url": "https://www.frisbeesportverband.de/ultimate-tryout-wochenenden-in-darmstadt/",
-      "summary": "Zwei Wochenenden, drei Divisionen, ein Ziel: Im November haben die Ultimate-Nationalteams der Erwachsenen in Darmstadt ihre Kader der Nationalteams Frauen, …",
+      "summary": "Two weekends, three divisions, one goal: In November, the adult national ultimate teams in Darmstadt announced their squads of the women's national teams, ...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-12-04",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "original_title": "Ultimate Tryout-Wochenenden in Darmstadt",
+      "original_summary": "Zwei Wochenenden, drei Divisionen, ein Ziel: Im November haben die Ultimate-Nationalteams der Erwachsenen in Darmstadt ihre Kader der Nationalteams Frauen, …",
+      "translated": true
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 1, Dezember 2026",
+      "title": "Frisbee Sports News Splitter 1, December 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-1-dezember-2026/",
-      "summary": "World Games 2029 präsentieren Planungsstand beim DOSB Erfolgreiches Planungsmeeting für Ultimate Nationalteamcoaches Bettina Schäfer erhält NRW-Preis für Mädchen und Frauen Leipzig bekommt eigenen Discgolf-Parcours",
+      "summary": "World Games 2029 present planning status at DOSB Successful planning meeting for ultimate national team coaches Bettina Schäfer receives NRW prize for girls and women Leipzig gets its own disc golf course",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-12-04",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "original_title": "Frisbeesport-Nachrichtensplitter 1, Dezember 2026",
+      "original_summary": "World Games 2029 präsentieren Planungsstand beim DOSB Erfolgreiches Planungsmeeting für Ultimate Nationalteamcoaches Bettina Schäfer erhält NRW-Preis für Mädchen und Frauen Leipzig bekommt eigenen Discgolf-Parcours",
+      "translated": true
     },
     {
-      "title": "Campionati Italiani Mixed 2026: Risultati Finali",
+      "title": "Italian Mixed Championships 2026: Final Results",
       "url": "https://flyingdisc.it/news/ultimate/2026/6071/",
-      "summary": "Argento a 360 Mixed A e bronzo a EFEXTO. In Serie B vincono i METACARPI, promossi insieme a Discobolo. BFD Mix White si confermano campioni italiani di Ultimate Mixed. La formazione bolognese ha conquistato il titolo per il secondo anno consecutivo battendo…",
+      "summary": "Silver at 360 Mixed A and bronze at EFEXTO. In Serie B, METACARPI won, promoted together with Discobolo. BFD Mix White confirm themselves as Italian champions of Ultimate Mixed. The Bolognese team won the title for the second consecutive year by beating…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-12-04",
       "added": "2026-12-07",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/12/Copertine-Articolo-Blog-10.webp"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/12/Copertine-Articolo-Blog-10.webp",
+      "original_title": "Campionati Italiani Mixed 2026: Risultati Finali",
+      "original_summary": "Argento a 360 Mixed A e bronzo a EFEXTO. In Serie B vincono i METACARPI, promossi insieme a Discobolo. BFD Mix White si confermano campioni italiani di Ultimate Mixed. La formazione bolognese ha conquistato il titolo per il secondo anno consecutivo battendo…",
+      "translated": true
     },
     {
-      "title": "Erstmalig Deutsche Ultimate-Meisterschaften für Mädchen",
+      "title": "First German Ultimate Championships for girls",
       "url": "https://www.frisbeesportverband.de/erstmalig-deutsche-ultimate-meisterschaften-fuer-maedchen/",
-      "summary": "Erstmalig in der Geschichte des DFV wurden Ende November 2026 Deutsche Ultimate-Meisterschaften für Mädchen ausgerichtet. Parallel dazu fanden auch die …",
+      "summary": "For the first time in the history of the DFV, the German Ultimate Championships for girls were held at the end of November 2026. At the same time, the…",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-12-03",
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "original_title": "Erstmalig Deutsche Ultimate-Meisterschaften für Mädchen",
+      "original_summary": "Erstmalig in der Geschichte des DFV wurden Ende November 2026 Deutsche Ultimate-Meisterschaften für Mädchen ausgerichtet. Parallel dazu fanden auch die …",
+      "translated": true
     },
     {
       "title": "The 2026 “Summer of Flying Disc” Reshapes Ultimate World Rankings",
@@ -119,59 +137,74 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/12/Official-Disc2-header-1200x450.jpg"
     },
     {
-      "title": "最新版WFDFアルティメット世界ランキングが公開されました（日本 第3位）",
+      "title": "The latest version of WFDF Ultimate World Rankings has been released (3rd place in Japan)",
       "url": "https://www.jfda.or.jp/2026/12/01/ultimate-world-ranking-202609/",
-      "summary": "世界フライングディスク連盟（WFDF）が、2026年9月時点のアルティメット世界ランキングを公開しました。 主に直近4年間に開催された各種国際大会の結果が反映されており、日本は第3位となっています。 WFDFアルティメッ[...] The post 最新版WFDFアルティメット世界ランキングが公開されました（日本 第3位） first appeared on JFDA .",
+      "summary": "The World Flying Disc Federation (WFDF) has released the Ultimate World Rankings as of September 2026. The results mainly reflect the results of various international competitions held over the past four years, and Japan ranks third. WFDF Ultimate",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-12-01",
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "original_title": "最新版WFDFアルティメット世界ランキングが公開されました（日本 第3位）",
+      "original_summary": "世界フライングディスク連盟（WFDF）が、2026年9月時点のアルティメット世界ランキングを公開しました。 主に直近4年間に開催された各種国際大会の結果が反映されており、日本は第3位となっています。 WFDFアルティメッ[...] The post 最新版WFDFアルティメット世界ランキングが公開されました（日本 第3位） first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "Nouveau module de la WFDF Academy : « Girls Positive and Safe Coaching »",
+      "title": "New WFDF Academy module: “Girls Positive and Safe Coaching”",
       "url": "https://www.ff-flyingdisc.fr/2026/12/01/nouveau-module-de-la-wfdf-academy-girls-positive-and-safe-coaching/",
-      "summary": "La Fédération mondiale de Flying Disc (WFDF) lancera début 2027, avec TAFISA (The Association for Sport for All), une version gratuite et à suivre à son rythme de sa formation certifiante « Girls Positive and Safe Coaching », sur la plateforme WFDF Academy…",
+      "summary": "The World Flying Disc Federation (WFDF) will launch in early 2027, with TAFISA (The Association for Sport for All), a free, self-paced version of its “Girls Positive and Safe Coaching” certification training, on the WFDF Academy platform…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-12-01",
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "original_title": "Nouveau module de la WFDF Academy : « Girls Positive and Safe Coaching »",
+      "original_summary": "La Fédération mondiale de Flying Disc (WFDF) lancera début 2027, avec TAFISA (The Association for Sport for All), une version gratuite et à suivre à son rythme de sa formation certifiante « Girls Positive and Safe Coaching », sur la plateforme WFDF Academy…",
+      "translated": true
     },
     {
-      "title": "Update Indoor-Saison: Junior:innen Mixed",
+      "title": "Update indoor season: Junior Mixed",
       "url": "https://www.frisbeesportverband.de/update-indoor-saison-juniorinnen-mixed/",
-      "summary": "Herzlichen Glückwunsch an alle ersten deutschen Meister:innen der Single Gender Juniors-DM! Besten Dank an alle teilnehmenden Teams für die heißen …",
+      "summary": "Congratulations to all the first German champions of the Single Gender Juniors DM! Many thanks to all participating teams for the hot...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-11-30",
-      "added": "2026-11-30"
+      "added": "2026-11-30",
+      "original_title": "Update Indoor-Saison: Junior:innen Mixed",
+      "original_summary": "Herzlichen Glückwunsch an alle ersten deutschen Meister:innen der Single Gender Juniors-DM! Besten Dank an alle teilnehmenden Teams für die heißen …",
+      "translated": true
     },
     {
-      "title": "WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会 出場クラブチーム選定について",
+      "title": "Regarding the selection of participating club teams for the WFDF2027 Asia-Oceania Ultimate Club Team Championship",
       "url": "https://www.jfda.or.jp/2026/11/28/2027aoucc-japan-clubteam-application/",
-      "summary": "2027年10月にマレーシア・プトラジャヤにて開催される「WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会」への出場を希望するクラブチームの募集を、以下の通り実施します。 日本への割当枠数に応じて[...] The post WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会 出場クラブチーム選定について first appeared on JFDA .",
+      "summary": "We will be recruiting club teams who wish to participate in the \"WFDF2027 Asia-Oceania Ultimate Club Team Championship\" to be held in Putrajaya, Malaysia in October 2027 as follows. Depending on the number of slots allocated to Japan",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-11-28",
-      "added": "2026-11-30"
+      "added": "2026-11-30",
+      "original_title": "WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会 出場クラブチーム選定について",
+      "original_summary": "2027年10月にマレーシア・プトラジャヤにて開催される「WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会」への出場を希望するクラブチームの募集を、以下の通り実施します。 日本への割当枠数に応じて[...] The post WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会 出場クラブチーム選定について first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC） チームスタッフ選考について",
+      "title": "WFDF2027 Asia-Oceania Ultimate Club Team Championship (2027AOUCC) Team Staff Selection",
       "url": "https://www.jfda.or.jp/2026/11/26/2027-japan-nationalteam-aoucc-teamstaff-application/",
-      "summary": "2027年10月にマレーシア・プトラジャヤにて開催される「WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）」に向けて、代表チームを支えてくださるスタッフを広く募集し、多くの皆[...] The post WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC） チームスタッフ選考について first appeared on JFDA .",
+      "summary": "In preparation for the \"WFDF2027 Asia-Oceania Ultimate Club Team Championship (2027AOUCC)\" to be held in Putrajaya, Malaysia in October 2027, we are widely recruiting staff to support the national team, and we are looking forward to receiving many people.",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-11-26",
-      "added": "2026-11-26"
+      "added": "2026-11-26",
+      "original_title": "WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC） チームスタッフ選考について",
+      "original_summary": "2027年10月にマレーシア・プトラジャヤにて開催される「WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）」に向けて、代表チームを支えてくださるスタッフを広く募集し、多くの皆[...] The post WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC） チームスタッフ選考について first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "WFDF welcomes new Treasurer Jackie Bourgeois",
@@ -197,26 +230,32 @@
       "added": "2026-11-26"
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 3, November 2026",
+      "title": "Frisbeesport News Splitter 3, November 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-3-november-2026/",
-      "summary": "DFV Bundestrainer Ultimate bei U17 Regionalkader-Handballerinnen Bayerischer Landeskader-Trainingstag Ultimate U17 Frauen in Oberhaching Westfälische Nachrichten mit Sonderseite zu Discgolf Curriculum und Protokolle auf DFV-Homepage upgedated",
+      "summary": "DFV national coach Ultimate for U17 regional squad handball players Bavarian state squad training day Ultimate U17 women in Oberhaching Westphalian news updated with special page on disc golf curriculum and protocols on DFV homepage",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-11-25",
-      "added": "2026-11-26"
+      "added": "2026-11-26",
+      "original_title": "Frisbeesport-Nachrichtensplitter 3, November 2026",
+      "original_summary": "DFV Bundestrainer Ultimate bei U17 Regionalkader-Handballerinnen Bayerischer Landeskader-Trainingstag Ultimate U17 Frauen in Oberhaching Westfälische Nachrichten mit Sonderseite zu Discgolf Curriculum und Protokolle auf DFV-Homepage upgedated",
+      "translated": true
     },
     {
-      "title": "AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）ガッツ日本代表特設ページ",
+      "title": "AFDF2027 Asian Dodge Disc & Guts Championship (2027ADDGC) Guts Japan representative special page",
       "url": "https://www.jfda.or.jp/2026/11/25/afdf2027-japan-nationalteam-addgc-guts-main/",
-      "summary": "2027年1月にタイ・バンコクにて開催される「AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）」に派遣するガッツクラブチームに関する特設ページです。 大会情報 AFDF2027アジアドッジディ[...] The post AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）ガッツ日本代表特設ページ first appeared on JFDA .",
+      "summary": "This is a special page about the Guts Club team that will be dispatched to the \"AFDF2027 Asian Dodge Disc & Guts Championship (2027ADDGC)\" to be held in Bangkok, Thailand in January 2027. Tournament Information AFDF2027 Asia Dodge Day",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-11-25",
-      "added": "2026-11-26"
+      "added": "2026-11-26",
+      "original_title": "AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）ガッツ日本代表特設ページ",
+      "original_summary": "2027年1月にタイ・バンコクにて開催される「AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）」に派遣するガッツクラブチームに関する特設ページです。 大会情報 AFDF2027アジアドッジディ[...] The post AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）ガッツ日本代表特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "Ultiworld Club Awards 2026: Snubs & Superlatives",
@@ -291,15 +330,18 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/11/Club_Champs_20261023150244KWL_2625-ZF-1354-59679-1-002.jpg"
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 2, November 2026",
+      "title": "Frisbeesport News Splitter 2, November 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-2-november-2026/",
-      "summary": "DFV B-Lizenzen Ultimate und Discgolf sind vom DOSB anerkannt Digitaler Workshop zur Gesundheitsförderung durch Discgolf für Jugendliche DFV sucht neue*n Datenschutz-Beauftragte*n Rollstuhl Ultimate-Workshop bei Sport-Inklusionskongress in Hamburg",
+      "summary": "DFV B licenses Ultimate and disc golf are recognized by the DOSB Digital workshop on health promotion through disc golf for young people DFV is looking for a new data protection officer Wheelchair Ultimate workshop at the sports inclusion congress in Hamburg",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-11-18",
-      "added": "2026-11-19"
+      "added": "2026-11-19",
+      "original_title": "Frisbeesport-Nachrichtensplitter 2, November 2026",
+      "original_summary": "DFV B-Lizenzen Ultimate und Discgolf sind vom DOSB anerkannt Digitaler Workshop zur Gesundheitsförderung durch Discgolf für Jugendliche DFV sucht neue*n Datenschutz-Beauftragte*n Rollstuhl Ultimate-Workshop bei Sport-Inklusionskongress in Hamburg",
+      "translated": true
     },
     {
       "title": "Voting Now Open for 2026 Board Elections",
@@ -350,28 +392,34 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/11/usau_club_nats_wcb_406375_20261024_161853-ZF-9273-58324-1-008.jpg"
     },
     {
-      "title": "CIU Mixed 2026: risultati e classifiche dopo la seconda tappa",
+      "title": "CIU Mixed 2026: results and rankings after the second stage",
       "url": "https://flyingdisc.it/news/ultimate/2026/6054/",
-      "summary": "BFD Mix White e 360 Mixed A chiudono in testa ai gironi di Serie A. In Serie B guidano Frisbaobab, Discobolo e METACARPI. Il campionato si concluderà il 21 e 22 novembre a San Biagio (PD). Il 7 e 8 novembre si è disputata la seconda tappa dei Campionati…",
+      "summary": "BFD Mix White and 360 Mixed A finish top of the Serie A groups. In Serie B, Frisbaobab, Discobolo and METACARPI lead. The championship will end on 21 and 22 November in San Biagio (PD). The second stage of the Championships took place on 7 and 8 November…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-11-12",
       "added": "2026-11-12",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/11/Copertine-Articolo-Blog.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/11/Copertine-Articolo-Blog.jpg",
+      "original_title": "CIU Mixed 2026: risultati e classifiche dopo la seconda tappa",
+      "original_summary": "BFD Mix White e 360 Mixed A chiudono in testa ai gironi di Serie A. In Serie B guidano Frisbaobab, Discobolo e METACARPI. Il campionato si concluderà il 21 e 22 novembre a San Biagio (PD). Il 7 e 8 novembre si è disputata la seconda tappa dei Campionati…",
+      "translated": true
     },
     {
-      "title": "Sécurisation des comptes E-FlyingDisc : l’authentification à deux facteurs devient obligatoire",
+      "title": "Securing E-FlyingDisc accounts: two-factor authentication becomes mandatory",
       "url": "https://www.ff-flyingdisc.fr/2026/11/10/securisation-des-comptes-e-flyingdisc-lauthentification-a-deux-facteurs-devient-obligatoire/",
-      "summary": "Afin de renforcer la sécurité de l’extranet fédéral (E-FlyingDisc), Exalto a mis en place un dispositif d’authentification à deux facteurs (2FA). L’activation de cette fonctionnalité est désormais obligatoire pour l’ensemble des utilisateurs de l’extranet…",
+      "summary": "In order to strengthen the security of the federal extranet (E-FlyingDisc), Exalto has implemented a two-factor authentication (2FA) system. Activation of this functionality is now mandatory for all extranet users…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-11-10",
       "added": "2026-11-12",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/2FA.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/2FA.png",
+      "original_title": "Sécurisation des comptes E-FlyingDisc : l’authentification à deux facteurs devient obligatoire",
+      "original_summary": "Afin de renforcer la sécurité de l’extranet fédéral (E-FlyingDisc), Exalto a mis en place un dispositif d’authentification à deux facteurs (2FA). L’activation de cette fonctionnalité est désormais obligatoire pour l’ensemble des utilisateurs de l’extranet…",
+      "translated": true
     },
     {
       "title": "World Flying Disc Federation Officially Becomes an Affiliate Member of APSO",
@@ -386,39 +434,48 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/11/WFDF-x-APSO-scaled.jpg"
     },
     {
-      "title": "Liste des athlètes sélectionnés pour les EUC Vichy 2027",
+      "title": "List of athletes selected for the EUC Vichy 2027",
       "url": "https://www.ff-flyingdisc.fr/2026/11/09/26594/",
-      "summary": "Suite au stage de sélection des 24 et 25 octobre 2026 à Blois, les staffs des équipes de France Féminine, Mixte et Open ont constitué leurs équipes. Cliquez ICI pour télécharger la liste des athlètes qui participeront au championnat d’Europe à Vichy du 3 au…",
+      "summary": "Following the selection course on October 24 and 25, 2026 in Blois, the staff of the French Women's, Mixed and Open teams formed their teams. Click HERE to download the list of athletes who will participate in the European Championship in Vichy from 3 to…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-11-09",
       "added": "2026-11-09",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/11/899790208_1173368702023438_2882681229782594916_n-Copie-1.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/11/899790208_1173368702023438_2882681229782594916_n-Copie-1.jpg",
+      "original_title": "Liste des athlètes sélectionnés pour les EUC Vichy 2027",
+      "original_summary": "Suite au stage de sélection des 24 et 25 octobre 2026 à Blois, les staffs des équipes de France Féminine, Mixte et Open ont constitué leurs équipes. Cliquez ICI pour télécharger la liste des athlètes qui participeront au championnat d’Europe à Vichy du 3 au…",
+      "translated": true
     },
     {
-      "title": "AAP 2026 – Enveloppe FFFD :",
+      "title": "AAP 2026 – FFFD envelope:",
       "url": "https://www.ff-flyingdisc.fr/2026/11/09/aap-2026-enveloppe-fffd/",
-      "summary": "Deux campagnes de financement distinctes : Cette année la commission Aide au développement a décidé de mener deux campagnes distinctes avec des temporalités différentes pour les enveloppes ANS et FFFD. La part FFFD a été créée avec pour objectif de soutenir…",
+      "summary": "Two separate financing campaigns: This year the Development Aid Commission has decided to carry out two separate campaigns with different time frames for the ANS and FFFD envelopes. The FFFD share was created with the aim of supporting…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-11-09",
       "added": "2026-11-09",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/11/Appel-a-projets-federal-2026.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/11/Appel-a-projets-federal-2026.png",
+      "original_title": "AAP 2026 – Enveloppe FFFD :",
+      "original_summary": "Deux campagnes de financement distinctes : Cette année la commission Aide au développement a décidé de mener deux campagnes distinctes avec des temporalités différentes pour les enveloppes ANS et FFFD. La part FFFD a été créée avec pour objectif de soutenir…",
+      "translated": true
     },
     {
-      "title": "2026U23アルティメット地区選抜対抗戦 大会特設ページ",
+      "title": "2026U23 Ultimate District Selection Competition Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/11/09/2026u23ultimate-regionalselected-main/",
-      "summary": "大会趣旨 「2026U23アルティメット地区選抜対抗戦」は、U23世代を対象として、将来的な日本代表選手及び指導者の育成環境を向上させることで「世界一のニッポン」を目指すことを目的としたプロジェクトです。全国5地区より選[...] The post 2026U23アルティメット地区選抜対抗戦 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament The \"2026 U23 Ultimate District Selection Competition\" is a project aimed at the U23 generation and aims to make Japan the best in the world by improving the training environment for future Japanese national team players and coaches…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-11-09",
-      "added": "2026-11-09"
+      "added": "2026-11-09",
+      "original_title": "2026U23アルティメット地区選抜対抗戦 大会特設ページ",
+      "original_summary": "大会趣旨 「2026U23アルティメット地区選抜対抗戦」は、U23世代を対象として、将来的な日本代表選手及び指導者の育成環境を向上させることで「世界一のニッポン」を目指すことを目的としたプロジェクトです。全国5地区より選[...] The post 2026U23アルティメット地区選抜対抗戦 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "Triangle Ultimate’s Lauren Fayn on Leveraging Local Partnerships",
@@ -457,26 +514,32 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/11/2026SFIAATL-189-header-1200x450.jpg"
     },
     {
-      "title": "2026U23アルティメット地区選抜対抗戦 各地区選抜代表選手",
+      "title": "2026U23 Ultimate District Selection Competition Players selected from each district",
       "url": "https://www.jfda.or.jp/2026/11/05/2026u23regionalseleted-members/",
-      "summary": "2026U23アルティメット地区選抜対抗戦 大会特設ページ 2026年11月14日(土)～15日(日)の日程で、石川県金沢市 西部緑地公園にて開催する「2026U23アルティメット地区選抜対抗戦」に出場する各地区代表選手[...] The post 2026U23アルティメット地区選抜対抗戦 各地区選抜代表選手 first appeared on JFDA .",
+      "summary": "2026U23 Ultimate District Selection Tournament Special Page Players representing each region will participate in the \"2026U23 Ultimate District Selection Competition\" to be held at Seibu Ryokuchi Park in Kanazawa City, Ishikawa Prefecture from November 14th…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-11-05",
-      "added": "2026-11-05"
+      "added": "2026-11-05",
+      "original_title": "2026U23アルティメット地区選抜対抗戦 各地区選抜代表選手",
+      "original_summary": "2026U23アルティメット地区選抜対抗戦 大会特設ページ 2026年11月14日(土)～15日(日)の日程で、石川県金沢市 西部緑地公園にて開催する「2026U23アルティメット地区選抜対抗戦」に出場する各地区代表選手[...] The post 2026U23アルティメット地区選抜対抗戦 各地区選抜代表選手 first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 1, November 2026",
+      "title": "Frisbee sports news fragment 1, November 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-1-november-2026/",
-      "summary": "Zamperl und Wall City gewinnen europäische Club Ultimatetitel JinX Midnight werden Vizeeuropameisterinnen im Beach Ultimate Die Rheinpfalz würdigt Discgolf Mastersmeister Lucca Seipenbusch",
+      "summary": "Zamperl and Wall City win European club ultimate titles. JinX Midnight become vice-European champions in beach ultimate. The Rheinpfalz honors disc golf masters champion Lucca Seipenbusch",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-11-04",
-      "added": "2026-11-05"
+      "added": "2026-11-05",
+      "original_title": "Frisbeesport-Nachrichtensplitter 1, November 2026",
+      "original_summary": "Zamperl und Wall City gewinnen europäische Club Ultimatetitel JinX Midnight werden Vizeeuropameisterinnen im Beach Ultimate Die Rheinpfalz würdigt Discgolf Mastersmeister Lucca Seipenbusch",
+      "translated": true
     },
     {
       "title": "Altitude Ultimate on Investing in the Future of the Sport",
@@ -503,16 +566,19 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/11/YCC_RD_20260801_214009-ZF-2339-54697-1-002-header.jpg"
     },
     {
-      "title": "CIU Mixed 2026: il 7 e 8 novembre la seconda tappa di Serie A e Serie B",
+      "title": "CIU Mixed 2026: the second stage of Serie A and Serie B on 7 and 8 November",
       "url": "https://flyingdisc.it/news/ultimate/2026/6050/",
-      "summary": "La Serie A si ritrova a San Biagio (PD) per completare i gironi e iniziare la seconda fase. Domenica 8 novembre la Serie B torna in campo a Verona e Riccione. I Campionati Italiani Ultimate Mixed 2026 riprendono con la seconda tappa, in programma sabato 7 e…",
+      "summary": "Serie A meets in San Biagio (PD) to complete the groups and begin the second phase. On Sunday 8 November, Serie B returns to the pitch in Verona and Riccione. The 2026 Italian Ultimate Mixed Championships resume with the second stage, scheduled for Saturday…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-11-03",
       "added": "2026-11-05",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/11/Copertine-Articolo-Blog.webp"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/11/Copertine-Articolo-Blog.webp",
+      "original_title": "CIU Mixed 2026: il 7 e 8 novembre la seconda tappa di Serie A e Serie B",
+      "original_summary": "La Serie A si ritrova a San Biagio (PD) per completare i gironi e iniziare la seconda fase. Domenica 8 novembre la Serie B torna in campo a Verona e Riccione. I Campionati Italiani Ultimate Mixed 2026 riprendono con la seconda tappa, in programma sabato 7 e…",
+      "translated": true
     },
     {
       "title": "Nickel City Ultimate on Building a Sustainable Community",
@@ -598,15 +664,18 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/10/Club_Champs_20261025102756KWL_6034-ZF-6026-04262-1-002-header.jpg"
     },
     {
-      "title": "AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）ドッジディスク日本代表特設ページ",
+      "title": "AFDF2027 Asian Dodge Disc & Guts Championship (2027ADDGC) Dodge Disc Japan Representative Special Page",
       "url": "https://www.jfda.or.jp/2026/10/28/afdf2027-japan-nationalteam-addgc-dodgedisc-main/",
-      "summary": "2027年1月にタイ・バンコクにて開催される「AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）」に派遣するドッジディスク日本代表に関する特設ページです。 大会情報 AFDF2027アジアドッジ[...] The post AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）ドッジディスク日本代表特設ページ first appeared on JFDA .",
+      "summary": "This is a special page about the Dodge Disc Japan representative who will be dispatched to the \"AFDF2027 Asian Dodge Disc & Guts Championship (2027ADDGC)\" to be held in Bangkok, Thailand in January 2027. Tournament Information AFDF2027 Asia Dodge",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-10-28",
-      "added": "2026-10-29"
+      "added": "2026-10-29",
+      "original_title": "AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）ドッジディスク日本代表特設ページ",
+      "original_summary": "2027年1月にタイ・バンコクにて開催される「AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）」に派遣するドッジディスク日本代表に関する特設ページです。 大会情報 AFDF2027アジアドッジ[...] The post AFDF2027アジアドッジディスク＆ガッツ選手権大会（2027ADDGC）ドッジディスク日本代表特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "2026 Club National Championships: Ring Reinvented (Men’s Div. Final Recap)",
@@ -621,27 +690,33 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/10/USAU_CC-SOH-261025-170920-ZF-8327-29270-1-001.jpg"
     },
     {
-      "title": "Vichy 2027 recrute ses bénévoles pour les EUC !",
+      "title": "Vichy 2027 is recruiting its volunteers for the EUC!",
       "url": "https://www.ff-flyingdisc.fr/2026/10/27/vichy-2027-recrute-ses-benevoles/",
-      "summary": "Du 3 au 10 juillet 2027, les Championnats d’Europe d’Ultimate réuniront les meilleures équipes nationales à Vichy. Pour faire de cet événement une réussite, nous avons besoin de vous ! Accueil, logistique, soutien aux équipes… De nombreuses missions vous…",
+      "summary": "From July 3 to 10, 2027, the European Ultimate Championships will bring together the best national teams in Vichy. To make this event a success, we need you! Reception, logistics, team support… Many missions…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-10-27",
       "added": "2026-10-29",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/10/863711333_2172088560351108_5898826070728808292_n-Copie-scaled.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/10/863711333_2172088560351108_5898826070728808292_n-Copie-scaled.jpg",
+      "original_title": "Vichy 2027 recrute ses bénévoles pour les EUC !",
+      "original_summary": "Du 3 au 10 juillet 2027, les Championnats d’Europe d’Ultimate réuniront les meilleures équipes nationales à Vichy. Pour faire de cet événement une réussite, nous avons besoin de vous ! Accueil, logistique, soutien aux équipes… De nombreuses missions vous…",
+      "translated": true
     },
     {
-      "title": "Règles de l’Ultimate : Donnez votre avis à la WFDF sur les règles de l’Ultimate",
+      "title": "Ultimate Rules: Give your opinion to the WFDF on the Ultimate rules",
       "url": "https://www.ff-flyingdisc.fr/2026/10/27/regles-de-lultimate-donnez-votre-avis-a-la-wfdf-sur-les-regles-de-lultimate/",
-      "summary": "La Fédération mondiale de Flying Disc (WFDF) met à disposition de la communauté Ultimate un formulaire permettant de recueillir les retours sur les règles du jeu et leurs annexes. Ce formulaire est ouvert à toutes les personnes souhaitant contribuer à…",
+      "summary": "The World Flying Disc Federation (WFDF) provides the Ultimate community with a form to collect feedback on the rules of the game and their annexes. This form is open to anyone wishing to contribute to…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-10-27",
-      "added": "2026-10-29"
+      "added": "2026-10-29",
+      "original_title": "Règles de l’Ultimate : Donnez votre avis à la WFDF sur les règles de l’Ultimate",
+      "original_summary": "La Fédération mondiale de Flying Disc (WFDF) met à disposition de la communauté Ultimate un formulaire permettant de recueillir les retours sur les règles du jeu et leurs annexes. Ce formulaire est ouvert à toutes les personnes souhaitant contribuer à…",
+      "translated": true
     },
     {
       "title": "National Champions Crowned in San Diego",
@@ -656,15 +731,18 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/10/USAU_CC-SOH-261025-091243-ZF-9800-17551-1-001-header.jpg"
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 3, Oktober 2026",
+      "title": "Frisbeesport News Splitter October 3, 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-3-oktober-2026/",
-      "summary": "Wochenend-Auftakt zu DFV-Herbstausbildungen in Berlin Voll besetzter C-Lizenz Aufbaulehrgang Ultimate in Darmstadt Erfolgreicher C-Lizenz Aufbaulehrgang Discgolf in Kirchheim/Eisenberg Gute Beteiligung am Safe Sport-Online Workshop Ende Oktober",
+      "summary": "Weekend start to the DFV autumn training in Berlin Fully staffed C-license advanced course Ultimate in Darmstadt Successful C-license advanced course disc golf in Kirchheim/Eisenberg Good participation in the Safe Sport online workshop at the end of October",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-10-27",
-      "added": "2026-10-29"
+      "added": "2026-10-29",
+      "original_title": "Frisbeesport-Nachrichtensplitter 3, Oktober 2026",
+      "original_summary": "Wochenend-Auftakt zu DFV-Herbstausbildungen in Berlin Voll besetzter C-Lizenz Aufbaulehrgang Ultimate in Darmstadt Erfolgreicher C-Lizenz Aufbaulehrgang Discgolf in Kirchheim/Eisenberg Gute Beteiligung am Safe Sport-Online Workshop Ende Oktober",
+      "translated": true
     },
     {
       "title": "Deep Look LIVE: Club Nationals Recap",
@@ -679,16 +757,19 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/10/DL-Thumbnail-10.28.2026.jpg"
     },
     {
-      "title": "CIU Mixed 2026: i risulati della 1° tappa del 25 ottobre",
+      "title": "CIU Mixed 2026: the results of the 1st stage on October 25th",
       "url": "https://flyingdisc.it/news/ultimate/2026/6030/",
-      "summary": "30 squadre al via: 12 in Serie A e 18 in Serie B. Prima tappa domenica 25 ottobre tra Parma, Cernusco sul Naviglio, Padova e Riccione. Il campionato si concluderà il 21 e 22 novembre a Padova. Domenica 25 ottobre iniziano i Campionati Italiani Ultimate Mixed…",
+      "summary": "30 teams at the start: 12 in Serie A and 18 in Serie B. First stage on Sunday 25 October between Parma, Cernusco sul Naviglio, Padua and Riccione. The championship will end on 21 and 22 November in Padua. The Italian Ultimate Mixed Championships begin on…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-10-27",
       "added": "2026-10-29",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/10/Copertine-Articolo-Blog-2.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/10/Copertine-Articolo-Blog-2.jpg",
+      "original_title": "CIU Mixed 2026: i risulati della 1° tappa del 25 ottobre",
+      "original_summary": "30 squadre al via: 12 in Serie A e 18 in Serie B. Prima tappa domenica 25 ottobre tra Parma, Cernusco sul Naviglio, Padova e Riccione. Il campionato si concluderà il 21 e 22 novembre a Padova. Domenica 25 ottobre iniziano i Campionati Italiani Ultimate Mixed…",
+      "translated": true
     },
     {
       "title": "Raleigh Ring of Fire Win the 2026 Club National Championships!",
@@ -739,15 +820,18 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/10/USAU_CC-SOH-261023-112211-ZF-0075-34003-1-002-header.jpg"
     },
     {
-      "title": "「WFDF2027世界U24アルティメット選手権大会」開催地変更に関する大切なお知らせとお願い",
+      "title": "Important notice and request regarding the change of venue for “WFDF2027 World U24 Ultimate Championship”",
       "url": "https://www.jfda.or.jp/2026/10/23/2027wu24-relocation-message-from-president/",
-      "summary": "JFDA会員の皆様、選考に励む選手の皆様、そして日頃よりフライングディスク競技を支えてくださっている関係者の皆様へ いつも当協会の活動に温かいご理解とご支援をいただき、心より感謝申し上げます。 昨日（2026年10月[...] The post 「WFDF2027世界U24アルティメット選手権大会」開催地変更に関する大切なお知らせとお願い first appeared on JFDA .",
+      "summary": "To all JFDA members, to all the athletes involved in the selection process, and to all those involved who support the flying disc competition on a daily basis, we would like to express our sincere gratitude for your continued understanding and support of our…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-10-23",
-      "added": "2026-10-26"
+      "added": "2026-10-26",
+      "original_title": "「WFDF2027世界U24アルティメット選手権大会」開催地変更に関する大切なお知らせとお願い",
+      "original_summary": "JFDA会員の皆様、選考に励む選手の皆様、そして日頃よりフライングディスク競技を支えてくださっている関係者の皆様へ いつも当協会の活動に温かいご理解とご支援をいただき、心より感謝申し上げます。 昨日（2026年10月[...] The post 「WFDF2027世界U24アルティメット選手権大会」開催地変更に関する大切なお知らせとお願い first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "WFDF Confirms Venue Change for 2027 World Under-24 Ultimate Championships",
@@ -762,15 +846,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/10/wu24-2027-announcement.png"
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 2, Oktober 2026",
+      "title": "Frisbeesport News Splitter 2, October 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-2-oktober-2026/",
-      "summary": "Nur noch 1.000 Tage bis zu den World Games 2029 in Karlsruhe U24 Ultimate-WM 2027 wird von Japan nach Spanien verlegt Leistungskader Ultimate mit Sichtungslehrgängen für 2027 Letzte Chance zur Teilnahme am Safe Sport-Workshop am 26. Oktober",
+      "summary": "Only 1,000 days until the World Games 2029 in Karlsruhe U24 Ultimate World Cup 2027 will be moved from Japan to Spain Ultimate performance squad with screening courses for 2027 Last chance to take part in the Safe Sport workshop on October 26th",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-10-23",
-      "added": "2026-10-26"
+      "added": "2026-10-26",
+      "original_title": "Frisbeesport-Nachrichtensplitter 2, Oktober 2026",
+      "original_summary": "Nur noch 1.000 Tage bis zu den World Games 2029 in Karlsruhe U24 Ultimate-WM 2027 wird von Japan nach Spanien verlegt Leistungskader Ultimate mit Sichtungslehrgängen für 2027 Letzte Chance zur Teilnahme am Safe Sport-Workshop am 26. Oktober",
+      "translated": true
     },
     {
       "title": "The Line: 7 Budget-Friendly Players for Fantasy Frisbee",
@@ -809,27 +896,33 @@
       "image": "https://usaultimate.org/wp-content/uploads/2022/10/ClubNats_2018_SC6_10-18-18_16-02-53-ZF-7541-60499-1-001-e1665593244644.jpg"
     },
     {
-      "title": "Campionati Italiani Ultimate: Riparte la stagione Mixed",
+      "title": "Ultimate Italian Championships: The Mixed season starts again",
       "url": "https://flyingdisc.it/news/ultimate/2026/6019/",
-      "summary": "30 squadre al via: 12 in Serie A e 18 in Serie B. Prima tappa domenica 25 ottobre tra Parma, Cernusco sul Naviglio, Padova e Riccione. Il campionato si concluderà il 21 e 22 novembre a Padova. Domenica 25 ottobre iniziano i Campionati Italiani Ultimate Mixed…",
+      "summary": "30 teams at the start: 12 in Serie A and 18 in Serie B. First stage on Sunday 25 October between Parma, Cernusco sul Naviglio, Padua and Riccione. The championship will end on 21 and 22 November in Padua. The Italian Ultimate Mixed Championships begin on…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-10-21",
       "added": "2026-10-22",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/10/Copertine-Articolo-Blog-1.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/10/Copertine-Articolo-Blog-1.jpg",
+      "original_title": "Campionati Italiani Ultimate: Riparte la stagione Mixed",
+      "original_summary": "30 squadre al via: 12 in Serie A e 18 in Serie B. Prima tappa domenica 25 ottobre tra Parma, Cernusco sul Naviglio, Padova e Riccione. Il campionato si concluderà il 21 e 22 novembre a Padova. Domenica 25 ottobre iniziano i Campionati Italiani Ultimate Mixed…",
+      "translated": true
     },
     {
-      "title": "第8回全日本ガッツクラブチーム選手権大会・全日本大学ガッツ選手権大会 大会特設ページ",
+      "title": "8th All Japan Guts Club Team Championship/All Japan University Guts Championship Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/10/20/2026alljapangutsclubteam-university-main/",
-      "summary": "大会趣旨 フライングディスク競技「ガッツ」において、クラブチームおよび大学チームの日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 第8回全日本ガッツクラブチーム選手権大会 2026年12月12日(土)-[...] The post 第8回全日本ガッツクラブチーム選手権大会・全日本大学ガッツ選手権大会 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament This is a national tournament to determine the best club and university teams in Japan in the flying disc competition \"Guts.\" Official Sponsor Tournament Information 8th All Japan Guts Club Team Championship Saturday, December 12…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-10-20",
-      "added": "2026-10-22"
+      "added": "2026-10-22",
+      "original_title": "第8回全日本ガッツクラブチーム選手権大会・全日本大学ガッツ選手権大会 大会特設ページ",
+      "original_summary": "大会趣旨 フライングディスク競技「ガッツ」において、クラブチームおよび大学チームの日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 第8回全日本ガッツクラブチーム選手権大会 2026年12月12日(土)-[...] The post 第8回全日本ガッツクラブチーム選手権大会・全日本大学ガッツ選手権大会 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "The Line: 7 Key Nationals Pool Play Rematches",
@@ -844,26 +937,32 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/09/Pro_Champs_20260906101829KL8_4429-ZF-3978-54208-1-001.jpg"
     },
     {
-      "title": "WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）日本代表特設ページ",
+      "title": "WFDF2027 World Flying Disc Individual All-Around Championship (2027 WOC) Special page for Japan representative",
       "url": "https://www.jfda.or.jp/2026/10/17/wfdf2027-japan-nationalteam-woc-main/",
-      "summary": "2027年9月に日本・熊本県水俣市にて開催される「WFDF2027世界フライングディスク個人総合選手権大会 （2027WOC）」に派遣する日本代表に関する特設ページです。 大会情報 WFDF2027 世界フライングディス[...] The post WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）日本代表特設ページ first appeared on JFDA .",
+      "summary": "This is a special page about the Japanese representative who will be dispatched to the \"WFDF 2027 World Flying Disc Individual All-Around Championship (2027 WOC)\" to be held in Minamata City, Kumamoto Prefecture, Japan in September 2027. Tournament…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-10-17",
-      "added": "2026-10-19"
+      "added": "2026-10-19",
+      "original_title": "WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）日本代表特設ページ",
+      "original_summary": "2027年9月に日本・熊本県水俣市にて開催される「WFDF2027世界フライングディスク個人総合選手権大会 （2027WOC）」に派遣する日本代表に関する特設ページです。 大会情報 WFDF2027 世界フライングディス[...] The post WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）日本代表特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）日本代表特設ページ",
+      "title": "WFDF2027 Asia-Oceania Ultimate Club Team Championship (2027AOUCC) Japan National Team Special Page",
       "url": "https://www.jfda.or.jp/2026/10/17/wfdf2027-japan-nationalteam-aoucc-main/",
-      "summary": "2027年に開催予定の「WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）」に派遣する日本代表に関する特設ページです。 大会情報 WFDF2027 アジア・オセアニアアルティメ[...] The post WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）日本代表特設ページ first appeared on JFDA .",
+      "summary": "This is a special page about the Japanese representative who will be dispatched to the \"WFDF2027 Asia-Oceania Ultimate Club Team Championship (2027AOUCC)\" scheduled to be held in 2027. Tournament Information WFDF2027 Asia/Oceania Ultimate",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-10-16",
-      "added": "2026-10-19"
+      "added": "2026-10-19",
+      "original_title": "WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）日本代表特設ページ",
+      "original_summary": "2027年に開催予定の「WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）」に派遣する日本代表に関する特設ページです。 大会情報 WFDF2027 アジア・オセアニアアルティメ[...] The post WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）日本代表特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "The Line: 7 Nationals Droughts that Could Be Snapped in Each Division",
@@ -938,38 +1037,47 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/10/DL-Thumbnail-10.13.2026.jpg"
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 1, Oktober 2026",
+      "title": "Frisbee sports news splitter October 1, 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-1-oktober-2026/",
-      "summary": "Aufruf zur Teilnahme am Safe Sport-Workshop kostenfrei Erfolgreiche Tagung der Deutschen Frisbeesport-Jugend Kids-Seite des kicker-Portals informiert über Ultimate Frisbee Münstersche Zeitung feiert Deutsche Meisterin im Discgolf Martje Sumowski",
+      "summary": "Call to participate in the Safe Sport workshop free of charge Successful conference of the German Frisbee sports youth Kids page of the kicker portal provides information about Ultimate Frisbee Münstersche Zeitung celebrates German champion in disc golf…",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-10-09",
-      "added": "2026-10-12"
+      "added": "2026-10-12",
+      "original_title": "Frisbeesport-Nachrichtensplitter 1, Oktober 2026",
+      "original_summary": "Aufruf zur Teilnahme am Safe Sport-Workshop kostenfrei Erfolgreiche Tagung der Deutschen Frisbeesport-Jugend Kids-Seite des kicker-Portals informiert über Ultimate Frisbee Münstersche Zeitung feiert Deutsche Meisterin im Discgolf Martje Sumowski",
+      "translated": true
     },
     {
-      "title": "Indoorsaison 2027: Saisongebühr, Anmeldung und Ausrichtersuche",
+      "title": "Indoor season 2027: season fee, registration and organizer search",
       "url": "https://www.frisbeesportverband.de/indoorsaison-2027-saisongebuehr-anmeldung-und-ausrichtersuche/",
-      "summary": "Erste Turnierorte der kommenden Indoor-Saison stehen fest. Vielen Dank an alle Teams die sich bereits um die Ausrichtung einer Indoorliga …",
+      "summary": "The first tournament locations for the coming indoor season have been determined. Many thanks to all the teams who are already organizing an indoor league...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-10-08",
-      "added": "2026-10-08"
+      "added": "2026-10-08",
+      "original_title": "Indoorsaison 2027: Saisongebühr, Anmeldung und Ausrichtersuche",
+      "original_summary": "Erste Turnierorte der kommenden Indoor-Saison stehen fest. Vielen Dank an alle Teams die sich bereits um die Ausrichtung einer Indoorliga …",
+      "translated": true
     },
     {
-      "title": "CIBU 2026: Risultati Finali a Caorle",
+      "title": "CIBU 2026: Final Results in Caorle",
       "url": "https://flyingdisc.it/news/ultimate/2026/6009/",
-      "summary": "BFD BBK e Bronx in Love campioni italiani di Beach Ultimate nelle divisioni Open e Mixed. A One Tribe e Ichnos i premi Spirit of the Game. Si sono conclusi domenica 27 settembre, sulla Spiaggia di Levante di Caorle, i Campionati Italiani di Beach Ultimate…",
+      "summary": "BFD BBK and Bronx in Love Italian Beach Ultimate champions in the Open and Mixed divisions. One Tribe and Ichnos receive Spirit of the Game awards. The Italian Ultimate Beach Championships ended on Sunday 27 September on the Levante beach in Caorle…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-10-08",
       "added": "2026-10-12",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/10/Copertine-Articolo-Blog.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/10/Copertine-Articolo-Blog.jpg",
+      "original_title": "CIBU 2026: Risultati Finali a Caorle",
+      "original_summary": "BFD BBK e Bronx in Love campioni italiani di Beach Ultimate nelle divisioni Open e Mixed. A One Tribe e Ichnos i premi Spirit of the Game. Si sono conclusi domenica 27 settembre, sulla Spiaggia di Levante di Caorle, i Campionati Italiani di Beach Ultimate…",
+      "translated": true
     },
     {
       "title": "WFDF takes part in key international sports governance meetings in Lausanne",
@@ -996,15 +1104,18 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/10/Beach-Champs-20260509132750KWL_0628-ZF-7822-41330-1-009-header-1200x450.jpg"
     },
     {
-      "title": "Pré-sélection EdF Séniors (EUC 2027 Vichy)",
+      "title": "EdF Seniors pre-selection (EUC 2027 Vichy)",
       "url": "https://www.ff-flyingdisc.fr/2026/10/06/pre-selection-edf-seniors-euc-2027-vichy/",
-      "summary": "La liste des athlètes pré-sélectionné.e.s a été communiquée aux clubs. Vous pouvez la retrouver en cliquant ici. Le prochain stage de sélection des équipes de France se déroulera les samedi 24 et dimanche 25 octobre 2026 au CRJS de Blois. – Début du stage…",
+      "summary": "The list of pre-selected athletes has been communicated to the clubs. You can find it by clicking here. The next French team selection course will take place on Saturday October 24 and Sunday October 25, 2026 at the CRJS in Blois. – Start of the internship…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-10-06",
-      "added": "2026-10-08"
+      "added": "2026-10-08",
+      "original_title": "Pré-sélection EdF Séniors (EUC 2027 Vichy)",
+      "original_summary": "La liste des athlètes pré-sélectionné.e.s a été communiquée aux clubs. Vous pouvez la retrouver en cliquant ici. Le prochain stage de sélection des équipes de France se déroulera les samedi 24 et dimanche 25 octobre 2026 au CRJS de Blois. – Début du stage…",
+      "translated": true
     },
     {
       "title": "Here Are The Mixed Pools at 2026 Club Nationals",
@@ -1043,26 +1154,32 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/09/Pro-Champs-20260906130641KWL_7315-ZF-2041-46711-1-002.jpg"
     },
     {
-      "title": "第14回全日本ミックスアルティメット選手権大会 大会特設ページ",
+      "title": "14th All Japan Mixed Ultimate Championship Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/10/05/2026alljapan-mixed-ultimate-main/",
-      "summary": "大会趣旨 フライングディスク競技「アルティメット」において、ミックス部門の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 2026年12月5日(土)-6日(日) 静岡県掛川市 つま恋リゾート彩の郷 開催[...] The post 第14回全日本ミックスアルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament This is a national tournament to determine the best in Japan in the mixed category of the flying disc competition ``Ultimate.'' Official Sponsor Tournament Information December 5th (Sat) - 6th (Sun), 2026 Held at Tsumagoi Resort Sai…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-10-05",
-      "added": "2026-10-05"
+      "added": "2026-10-05",
+      "original_title": "第14回全日本ミックスアルティメット選手権大会 大会特設ページ",
+      "original_summary": "大会趣旨 フライングディスク競技「アルティメット」において、ミックス部門の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 2026年12月5日(土)-6日(日) 静岡県掛川市 つま恋リゾート彩の郷 開催[...] The post 第14回全日本ミックスアルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）日本代表監督・コーチについて",
+      "title": "About the WFDF2027 Asia-Oceania Ultimate Club Team Championship (2027AOUCC) Japan National Team Manager/Coach",
       "url": "https://www.jfda.or.jp/2026/10/05/2027aoucc-headcoach/",
-      "summary": "2027年に開催予定の「WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会(2027AOUCC)」に派遣する日本代表監督・コーチを決定しましたので、お知らせいたします。ベストを尽くし本大会に臨みます[...] The post WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）日本代表監督・コーチについて first appeared on JFDA .",
+      "summary": "We would like to inform you that we have decided on the manager and coach of the Japanese national team to be dispatched to the WFDF2027 Asia-Oceania Ultimate Club Team Championship (2027AOUCC) scheduled to be held in 2027. I will do my best for this…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-10-05",
-      "added": "2026-10-05"
+      "added": "2026-10-05",
+      "original_title": "WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）日本代表監督・コーチについて",
+      "original_summary": "2027年に開催予定の「WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会(2027AOUCC)」に派遣する日本代表監督・コーチを決定しましたので、お知らせいたします。ベストを尽くし本大会に臨みます[...] The post WFDF2027 アジア・オセアニアアルティメットクラブチーム選手権大会（2027AOUCC）日本代表監督・コーチについて first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "WFDF Signs United Against Online Abuse Charter to Protect Global Community",
@@ -1077,15 +1194,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/10/UAOA-x-WFDF-1-scaled.jpg"
     },
     {
-      "title": "Umgang mit Herausforderungen",
+      "title": "Dealing with challenges",
       "url": "https://www.frisbeesportverband.de/umgang-mit-herausforderungen/",
-      "summary": "Erfolgreicher Lehrgang des Frauen Masters Ultimate-Nationalteams in Eppelheim Am 26./27. September 2026 fand in Eppelheim bei Heidelberg ein offenes Trainingslager …",
+      "summary": "Successful course of the women's masters ultimate national team in Eppelheim on 26/27. An open training camp took place in Eppelheim near Heidelberg in September 2026...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-10-01",
-      "added": "2026-10-01"
+      "added": "2026-10-01",
+      "original_title": "Umgang mit Herausforderungen",
+      "original_summary": "Erfolgreicher Lehrgang des Frauen Masters Ultimate-Nationalteams in Eppelheim Am 26./27. September 2026 fand in Eppelheim bei Heidelberg ein offenes Trainingslager …",
+      "translated": true
     },
     {
       "title": "Mexico Debuts Ultimate at the National School Games",
@@ -1135,39 +1255,48 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/09/MidAtlanticRegionals_Highlights_Sunday_20260927_124832_DAF_-ZF-8149-06811-1-007.jpg"
     },
     {
-      "title": "Road to Germany: 102 convocati per le Nazionali Italiane Ultimate verso gli Europei 2027",
+      "title": "Road to Germany: 102 players called up for the Ultimate Italian National Teams towards the 2027 European Championships",
       "url": "https://flyingdisc.it/news/2026/6002/",
-      "summary": "Definiti i gruppi Women, Mixed, Open e gli staff tecnici per la prossima stagione. Primo raduno il 14 novembre a Bologna. Il percorso triennale punta alla qualificazione ai World Games 2029. Il progetto Road to Germany entra in una nuova fase. Con la…",
+      "summary": "The Women, Mixed, Open groups and technical staff have been defined for next season. First meeting on November 14th in Bologna. The three-year path aims to qualify for the 2029 World Games. The Road to Germany project enters a new phase. With the…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-09-30",
       "added": "2026-10-01",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/cropped-Copertine-Articolo-Blog-1.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/cropped-Copertine-Articolo-Blog-1.jpg",
+      "original_title": "Road to Germany: 102 convocati per le Nazionali Italiane Ultimate verso gli Europei 2027",
+      "original_summary": "Definiti i gruppi Women, Mixed, Open e gli staff tecnici per la prossima stagione. Primo raduno il 14 novembre a Bologna. Il percorso triennale punta alla qualificazione ai World Games 2029. Il progetto Road to Germany entra in una nuova fase. Con la…",
+      "translated": true
     },
     {
-      "title": "Road to Germany: 102 convocati per le Nazionali Italiane Ultimate verso gli Europei 2027",
+      "title": "Road to Germany: 102 players called up for the Ultimate Italian National Teams towards the 2027 European Championships",
       "url": "https://flyingdisc.it/news/ultimate/2026/6002/",
-      "summary": "Definiti i gruppi Women, Mixed, Open e gli staff tecnici per la prossima stagione. Primo raduno il 14 novembre a Bologna. Il percorso triennale punta alla qualificazione ai World Games 2029. Il progetto Road to Germany entra in una nuova fase. Con la…",
+      "summary": "The Women, Mixed, Open groups and technical staff have been defined for next season. First meeting on November 14th in Bologna. The three-year path aims to qualify for the 2029 World Games. The Road to Germany project enters a new phase. With the…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-09-30",
       "added": "2026-10-12",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/cropped-Copertine-Articolo-Blog-1.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/cropped-Copertine-Articolo-Blog-1.jpg",
+      "original_title": "Road to Germany: 102 convocati per le Nazionali Italiane Ultimate verso gli Europei 2027",
+      "original_summary": "Definiti i gruppi Women, Mixed, Open e gli staff tecnici per la prossima stagione. Primo raduno il 14 novembre a Bologna. Il percorso triennale punta alla qualificazione ai World Games 2029. Il progetto Road to Germany entra in una nuova fase. Con la…",
+      "translated": true
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 7, September 2026",
+      "title": "Frisbee sports news splitter September 7, 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-7-september-2026/",
-      "summary": "Neue DFV-Sitzungsprotokolle online verfügbar Deutsche Teams beim 25. europäischen Ultimate-Clubfinale in Wroclaw Lena Alter und Martin Cronacher siegen bei 7. Harz Open Ultimate Frisbee und Discgolf am Oberstufen-Gymnasium Bruchköbel",
+      "summary": "New DFV meeting minutes available online German teams at the 25th European Ultimate Club Final in Wroclaw Lena Alter and Martin Cronacher win the 7th Harz Open Ultimate Frisbee and disc golf at the Bruchköbel high school",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-30",
-      "added": "2026-10-01"
+      "added": "2026-10-01",
+      "original_title": "Frisbeesport-Nachrichtensplitter 7, September 2026",
+      "original_summary": "Neue DFV-Sitzungsprotokolle online verfügbar Deutsche Teams beim 25. europäischen Ultimate-Clubfinale in Wroclaw Lena Alter und Martin Cronacher siegen bei 7. Harz Open Ultimate Frisbee und Discgolf am Oberstufen-Gymnasium Bruchköbel",
+      "translated": true
     },
     {
       "title": "USA Ultimate Seeking Candidates for Board of Directors",
@@ -1194,15 +1323,18 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/09/Womens-Pools.png"
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 6, September 2026",
+      "title": "Frisbeesport News Splitter 6, September 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-6-september-2026/",
-      "summary": "Spirit-Siegerteams der Jugend Ultimate DM bekannt gegeben Neue Ultimate Frisbee-Angebote bei Lübeck und in Bochum Familie.de empfiehlt Ultimate Frisbee für Kinder Mitteilungsblatt würdigt die Ultimate-Jugend des TV Bad Rappenau",
+      "summary": "Spirit winning teams of the Youth Ultimate DM announced New Ultimate Frisbee offers in Lübeck and Bochum Familie.de recommends Ultimate Frisbee for children Bulletin honors the Ultimate Youth of TV Bad Rappenau",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-29",
-      "added": "2026-10-05"
+      "added": "2026-10-05",
+      "original_title": "Frisbeesport-Nachrichtensplitter 6, September 2026",
+      "original_summary": "Spirit-Siegerteams der Jugend Ultimate DM bekannt gegeben Neue Ultimate Frisbee-Angebote bei Lübeck und in Bochum Familie.de empfiehlt Ultimate Frisbee für Kinder Mitteilungsblatt würdigt die Ultimate-Jugend des TV Bad Rappenau",
+      "translated": true
     },
     {
       "title": "Club National Championships 2026 Qualifying Thread",
@@ -1229,15 +1361,18 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/09/LehighValleyInvite2026_BZ_20260801_04607-ZF-1115-88145-1-007.jpg"
     },
     {
-      "title": "Neue DFV-Kaderkriterien veröffentlicht",
+      "title": "New DFV squad criteria published",
       "url": "https://www.frisbeesportverband.de/neue-dfv-kaderkriterien-veroeffentlicht/",
-      "summary": "Der neue DFV-Bereich Leistungssport unter der Leitung von Sportdirektorin Carolin Ruth hat nach vier Monaten der Beschäftigung einen ersten Meilenstein …",
+      "summary": "The new DFV competitive sports department under the leadership of sports director Carolin Ruth has reached its first milestone after four months of employment...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-23",
-      "added": "2026-09-24"
+      "added": "2026-09-24",
+      "original_title": "Neue DFV-Kaderkriterien veröffentlicht",
+      "original_summary": "Der neue DFV-Bereich Leistungssport unter der Leitung von Sportdirektorin Carolin Ruth hat nach vier Monaten der Beschäftigung einen ersten Meilenstein …",
+      "translated": true
     },
     {
       "title": "Mailbag: Swiping a Bid, TCT Tweaks, Score & Receive",
@@ -1264,107 +1399,134 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/09/Screenshot-2026-09-23-at-10.08.26-AM.jpg"
     },
     {
-      "title": "Timo Hartmann behauptet sich gegen Simon Lizotte",
+      "title": "Timo Hartmann holds his own against Simon Lizotte",
       "url": "https://www.frisbeesportverband.de/timo-hartmann-behauptet-sich-gegen-simon-lizotte/",
-      "summary": "Episches Battle in der Open Division der Discgolf-DM im brandenburgischen Sallgast – Martje Sumowski gewinnt ersten DM-Titel – Jugendtitel U18 …",
+      "summary": "Epic battle in the Open Division of the Disc Golf DM in Sallgast, Brandenburg – Martje Sumowski wins first DM title – U18 youth title…",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-22",
-      "added": "2026-09-24"
+      "added": "2026-09-24",
+      "original_title": "Timo Hartmann behauptet sich gegen Simon Lizotte",
+      "original_summary": "Episches Battle in der Open Division der Discgolf-DM im brandenburgischen Sallgast – Martje Sumowski gewinnt ersten DM-Titel – Jugendtitel U18 …",
+      "translated": true
     },
     {
-      "title": "Mondiali Freestyle 2026: oro per Montanari, Nizzo e Prati, altri 2 argenti a Monaco",
+      "title": "Freestyle World Championships 2026: gold for Montanari, Nizzo and Prati, 2 more silvers in Monaco",
       "url": "https://flyingdisc.it/news/2026/5997/",
-      "summary": "Il trio italiano conquista il titolo Open Co-op. Nizzo e Prati sono secondi nell’Open Pairs, mentre Prati sale sul podio anche nel Mixed con Ilka Simon. Nel ranking mondiale Open, Riccardo Montanari è 1° e sono 4 gli italiani nella top 10. Un titolo mondiale…",
+      "summary": "The Italian trio wins the Open Co-op title. Nizzo and Prati are second in the Open Pairs, while Prati also gets on the podium in the Mixed with Ilka Simon. In the Open world ranking, Riccardo Montanari is 1st and there are 4 Italians in the top 10. A world…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-09-22",
       "added": "2026-09-24",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/cropped-Copertine-Articolo-Blog.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/cropped-Copertine-Articolo-Blog.jpg",
+      "original_title": "Mondiali Freestyle 2026: oro per Montanari, Nizzo e Prati, altri 2 argenti a Monaco",
+      "original_summary": "Il trio italiano conquista il titolo Open Co-op. Nizzo e Prati sono secondi nell’Open Pairs, mentre Prati sale sul podio anche nel Mixed con Ilka Simon. Nel ranking mondiale Open, Riccardo Montanari è 1° e sono 4 gli italiani nella top 10. Un titolo mondiale…",
+      "translated": true
     },
     {
-      "title": "Mondiali Freestyle 2026: oro per Montanari, Nizzo e Prati, altri 2 argenti a Monaco",
+      "title": "Freestyle World Championships 2026: gold for Montanari, Nizzo and Prati, 2 more silvers in Monaco",
       "url": "https://flyingdisc.it/news/freestyle/2026/5997/",
-      "summary": "Il trio italiano conquista il titolo Open Co-op. Nizzo e Prati sono secondi nell’Open Pairs, mentre Prati sale sul podio anche nel Mixed con Ilka Simon. Nel ranking mondiale Open, Riccardo Montanari è 1° e sono 4 gli italiani nella top 10. Un titolo mondiale…",
+      "summary": "The Italian trio wins the Open Co-op title. Nizzo and Prati are second in the Open Pairs, while Prati also gets on the podium in the Mixed with Ilka Simon. In the Open world ranking, Riccardo Montanari is 1st and there are 4 Italians in the top 10. A world…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-09-22",
       "added": "2026-10-15",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/cropped-Copertine-Articolo-Blog.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/cropped-Copertine-Articolo-Blog.jpg",
+      "original_title": "Mondiali Freestyle 2026: oro per Montanari, Nizzo e Prati, altri 2 argenti a Monaco",
+      "original_summary": "Il trio italiano conquista il titolo Open Co-op. Nizzo e Prati sono secondi nell’Open Pairs, mentre Prati sale sul podio anche nel Mixed con Ilka Simon. Nel ranking mondiale Open, Riccardo Montanari è 1° e sono 4 gli italiani nella top 10. Un titolo mondiale…",
+      "translated": true
     },
     {
-      "title": "DM-Jugendtitel für Bad Rappenau, München und Leipzig",
+      "title": "DM youth titles for Bad Rappenau, Munich and Leipzig",
       "url": "https://www.frisbeesportverband.de/dm-jugendtitel-fuer-bad-rappenau-muenchen-und-leipzig/",
-      "summary": "Erfolgreiche Deutsche Jugend Ultimate-Meisterschaften im September 2026 in Chemnitz In Chemnitz hat am Wochenende 19. und 20. September 2026 die …",
+      "summary": "Successful German Youth Ultimate Championships in September 2026 in Chemnitz In Chemnitz on the weekend of September 19th and 20th, 2026 the ...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-21",
-      "added": "2026-09-21"
+      "added": "2026-09-21",
+      "original_title": "DM-Jugendtitel für Bad Rappenau, München und Leipzig",
+      "original_summary": "Erfolgreiche Deutsche Jugend Ultimate-Meisterschaften im September 2026 in Chemnitz In Chemnitz hat am Wochenende 19. und 20. September 2026 die …",
+      "translated": true
     },
     {
-      "title": "2026年度JFDAゲームアドバイザー講習会のお知らせ",
+      "title": "Announcement of 2026 JFDA Game Advisor Seminar",
       "url": "https://www.jfda.or.jp/2026/09/22/jfda-gameadvisor-clinic-2026/",
-      "summary": "はじめに アルティメットは、各選手のスピリット・オブ・ザ・ゲーム（SOTG）をベースとした自己審判制（セルフジャッジ）にて試合が実施されるスポーツです。そのセルフジャッジをより高い水準で実現させるため、昨今の世界大会では[...] The post 2026年度JFDAゲームアドバイザー講習会のお知らせ first appeared on JFDA .",
+      "summary": "Introduction Ultimate is a sport where matches are self-judged based on each player's Spirit of the Game (SOTG). In order to achieve a higher level of self-judgment, the recent world championships",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-09-21",
-      "added": "2026-09-24"
+      "added": "2026-09-24",
+      "original_title": "2026年度JFDAゲームアドバイザー講習会のお知らせ",
+      "original_summary": "はじめに アルティメットは、各選手のスピリット・オブ・ザ・ゲーム（SOTG）をベースとした自己審判制（セルフジャッジ）にて試合が実施されるスポーツです。そのセルフジャッジをより高い水準で実現させるため、昨今の世界大会では[...] The post 2026年度JFDAゲームアドバイザー講習会のお知らせ first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "WFDF2027世界U24アルティメット選手権大会(2027WU24) チームスタッフ選考について",
+      "title": "WFDF2027 World U24 Ultimate Championship (2027WU24) Team Staff Selection",
       "url": "https://www.jfda.or.jp/2026/09/19/2027-japan-nationalteam-wu24-teamstaff-application/",
-      "summary": "2027年6月に日本・茨城県神栖市にて開催される「WFDF2027世界U24アルティメット選手権大会（2027WU24）」に向けて、代表チームを支えてくださるスタッフを広く募集し、多くの皆様と共に世界と戦うチームづくりを[...] The post WFDF2027世界U24アルティメット選手権大会(2027WU24) チームスタッフ選考について first appeared on JFDA .",
+      "summary": "In preparation for the \"WFDF 2027 World U24 Ultimate Championship (2027WU24)\" to be held in Kamisu City, Ibaraki Prefecture, Japan in June 2027, we are widely recruiting staff to support the national team, and together with many of you we will build a team…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-09-19",
-      "added": "2026-09-21"
+      "added": "2026-09-21",
+      "original_title": "WFDF2027世界U24アルティメット選手権大会(2027WU24) チームスタッフ選考について",
+      "original_summary": "2027年6月に日本・茨城県神栖市にて開催される「WFDF2027世界U24アルティメット選手権大会（2027WU24）」に向けて、代表チームを支えてくださるスタッフを広く募集し、多くの皆様と共に世界と戦うチームづくりを[...] The post WFDF2027世界U24アルティメット選手権大会(2027WU24) チームスタッフ選考について first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 5, September 2026",
+      "title": "Frisbeesport News Splitter 5, September 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-5-september-2026/",
-      "summary": "Aufruf zur Bewerbung für Ultimate-Nationalteams der Erwachsenen U20 Open Ultimate-Nationalteam ruft zum Tryout auf Prominenter Feature Flight zum Auftakt der Discgolf-DM Vorbericht zur Jugend Ultimate-DM im September in Chemnitz",
+      "summary": "Call for applications for adult ultimate national teams U20 Open Ultimate national team calls for tryouts Prominent feature flight at the start of the Disc Golf DM Preliminary report on the youth Ultimate DM in September in Chemnitz",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-18",
-      "added": "2026-09-21"
+      "added": "2026-09-21",
+      "original_title": "Frisbeesport-Nachrichtensplitter 5, September 2026",
+      "original_summary": "Aufruf zur Bewerbung für Ultimate-Nationalteams der Erwachsenen U20 Open Ultimate-Nationalteam ruft zum Tryout auf Prominenter Feature Flight zum Auftakt der Discgolf-DM Vorbericht zur Jugend Ultimate-DM im September in Chemnitz",
+      "translated": true
     },
     {
-      "title": "WTDGC 2026: l’Italia chiude al 26° posto i Mondiali a squadre di Disc Golf",
+      "title": "WTDGC 2026: Italy finishes the Disc Golf World Team Championships in 26th place",
       "url": "https://flyingdisc.it/news/2026/5986/",
-      "summary": "La Nazionale italiana ha concluso al 26° posto della divisione Open i WFDF World Team Disc Golf Championships 2026, disputati dall’8 al 12 settembre a Vilnius, in Lituania. Il percorso azzurro si è articolato su 8 round, con incontri di singolo e doppio che…",
+      "summary": "The Italian national team finished in 26th place in the Open division at the WFDF World Team Disc Golf Championships 2026, played from 8 to 12 September in Vilnius, Lithuania. The Italian route was divided into 8 rounds, with singles and doubles matches that…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-09-17",
       "added": "2026-09-17",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/Italia-ai-Mondiali-di-disc-golf-2026.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/Italia-ai-Mondiali-di-disc-golf-2026.jpg",
+      "original_title": "WTDGC 2026: l’Italia chiude al 26° posto i Mondiali a squadre di Disc Golf",
+      "original_summary": "La Nazionale italiana ha concluso al 26° posto della divisione Open i WFDF World Team Disc Golf Championships 2026, disputati dall’8 al 12 settembre a Vilnius, in Lituania. Il percorso azzurro si è articolato su 8 round, con incontri di singolo e doppio che…",
+      "translated": true
     },
     {
-      "title": "WTDGC 2026: l’Italia chiude al 26° posto i Mondiali a squadre di Disc Golf",
+      "title": "WTDGC 2026: Italy finishes the Disc Golf World Team Championships in 26th place",
       "url": "https://flyingdisc.it/news/disc-golf/2026/5986/",
-      "summary": "La Nazionale italiana ha concluso al 26° posto della divisione Open i WFDF World Team Disc Golf Championships 2026, disputati dall’8 al 12 settembre a Vilnius, in Lituania. Il percorso azzurro si è articolato su 8 round, con incontri di singolo e doppio che…",
+      "summary": "The Italian national team finished in 26th place in the Open division at the WFDF World Team Disc Golf Championships 2026, played from 8 to 12 September in Vilnius, Lithuania. The Italian route was divided into 8 rounds, with singles and doubles matches that…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-09-17",
       "added": "2026-10-19",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/Italia-ai-Mondiali-di-disc-golf-2026.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/Italia-ai-Mondiali-di-disc-golf-2026.jpg",
+      "original_title": "WTDGC 2026: l’Italia chiude al 26° posto i Mondiali a squadre di Disc Golf",
+      "original_summary": "La Nazionale italiana ha concluso al 26° posto della divisione Open i WFDF World Team Disc Golf Championships 2026, disputati dall’8 al 12 settembre a Vilnius, in Lituania. Il percorso azzurro si è articolato su 8 round, con incontri di singolo e doppio che…",
+      "translated": true
     },
     {
       "title": "WFDF Publishes Para Disc Golf Technical Rules and Regulations",
@@ -1402,28 +1564,34 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/09/2026NorCalSectionals_RC_20260913_130342_109-ZF-9617-95033-1-002-header-1200x450.jpg"
     },
     {
-      "title": "CIBU 2026: a Caorle i Campionati Italiani di Beach Ultimate, il 26 e 27 settembre",
+      "title": "CIBU 2026: the Italian Beach Ultimate Championships in Caorle, on 26 and 27 September",
       "url": "https://flyingdisc.it/news/2026/5992/",
-      "summary": "15 squadre Open e 10 Mixed sulla Spiaggia di Levante. Per la prima volta l’evento si svolgerà in contemporanea con i campionati austriaci di beach ultimate, nella stessa sede. La Spiaggia di Levante di Caorle ospiterà, sabato 26 e domenica 27 settembre, i…",
+      "summary": "15 Open and 10 Mixed teams on the Spiaggia di Levante. For the first time the event will take place simultaneously with the Austrian beach ultimate championships, in the same venue. The Levante Beach of Caorle will host, on Saturday 26th and Sunday 27th…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-09-17",
       "added": "2026-09-17",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/Campionati-Italiani-Beach-Ultimate.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/Campionati-Italiani-Beach-Ultimate.jpg",
+      "original_title": "CIBU 2026: a Caorle i Campionati Italiani di Beach Ultimate, il 26 e 27 settembre",
+      "original_summary": "15 squadre Open e 10 Mixed sulla Spiaggia di Levante. Per la prima volta l’evento si svolgerà in contemporanea con i campionati austriaci di beach ultimate, nella stessa sede. La Spiaggia di Levante di Caorle ospiterà, sabato 26 e domenica 27 settembre, i…",
+      "translated": true
     },
     {
-      "title": "CIBU 2026: a Caorle i Campionati Italiani di Beach Ultimate, il 26 e 27 settembre",
+      "title": "CIBU 2026: the Italian Beach Ultimate Championships in Caorle, on 26 and 27 September",
       "url": "https://flyingdisc.it/news/ultimate/2026/5992/",
-      "summary": "15 squadre Open e 10 Mixed sulla Spiaggia di Levante. Per la prima volta l’evento si svolgerà in contemporanea con i campionati austriaci di beach ultimate, nella stessa sede. La Spiaggia di Levante di Caorle ospiterà, sabato 26 e domenica 27 settembre, i…",
+      "summary": "15 Open and 10 Mixed teams on the Spiaggia di Levante. For the first time the event will take place simultaneously with the Austrian beach ultimate championships, in the same venue. The Levante Beach of Caorle will host, on Saturday 26th and Sunday 27th…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-09-17",
       "added": "2026-10-15",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/Campionati-Italiani-Beach-Ultimate.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/09/Campionati-Italiani-Beach-Ultimate.jpg",
+      "original_title": "CIBU 2026: a Caorle i Campionati Italiani di Beach Ultimate, il 26 e 27 settembre",
+      "original_summary": "15 squadre Open e 10 Mixed sulla Spiaggia di Levante. Per la prima volta l’evento si svolgerà in contemporanea con i campionati austriaci di beach ultimate, nella stessa sede. La Spiaggia di Levante di Caorle ospiterà, sabato 26 e domenica 27 settembre, i…",
+      "translated": true
     },
     {
       "title": "2026 Club Awards Watchlist",
@@ -1462,15 +1630,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/09/wtdgc-2026-lithuania-scaled.jpg"
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 4, September 2026",
+      "title": "Frisbeesport News Splitter 4, September 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-4-september-2026/",
-      "summary": "Gute Presse für Rollstuhl Ultimate-Workshop im November in Hamburg Jubiläumsturnier 30 Jahre Ultimate im September in Halle an der Saale Ultimate Frisbee beim Open Sports Day in Neubeckum Sat.1 Bayern berichtet von Ultimate beim TV Kempten",
+      "summary": "Good press for wheelchair Ultimate workshop in November in Hamburg Anniversary tournament 30 years of Ultimate in September in Halle an der Saale Ultimate Frisbee at the Open Sports Day in Neubeckum Sat.1 Bayern reports on Ultimate on TV Kempten",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-15",
-      "added": "2026-09-17"
+      "added": "2026-09-17",
+      "original_title": "Frisbeesport-Nachrichtensplitter 4, September 2026",
+      "original_summary": "Gute Presse für Rollstuhl Ultimate-Workshop im November in Hamburg Jubiläumsturnier 30 Jahre Ultimate im September in Halle an der Saale Ultimate Frisbee beim Open Sports Day in Neubeckum Sat.1 Bayern berichtet von Ultimate beim TV Kempten",
+      "translated": true
     },
     {
       "title": "Club Power Rankings [9/16/26]",
@@ -1485,16 +1656,19 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2017/02/Ultiworld-Power-Rankings.png"
     },
     {
-      "title": "Championnats du Monde de Disc Golf par équipes : la France dans le Top 10 mondial",
+      "title": "Disc Golf World Team Championships: France in the world Top 10",
       "url": "https://www.ff-flyingdisc.fr/2026/09/15/championnats-du-monde-de-disc-golf-par-equipes-la-france-dans-le-top-10-mondial/",
-      "summary": "Les Championnats du Monde de Disc Golf par équipes 2026 se sont déroulés du 08 au 12 septembre 2026 à Vilnius en Lituanie. Les deux équipes de France, en divisions Open et Master, ont affronté les meilleures nations mondiales sur deux parcours de 18 trous. Au…",
+      "summary": "The 2026 Disc Golf World Team Championships took place from September 8 to 12, 2026 in Vilnius, Lithuania. The two French teams, in the Open and Master divisions, faced the best nations in the world on two 18-hole courses. At…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-09-15",
       "added": "2026-09-17",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/09/Roster-DG-09-2026.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/09/Roster-DG-09-2026.png",
+      "original_title": "Championnats du Monde de Disc Golf par équipes : la France dans le Top 10 mondial",
+      "original_summary": "Les Championnats du Monde de Disc Golf par équipes 2026 se sont déroulés du 08 au 12 septembre 2026 à Vilnius en Lituanie. Les deux équipes de France, en divisions Open et Master, ont affronté les meilleures nations mondiales sur deux parcours de 18 trous. Au…",
+      "translated": true
     },
     {
       "title": "A Safe Space First: Redefining Empowerment in Philippine Ultimate",
@@ -1521,15 +1695,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/09/wtdgc-2026-champions-scaled.jpg"
     },
     {
-      "title": "Heidees Damen und MUC Open on top",
+      "title": "Heidees ladies and MUC Open on top",
       "url": "https://www.frisbeesportverband.de/heidees-damen-und-muc-open-on-top/",
-      "summary": "Die Ultimate-Teams der Heidees Damen (TV Eppelheim, Foto oben) und des Munich Ultimate Club (ESV München) gewinnen 2026 ihre ersten …",
+      "summary": "The ultimate teams of the Heidees Damen (TV Eppelheim, photo above) and the Munich Ultimate Club (ESV Munich) will win their first...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-14",
-      "added": "2026-09-17"
+      "added": "2026-09-17",
+      "original_title": "Heidees Damen und MUC Open on top",
+      "original_summary": "Die Ultimate-Teams der Heidees Damen (TV Eppelheim, Foto oben) und des Munich Ultimate Club (ESV München) gewinnen 2026 ihre ersten …",
+      "translated": true
     },
     {
       "title": "Deep Look LIVE: Club Sectionals, Mailbag",
@@ -1652,27 +1829,33 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/09/WU24_20250625182407KWL_3902-ZF-5480-43978-1-003-header-1200x450.jpg"
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 3, September 2026",
+      "title": "Frisbeesport News Splitter 3, September 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-3-september-2026/",
-      "summary": "Aufruf zur Teilnahme am U27 Safe Sport-Workshop kostenfrei Leistungssport-Lehrgang U24 für den Ultimate Nachwuchskader I Jetzt noch anmelden für Ultimate Nationalteam-Tryouts U17 und U20 Erster Strandtag Frisbeesport erfolgreich durchgeführt",
+      "summary": "Call to participate in the U27 Safe Sport workshop free of charge Competitive sports course U24 for the Ultimate youth squad I Register now for Ultimate national team tryouts U17 and U20 First beach day Frisbee sport successfully completed",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-10",
-      "added": "2026-09-14"
+      "added": "2026-09-14",
+      "original_title": "Frisbeesport-Nachrichtensplitter 3, September 2026",
+      "original_summary": "Aufruf zur Teilnahme am U27 Safe Sport-Workshop kostenfrei Leistungssport-Lehrgang U24 für den Ultimate Nachwuchskader I Jetzt noch anmelden für Ultimate Nationalteam-Tryouts U17 und U20 Erster Strandtag Frisbeesport erfolgreich durchgeführt",
+      "translated": true
     },
     {
-      "title": "E-FlyingDisc évolue",
+      "title": "E-FlyingDisc evolves",
       "url": "https://www.ff-flyingdisc.fr/2026/09/09/e-flyingdisc-evolue/",
-      "summary": "Une interface repensée pour une expérience plus précise. Exalto fait évoluer E-FlyingDisc (Extranet fédéral) avec un nouveau visuel pour la page d’accueil et une nouvelle page « Profil / Compte ». Cette mise à jour a été pensée par le prestataire pour…",
+      "summary": "A redesigned interface for a more precise experience. Exalto is upgrading E-FlyingDisc (Federal Extranet) with a new visual for the home page and a new “Profile/Account” page. This update was designed by the service provider to…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-09-09",
       "added": "2026-09-10",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/09/ExaltoNew.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/09/ExaltoNew.png",
+      "original_title": "E-FlyingDisc évolue",
+      "original_summary": "Une interface repensée pour une expérience plus précise. Exalto fait évoluer E-FlyingDisc (Extranet fédéral) avec un nouveau visuel pour la page d’accueil et une nouvelle page « Profil / Compte ». Cette mise à jour a été pensée par le prestataire pour…",
+      "translated": true
     },
     {
       "title": "Club Power Rankings [9/9/26]",
@@ -1711,37 +1894,46 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/09/Pro_Champs_20260907102043KL8_7774-ZF-9239-01982-1-006-header-1200x450.jpg"
     },
     {
-      "title": "Zwei Ungeschlagene pro Division – und ein Wochenende, das alles entscheidet",
+      "title": "Two undefeated teams in each division – and one weekend that decides everything",
       "url": "https://www.frisbeesportverband.de/zwei-ungeschlagene-pro-division-und-ein-wochenende-das-alles-entscheidet/",
-      "summary": "Vorbericht zum Finalwochenende der Outdoor-Meisterschaften 2026, 12./13. September Nach dem ersten Spielwochenende Ende August steht in beiden Divisionen ein Bild …",
+      "summary": "Preliminary report on the final weekend of the 2026 outdoor championships, 12/13. September After the first weekend of games at the end of August, there is a picture in both divisions...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-08",
-      "added": "2026-09-10"
+      "added": "2026-09-10",
+      "original_title": "Zwei Ungeschlagene pro Division – und ein Wochenende, das alles entscheidet",
+      "original_summary": "Vorbericht zum Finalwochenende der Outdoor-Meisterschaften 2026, 12./13. September Nach dem ersten Spielwochenende Ende August steht in beiden Divisionen ein Bild …",
+      "translated": true
     },
     {
-      "title": "Frisbeesport-Nachrichtensplitter 2, September 2026",
+      "title": "Frisbeesport News Splitter 2, September 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-2-september-2026/",
-      "summary": "Discgolf Team-WM: Solider Auftakt gegen Spanien DelayMaster-Spende an DFV Freestyle-Abteilung Rollstuhl Ultimate-Workshop am 14. November in Hamburg WFDF veröffentlicht Paradiscgolf-Regularien",
+      "summary": "Discgolf Team World Championship: Solid start against Spain DelayMaster donation to DFV Freestyle Department Wheelchair Ultimate Workshop on November 14th in Hamburg WFDF publishes Paradiscgolf regulations",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-08",
-      "added": "2026-09-10"
+      "added": "2026-09-10",
+      "original_title": "Frisbeesport-Nachrichtensplitter 2, September 2026",
+      "original_summary": "Discgolf Team-WM: Solider Auftakt gegen Spanien DelayMaster-Spende an DFV Freestyle-Abteilung Rollstuhl Ultimate-Workshop am 14. November in Hamburg WFDF veröffentlicht Paradiscgolf-Regularien",
+      "translated": true
     },
     {
-      "title": "懲罰規程に基づく処分について（2026/09/07）",
+      "title": "Regarding punishment based on the disciplinary regulations (2026/09/07)",
       "url": "https://www.jfda.or.jp/2026/09/07/disciplinary-action-202609/",
-      "summary": "概要 当協会懲罰規程第8条に定める懲罰審査会において、以下の通り懲罰処分を決定したことを通知いたします。 対象者 6名 懲罰の種類 当協会が主催する競技会等への出場の一時停止 認定された違反行為 第51回全日本アルティメ[...] The post 懲罰規程に基づく処分について（2026/09/07） first appeared on JFDA .",
+      "summary": "Overview We would like to inform you that the disciplinary review committee stipulated in Article 8 of our association's disciplinary regulations has decided on the following disciplinary measures. Target: 6 people Type of punishment: Temporary suspension…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-09-07",
-      "added": "2026-09-07"
+      "added": "2026-09-07",
+      "original_title": "懲罰規程に基づく処分について（2026/09/07）",
+      "original_summary": "概要 当協会懲罰規程第8条に定める懲罰審査会において、以下の通り懲罰処分を決定したことを通知いたします。 対象者 6名 懲罰の種類 当協会が主催する競技会等への出場の一時停止 認定された違反行為 第51回全日本アルティメ[...] The post 懲罰規程に基づく処分について（2026/09/07） first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "Pro Championships 2026: Day Two Centering Pass",
@@ -1780,37 +1972,46 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/08/ESC_RD_20260823_247806-ZF-5914-83825-1-001.jpg"
     },
     {
-      "title": "Discgolf-Kräftemessen auf höchstem Niveau",
+      "title": "Disc golf competitions at the highest level",
       "url": "https://www.frisbeesportverband.de/discgolf-kraeftemessen-auf-hoechstem-niveau/",
-      "summary": "Vom 8. bis 12. September 2026 läuft im litauischen Vilnius die Team Discgolf-WM, erstmals getrennt nach Open und Masters Die …",
+      "summary": "The Team Disc Golf World Championship will take place in Vilnius, Lithuania from September 8th to 12th, 2026, for the first time separated into Open and Masters. The ...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-06",
-      "added": "2026-09-07"
+      "added": "2026-09-07",
+      "original_title": "Discgolf-Kräftemessen auf höchstem Niveau",
+      "original_summary": "Vom 8. bis 12. September 2026 läuft im litauischen Vilnius die Team Discgolf-WM, erstmals getrennt nach Open und Masters Die …",
+      "translated": true
     },
     {
-      "title": "Doppel-Bronze für deutsche U17-Mädchen und -Jungs, Teil 2 mit dem Nachbericht zum U17-Mädchen Team",
+      "title": "Double bronze for German U17 girls and boys, part 2 with the follow-up report on the U17 girls team",
       "url": "https://www.frisbeesportverband.de/doppel-bronze-fuer-deutsche-u17-maedchen-und-jungs-teil-2-mit-dem-nachbericht-zum-u17-maedchen-team/",
-      "summary": "Die deutsche Mädchen-Auswahl kämpfte sich bei der EYUC 2026 durch eine Gruppenphase mit Licht und Schatten, verlor im Halbfinale hauchdünn gegen Italien und drehte im kleinen Finale gegen Belgien einen 7-2-Vorsprung zum verdienten 11-7-Sieg.",
+      "summary": "The German girls' team fought its way through a group phase with light and shadows at the EYUC 2026, losing narrowly against Italy in the semi-finals and turning a 7-2 lead into a deserved 11-7 victory in the small final against Belgium.",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-05",
-      "added": "2026-09-07"
+      "added": "2026-09-07",
+      "original_title": "Doppel-Bronze für deutsche U17-Mädchen und -Jungs, Teil 2 mit dem Nachbericht zum U17-Mädchen Team",
+      "original_summary": "Die deutsche Mädchen-Auswahl kämpfte sich bei der EYUC 2026 durch eine Gruppenphase mit Licht und Schatten, verlor im Halbfinale hauchdünn gegen Italien und drehte im kleinen Finale gegen Belgien einen 7-2-Vorsprung zum verdienten 11-7-Sieg.",
+      "translated": true
     },
     {
-      "title": "Coaches und Spieler*innen für adult Ultimate Nationalteams gesucht",
+      "title": "Coaches and players wanted for adult ultimate national teams",
       "url": "https://www.frisbeesportverband.de/coaches-und-spielerinnen-fuer-adult-ultimate-nationalteams-gesucht/",
-      "summary": "Die Planungen für die kommende Saison laufen beim Deutschen Frisbeesport-Verband bereits auf Hochtouren – und dafür braucht es engagierte Menschen, die bereit sind, Verantwortung zu übernehmen. Ob an der Seitenlinie oder auf dem Feld: Die Adult Nationalteams…",
+      "summary": "Planning for the coming season is already in full swing at the German Frisbee Sports Association - and this requires committed people who are ready to take on responsibility. Whether on the sidelines or on the field: the adult national teams...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-09-04",
-      "added": "2026-09-14"
+      "added": "2026-09-14",
+      "original_title": "Coaches und Spieler*innen für adult Ultimate Nationalteams gesucht",
+      "original_summary": "Die Planungen für die kommende Saison laufen beim Deutschen Frisbeesport-Verband bereits auf Hochtouren – und dafür braucht es engagierte Menschen, die bereit sind, Verantwortung zu übernehmen. Ob an der Seitenlinie oder auf dem Feld: Die Adult Nationalteams…",
+      "translated": true
     },
     {
       "title": "Pro Championships Offer Chance to Secure Postseason Bids",
@@ -1825,16 +2026,19 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/09/ICC_20260731154455KL8_5583-ZF-0607-27157-1-001-header-1200x450.jpg"
     },
     {
-      "title": "L’Ultimate & le Disc Golf seront présents aux Jeux mondiaux en 2029",
+      "title": "Ultimate & Disc Golf will be present at the World Games in 2029",
       "url": "https://www.ff-flyingdisc.fr/2026/09/03/lultimate-le-disc-golf-seront-presents-aux-jeux-mondiaux-en-2029/",
-      "summary": "Les prochains Jeux mondiaux se dérouleront du 19 au 29 juillet 2029 à Karlsruhe (Allemagne). L’Association internationale des Jeux mondiaux (IWGA) a confirmé l’intégralité du programme sportif de cette édition, qui réunira près de 4 000 athlètes venus de plus…",
+      "summary": "The next World Games will take place from July 19 to 29, 2029 in Karlsruhe (Germany). The International World Games Association (IWGA) has confirmed the entire sports program for this edition, which will bring together nearly 4,000 athletes from more than…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-09-03",
       "added": "2026-09-07",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/09/JM29-1.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/09/JM29-1.png",
+      "original_title": "L’Ultimate & le Disc Golf seront présents aux Jeux mondiaux en 2029",
+      "original_summary": "Les prochains Jeux mondiaux se dérouleront du 19 au 29 juillet 2029 à Karlsruhe (Allemagne). L’Association internationale des Jeux mondiaux (IWGA) a confirmé l’intégralité du programme sportif de cette édition, qui réunira près de 4 000 athlètes venus de plus…",
+      "translated": true
     },
     {
       "title": "Both Disc Golf and Ultimate Confirmed for The World Games 2029 in Karlsruhe",
@@ -1849,15 +2053,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/09/twg2029-ultimate-disc-golf-scaled.jpg"
     },
     {
-      "title": "WTDGC 2026 en Lituanie",
+      "title": "WTDGC 2026 in Lithuania",
       "url": "https://www.ff-flyingdisc.fr/2026/09/02/wtdgc-2026-en-lituanie/",
-      "summary": "Les championnats du monde de disc golf par équipes WFDF 2026 (WTDGC) se dérouleront du 8 au 12 septembre 2026 à Vilnius (Lituanie). Vous trouverez ci-dessous toutes les informations nécessaires pour suivre cette compétition. Résumé : Pendant cinq jours de…",
+      "summary": "The 2026 WFDF World Disc Golf Team Championships (WTDGC) will take place September 8-12, 2026 in Vilnius, Lithuania. Below you will find all the information you need to follow this competition. Summary: For five days of…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-09-02",
-      "added": "2026-09-03"
+      "added": "2026-09-03",
+      "original_title": "WTDGC 2026 en Lituanie",
+      "original_summary": "Les championnats du monde de disc golf par équipes WFDF 2026 (WTDGC) se dérouleront du 8 au 12 septembre 2026 à Vilnius (Lituanie). Vous trouverez ci-dessous toutes les informations nécessaires pour suivre cette compétition. Résumé : Pendant cinq jours de…",
+      "translated": true
     },
     {
       "title": "WFDF Impact Program Empowers Local Youth Coaches in Gatagara, Rwanda Through Ultimate Workshop",
@@ -1896,27 +2103,33 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/09/DL-Thumbnail-9.2.2026.jpg"
     },
     {
-      "title": "第3回全日本ディスクゴルフマッチプレー選手権大会 大会特設ページ",
+      "title": "3rd All Japan Disc Golf Match Play Championship Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/09/01/2026alljapan-discgolf-matchplay-main/",
-      "summary": "大会趣旨 フライングディスク競技「ディスクゴルフ」において、マッチプレー形式の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 2026年11月14日（土）-15日（日） 公式練習日（任意）：2026年1[...] The post 第3回全日本ディスクゴルフマッチプレー選手権大会 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament This is a national tournament to determine the best in Japan in the match play format of the flying disc competition ``Disc Golf.'' Official Sponsor Tournament Information November 14th (Sat) - 15th (Sun), 2026 Official practice date…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-08-31",
-      "added": "2026-09-03"
+      "added": "2026-09-03",
+      "original_title": "第3回全日本ディスクゴルフマッチプレー選手権大会 大会特設ページ",
+      "original_summary": "大会趣旨 フライングディスク競技「ディスクゴルフ」において、マッチプレー形式の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 2026年11月14日（土）-15日（日） 公式練習日（任意）：2026年1[...] The post 第3回全日本ディスクゴルフマッチプレー選手権大会 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "Le Pass Sport revient pour la saison 2026/2027",
+      "title": "The Sport Pass returns for the 2026/2027 season",
       "url": "https://www.ff-flyingdisc.fr/2026/08/31/le-pass-sport-revient-pour-la-saison-2026-2027/",
-      "summary": "Le dispositif du Pass Sport évolue pour la rentrée 2026 avec une aide portée à 50 €, un public élargi et une aide complémentaire destinée aux familles modestes. Attendu par les familles et par l’ensemble du mouvement sportif, le retour des enfants de 6 à 13…",
+      "summary": "The Sports Pass system is evolving for the start of the 2026 school year with aid increased to €50, a wider audience and additional aid intended for low-income families. Expected by families and the entire sports movement, the return of children aged 6 to…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-08-31",
       "added": "2026-08-31",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/pass-sport-2026-jpg-49945_0.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/pass-sport-2026-jpg-49945_0.jpg",
+      "original_title": "Le Pass Sport revient pour la saison 2026/2027",
+      "original_summary": "Le dispositif du Pass Sport évolue pour la rentrée 2026 avec une aide portée à 50 €, un public élargi et une aide complémentaire destinée aux familles modestes. Attendu par les familles et par l’ensemble du mouvement sportif, le retour des enfants de 6 à 13…",
+      "translated": true
     },
     {
       "title": "Breaking Barriers: How English Competency is Reshaping Ultimate in Japan",
@@ -1991,16 +2204,19 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/08/20260822OH_0829-ZF-8639-73303-1-001-header.jpg"
     },
     {
-      "title": "Staffs des équipes de France Juniors (Il ne vous reste que quelques jours pour candidater) :",
+      "title": "Staff of the France Juniors teams (You only have a few days left to apply):",
       "url": "https://www.ff-flyingdisc.fr/2026/08/27/il-ne-vous-reste-que-quelques-jours-pour-candidater-staffs-des-equipes-de-france-juniors/",
-      "summary": "Vous souhaitez accompagner la prochaine génération des Équipes de France ? Il est encore temps de rejoindre l’aventure ! Les projets concernés : La FFFD recherche les futurs staffs des Équipes de France Juniors pour les prochaines échéances internationales…",
+      "summary": "Do you want to support the next generation of French teams? There is still time to join the adventure! The projects concerned: The FFFD is looking for future staff of the French Junior Teams for the next international events…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-08-27",
       "added": "2026-08-27",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/787935341_18188940025396718_6454399201132667483_n-Copie-3.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/787935341_18188940025396718_6454399201132667483_n-Copie-3.jpg",
+      "original_title": "Staffs des équipes de France Juniors (Il ne vous reste que quelques jours pour candidater) :",
+      "original_summary": "Vous souhaitez accompagner la prochaine génération des Équipes de France ? Il est encore temps de rejoindre l’aventure ! Les projets concernés : La FFFD recherche les futurs staffs des Équipes de France Juniors pour les prochaines échéances internationales…",
+      "translated": true
     },
     {
       "title": "Sport for All Showcased at the 2026 Munich Frisbee Festival",
@@ -2159,15 +2375,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/08/wucc-2026-day6-scaled.png"
     },
     {
-      "title": "第9回全日本U21アルティメット選手権大会 大会特設ページ",
+      "title": "9th All Japan U21 Ultimate Championship Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/08/20/2026alljapan-u21-ultimate-main/",
-      "summary": "大会趣旨 フライングディスク競技「アルティメット」において、全国のU21世代の日本一を決定する全国大会です。 オフィシャルスポンサー 地区予選 北海道・東北地区予選 2026年10月10日(土)-11日(日) 福島県楢葉[...] The post 第9回全日本U21アルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament This is a national tournament to determine the best U21 generation in Japan in the flying disc competition \"Ultimate.\" Official Sponsor Regional Preliminary Hokkaido/Tohoku Regional Preliminary October 10th (Sat) - 11th (Sun), 2026…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-08-20",
-      "added": "2026-08-24"
+      "added": "2026-08-24",
+      "original_title": "第9回全日本U21アルティメット選手権大会 大会特設ページ",
+      "original_summary": "大会趣旨 フライングディスク競技「アルティメット」において、全国のU21世代の日本一を決定する全国大会です。 オフィシャルスポンサー 地区予選 北海道・東北地区予選 2026年10月10日(土)-11日(日) 福島県楢葉[...] The post 第9回全日本U21アルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "WUCC 2026: Cutting to Eight in Each Division (Day Five Recap)",
@@ -2326,39 +2545,48 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/08/Club_Champs_20251026123525KZL_4374-ZF-2567-21414-1-001-header-1200x450.jpg"
     },
     {
-      "title": "Les Bleuets brillent aux Championnats d’Europe U17 à Vienne",
+      "title": "The Bleuets shine at the U17 European Championships in Vienna",
       "url": "https://www.ff-flyingdisc.fr/2026/08/13/les-bleuets-brillent-aux-championnats-deurope-u17-a-vienne/",
-      "summary": "La relève française a une nouvelle fois démontré tout son talent lors des Championnats d’Europe U17 d’Ultimate disputés du 3 au 8 août à Vienne (Autriche). Face aux meilleures nations continentales, les équipes de France ont porté haut les couleurs…",
-      "source": "FFDF France",
-      "source_key": "ffdf",
-      "region": "France",
-      "lang": "fr",
-      "published": "2026-08-13",
-      "added": "2026-08-13"
-    },
-    {
-      "title": "Championnats du Monde des Clubs 2026 : 6 clubs français en lice !",
-      "url": "https://www.ff-flyingdisc.fr/2026/08/13/championnats-du-monde-des-clubs-2026-6-clubs-francais-en-lice/",
-      "summary": "Du 15 au 22 août 2026 à Limerick (Irlande), les meilleurs clubs d’Ultimate de la planète se retrouveront pour les Championnats du Monde des Clubs. La FFFD adresse tous ses encouragements à nos six représentants qui porteront les couleurs françaises au plus…",
+      "summary": "The next generation of French players once again demonstrated all their talent during the U17 European Ultimate Championships held from August 3 to 8 in Vienna (Austria). Facing the best continental nations, the French teams wore their colors high…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-08-13",
       "added": "2026-08-13",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/limerick-26-1.png"
+      "original_title": "Les Bleuets brillent aux Championnats d’Europe U17 à Vienne",
+      "original_summary": "La relève française a une nouvelle fois démontré tout son talent lors des Championnats d’Europe U17 d’Ultimate disputés du 3 au 8 août à Vienne (Autriche). Face aux meilleures nations continentales, les équipes de France ont porté haut les couleurs…",
+      "translated": true
     },
     {
-      "title": "Cap sur les Championnats du Monde de Disc Golf en Lituanie",
+      "title": "2026 Club World Championships: 6 French clubs in the running!",
+      "url": "https://www.ff-flyingdisc.fr/2026/08/13/championnats-du-monde-des-clubs-2026-6-clubs-francais-en-lice/",
+      "summary": "From August 15 to 22, 2026 in Limerick (Ireland), the best Ultimate clubs on the planet will meet for the World Club Championships. The FFFD sends all its encouragement to our six representatives who will wear the French colors at most...",
+      "source": "FFDF France",
+      "source_key": "ffdf",
+      "region": "France",
+      "lang": "fr",
+      "published": "2026-08-13",
+      "added": "2026-08-13",
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/limerick-26-1.png",
+      "original_title": "Championnats du Monde des Clubs 2026 : 6 clubs français en lice !",
+      "original_summary": "Du 15 au 22 août 2026 à Limerick (Irlande), les meilleurs clubs d’Ultimate de la planète se retrouveront pour les Championnats du Monde des Clubs. La FFFD adresse tous ses encouragements à nos six représentants qui porteront les couleurs françaises au plus…",
+      "translated": true
+    },
+    {
+      "title": "Heading towards the Disc Golf World Championships in Lithuania",
       "url": "https://www.ff-flyingdisc.fr/2026/08/13/cap-sur-les-championnats-du-monde-de-disc-golf-en-lituanie/",
-      "summary": "Le prochain grand événement international de la Fédération se déroulera du 8 au 12 septembre à Vilnius, en Lituanie, avec les Championnats du Monde par équipes de Disc Golf. Cette édition 2026 s’annonce historique avec un nombre record de nations engagées et…",
+      "summary": "The Federation's next major international event will take place September 8-12 in Vilnius, Lithuania, with the Disc Golf World Team Championships. This 2026 edition promises to be historic with a record number of nations involved and...",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-08-13",
       "added": "2026-08-17",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/bIMWuRItQOy3zyu-JgpFOw-images-Copie.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/bIMWuRItQOy3zyu-JgpFOw-images-Copie.jpg",
+      "original_title": "Cap sur les Championnats du Monde de Disc Golf en Lituanie",
+      "original_summary": "Le prochain grand événement international de la Fédération se déroulera du 8 au 12 septembre à Vilnius, en Lituanie, avec les Championnats du Monde par équipes de Disc Golf. Cette édition 2026 s’annonce historique avec un nombre record de nations engagées et…",
+      "translated": true
     },
     {
       "title": "WUCC 2026: The Five Most Essential Worlds Storylines",
@@ -2397,19 +2625,22 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/08/FPAWFDF-WFC2026-scaled.jpg"
     },
     {
-      "title": "Challenge amateur Disc Golf 10 & 11 octobre 2026 Le Mans",
+      "title": "Amateur Disc Golf Challenge October 10 & 11, 2026 Le Mans",
       "url": "https://www.ff-flyingdisc.fr/2026/08/11/challenge-amateur-disc-golf-10-11-octobre-2026-le-mans/",
-      "summary": "Face au succès rencontré, la jauge du Challenge Amateur de Disc Golf organisé par le club des Mansgedisc les 10 et 11 octobre 2026, a été augmentée (140 → 180 joueurs). Il reste encore quelques places disponibles ! —————————————————– Le prochain Challenge…",
+      "summary": "Faced with the success encountered, the gauge of the Amateur Disc Golf Challenge organized by the Mansgedisc club on October 10 and 11, 2026, was increased (140 → 180 players). There are still a few places available! —————————————————– The next Challenge…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-08-11",
       "added": "2026-08-17",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/croppedimage-4c09f815f64c46c8bd724838f9e88108-1.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/croppedimage-4c09f815f64c46c8bd724838f9e88108-1.png",
+      "original_title": "Challenge amateur Disc Golf 10 & 11 octobre 2026 Le Mans",
+      "original_summary": "Face au succès rencontré, la jauge du Challenge Amateur de Disc Golf organisé par le club des Mansgedisc les 10 et 11 octobre 2026, a été augmentée (140 → 180 joueurs). Il reste encore quelques places disponibles ! —————————————————– Le prochain Challenge…",
+      "translated": true
     },
     {
-      "title": "EYUC 2026 – Argento per le Azzurre, quinto posto per gli Azzurri",
+      "title": "EYUC 2026 – Silver for the Azzurri, fifth place for the Azzurri",
       "url": "https://flyingdisc.it/news/ultimate/2026/5607/",
       "summary": "",
       "source": "FIFD Italia",
@@ -2418,18 +2649,24 @@
       "lang": "it",
       "published": "2026-08-10",
       "added": "2026-08-17",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/08/Copertine-Articolo-Blog-1.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/08/Copertine-Articolo-Blog-1.jpg",
+      "original_title": "EYUC 2026 – Argento per le Azzurre, quinto posto per gli Azzurri",
+      "original_summary": "",
+      "translated": true
     },
     {
-      "title": "Doppel-Bronze für deutsche U17 Mädchen und Jungs",
+      "title": "Double bronze for German U17 girls and boys",
       "url": "https://www.frisbeesportverband.de/doppel-bronze-fuer-deutsche-u17-maedchen-und-jungs/",
-      "summary": "Die beiden U17 Nationalteams des Deutschen Frisbeesportverbands krönen ihre Saison 2026 mit Medaillen und zeigen zudem einen überdurchschnittlichen Spirit of the Game.",
+      "summary": "The two U17 national teams of the German Frisbee Sports Association will crown their 2026 season with medals and also show an above-average spirit of the game.",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-08-10",
-      "added": "2026-08-13"
+      "added": "2026-08-13",
+      "original_title": "Doppel-Bronze für deutsche U17 Mädchen und Jungs",
+      "original_summary": "Die beiden U17 Nationalteams des Deutschen Frisbeesportverbands krönen ihre Saison 2026 mit Medaillen und zeigen zudem einen überdurchschnittlichen Spirit of the Game.",
+      "translated": true
     },
     {
       "title": "Development of Youth Ultimate Programs Focus of 2026 EUF Conference",
@@ -2444,15 +2681,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/08/EUF-youth-AUT-scaled.jpg"
     },
     {
-      "title": "Zweimal Gold für Team D bei heimischer Freestyle-WM",
+      "title": "Two gold medals for Team D at the local Freestyle World Championships",
       "url": "https://www.frisbeesportverband.de/zweimal-gold-fuer-team-d-bei-heimischer-freestyle-wm/",
-      "summary": "Frisbee Festival München mit spannenden Turnierentscheidungen bei großer Publikumsbeteiligung zu Ende gegangen – Neben Freestyle-WM auch DDC-DM, Discgolf-Turnier und Ultimate …",
+      "summary": "Frisbee Festival Munich ended with exciting tournament decisions with large audience participation - In addition to the Freestyle World Cup, also DDC-DM, disc golf tournament and ultimate...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-08-07",
-      "added": "2026-08-10"
+      "added": "2026-08-10",
+      "original_title": "Zweimal Gold für Team D bei heimischer Freestyle-WM",
+      "original_summary": "Frisbee Festival München mit spannenden Turnierentscheidungen bei großer Publikumsbeteiligung zu Ende gegangen – Neben Freestyle-WM auch DDC-DM, Discgolf-Turnier und Ultimate …",
+      "translated": true
     },
     {
       "title": "YCC 2026: Seven Hills Stay Sovereign, Superior Take Silver (U-20 Girls Final Recap)",
@@ -2479,50 +2719,62 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/08/DAF-ICC_Sunday_MensFinal_Highlights-20260802-102409-2706-ZF-7943-47357-1-003.jpg"
     },
     {
-      "title": "Ouverture des candidatures aux équipes de France – EUC 2027 Vichy & U24 Mixte Kamisu",
+      "title": "Opening of applications for French teams – EUC 2027 Vichy & U24 Mixed Kamisu",
       "url": "https://www.ff-flyingdisc.fr/2026/08/07/ouverture-des-candidatures-aux-equipes-de-france-euc-2027-vichy-u24-mixte-kamisu/",
-      "summary": "Rejoignez les équipes de France d’Ultimate ! Suite à la nomination des staffs des équipes de France Open, Mixte, Féminine et U24 Mixte, la FFFD souhaite engager les meilleures équipes possibles pour représenter la France à Vichy du 03 au 10 juillet 2027 et à…",
+      "summary": "Join the French Ultimate teams! Following the appointment of the staff of the French Open, Mixed, Women's and U24 Mixed teams, the FFFD wishes to hire the best possible teams to represent France in Vichy from July 3 to 10, 2027 and…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-08-07",
       "added": "2026-08-10",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/IMG-20260807-WA0002-Copie.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/IMG-20260807-WA0002-Copie.jpg",
+      "original_title": "Ouverture des candidatures aux équipes de France – EUC 2027 Vichy & U24 Mixte Kamisu",
+      "original_summary": "Rejoignez les équipes de France d’Ultimate ! Suite à la nomination des staffs des équipes de France Open, Mixte, Féminine et U24 Mixte, la FFFD souhaite engager les meilleures équipes possibles pour représenter la France à Vichy du 03 au 10 juillet 2027 et à…",
+      "translated": true
     },
     {
-      "title": "Formez-vous à l’encadrement des jeunes avec la WFDF Academy",
+      "title": "Train yourself in youth management with the WFDF Academy",
       "url": "https://www.ff-flyingdisc.fr/2026/08/07/formez-vous-a-lencadrement-des-jeunes-avec-la-wfdf-academy/",
-      "summary": "La World Flying Disc Federation (WFDF) en partenariat avec ICOACHKIDS, a développé une offre de formation en ligne dédiée à l’encadrement et au développement des enfants et des jeunes pratiquants. Plus de vingt nouveaux modules de formation viennent compléter…",
+      "summary": "The World Flying Disc Federation (WFDF) in partnership with ICOACHKIDS, has developed an online training offer dedicated to the supervision and development of children and young practitioners. More than twenty new training modules complete…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-08-07",
       "added": "2026-08-10",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/icoachkids_WFDF.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/08/icoachkids_WFDF.jpg",
+      "original_title": "Formez-vous à l’encadrement des jeunes avec la WFDF Academy",
+      "original_summary": "La World Flying Disc Federation (WFDF) en partenariat avec ICOACHKIDS, a développé une offre de formation en ligne dédiée à l’encadrement et au développement des enfants et des jeunes pratiquants. Plus de vingt nouveaux modules de formation viennent compléter…",
+      "translated": true
     },
     {
-      "title": "WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）の日本開催が決定しました",
+      "title": "It has been decided that the WFDF2027 World Flying Disc Individual All-Around Championship (2027WOC) will be held in Japan.",
       "url": "https://www.jfda.or.jp/2026/08/06/wfdf2027%e4%b8%96%e7%95%8c%e3%83%95%e3%83%a9%e3%82%a4%e3%83%b3%e3%82%b0%e3%83%87%e3%82%a3%e3%82%b9%e3%82%af%e5%80%8b%e4%ba%ba%e7%b7%8f%e5%90%88%e9%81%b8%e6%89%8b%e6%a8%a9%e5%a4%a7%e4%bc%9a%ef%bc%88202/",
-      "summary": "概要 世界フライングディスク連盟 (WFDF) は、WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）を、2027年9月19日 (日) 〜24日 (金) の日程で、熊本県水俣市にて開催することを公[...] The post WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）の日本開催が決定しました first appeared on JFDA .",
+      "summary": "Overview The World Flying Disc Federation (WFDF) has announced that the WFDF 2027 World Flying Disc Individual Overall Championship (2027WOC) will be held from September 19th (Sunday) to September 24th (Friday), 2027 in Minamata City, Kumamoto Prefecture.",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-08-06",
-      "added": "2026-08-10"
+      "added": "2026-08-10",
+      "original_title": "WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）の日本開催が決定しました",
+      "original_summary": "概要 世界フライングディスク連盟 (WFDF) は、WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）を、2027年9月19日 (日) 〜24日 (金) の日程で、熊本県水俣市にて開催することを公[...] The post WFDF2027世界フライングディスク個人総合選手権大会（2027WOC）の日本開催が決定しました first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "Tiefseetaucher verteidigen den Titel",
+      "title": "Deep sea divers defend the title",
       "url": "https://www.frisbeesportverband.de/deutsche-meisterschaft-mixed-2026-tiefseetaucher-verteidigen-den-titel/",
-      "summary": "Deutsche Meisterschaften im Mixed Ultimate erfolgreich zu Ende gegangen Am zweiten DM-Wochenende Anfang August wurden zunächst die letzten beiden Gruppenspiele …",
+      "summary": "German Championships in Mixed Ultimate came to a successful end The last two group games were played on the second DM weekend at the beginning of August...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-08-06",
-      "added": "2026-08-10"
+      "added": "2026-08-10",
+      "original_title": "Tiefseetaucher verteidigen den Titel",
+      "original_summary": "Deutsche Meisterschaften im Mixed Ultimate erfolgreich zu Ende gegangen Am zweiten DM-Wochenende Anfang August wurden zunächst die letzten beiden Gruppenspiele …",
+      "translated": true
     },
     {
       "title": "From the Park to the Himalayas: How a Simple Plastic Disc is Changing Lives in Nepal",
@@ -2537,15 +2789,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/08/NEP-impact-webpost-scaled.jpg"
     },
     {
-      "title": "Frisbeesport Nachrichtensplitter eins, August 2026",
+      "title": "Frisbee sports news splitter one, August 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-eins-august-2026/",
-      "summary": "Zwischenergebnisse der Jugend Ultimate-EM in Östereich Final Lead Berlin Open 2026 online",
+      "summary": "Interim results of the Youth Ultimate European Championship in Austria Final Lead Berlin Open 2026 online",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-08-06",
-      "added": "2026-08-13"
+      "added": "2026-08-13",
+      "original_title": "Frisbeesport Nachrichtensplitter eins, August 2026",
+      "original_summary": "Zwischenergebnisse der Jugend Ultimate-EM in Östereich Final Lead Berlin Open 2026 online",
+      "translated": true
     },
     {
       "title": "“Caring Climate” Course Added to WFDF Academy",
@@ -2584,15 +2839,18 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/08/20260803_143802_R6__5322.CR3_YCC-ZF-9220-97056-1-003-header-1200x450.jpg"
     },
     {
-      "title": "WFDF2026世界チームディスクゴルフ選手権大会（2026WTDGC）日本代表メンバー",
+      "title": "WFDF2026 World Team Disc Golf Championship (2026WTDGC) Japan representative members",
       "url": "https://www.jfda.or.jp/2026/08/04/wfdf2026_wtdgc_member_open/",
-      "summary": "2026年9月にリトアニア・ビリニュスにて開催される「WFDF2026世界チームディスクゴルフ選手権大会（2026WTDGC）」に派遣するディスクゴルフ日本代表メンバーをお知らせいたします。 選手 #06シメル 航シメル[...] The post WFDF2026世界チームディスクゴルフ選手権大会（2026WTDGC）日本代表メンバー first appeared on JFDA .",
+      "summary": "We would like to inform you of the members of the Japanese disc golf team who will be dispatched to the \"WFDF2026 World Team Disc Golf Championship (2026WTDGC)\" to be held in Vilnius, Lithuania in September 2026. Player #06 Schimel Wataru Schimel",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-08-04",
-      "added": "2026-08-10"
+      "added": "2026-08-10",
+      "original_title": "WFDF2026世界チームディスクゴルフ選手権大会（2026WTDGC）日本代表メンバー",
+      "original_summary": "2026年9月にリトアニア・ビリニュスにて開催される「WFDF2026世界チームディスクゴルフ選手権大会（2026WTDGC）」に派遣するディスクゴルフ日本代表メンバーをお知らせいたします。 選手 #06シメル 航シメル[...] The post WFDF2026世界チームディスクゴルフ選手権大会（2026WTDGC）日本代表メンバー first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "WFDF Officially Confirms and Publishes Technical Rules for Dodge Disc",
@@ -2655,19 +2913,22 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/08/DAF-ICC_Sunday_MensFinal_Highlights-20260802-102409-2706-ZF-7943-47357-1-003.jpg"
     },
     {
-      "title": "EYUC 2026 – Al via gli Europei Under 17 a Vienna",
+      "title": "EYUC 2026 – The Under 17 European Championships begin in Vienna",
       "url": "https://flyingdisc.it/news/featured/2026/5601/",
-      "summary": "Vienna, Austria, 3–8 agosto 2026 Dal 3 all’8 agosto Vienna ospita gli European Youth Ultimate Championships U17 2026, la rassegna continentale dedicata alle Nazionali giovanili Under 17 di Ultimate. La competizione si svolgerà presso l’ÖFB Campus di Seestadt…",
+      "summary": "Vienna, Austria, 3–8 August 2026 From 3 to 8 August Vienna hosts the European Youth Ultimate U17 Championships 2026, the continental event dedicated to the Under 17 Ultimate youth national teams. The competition will take place at the ÖFB Campus in Seestadt…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-08-03",
       "added": "2026-08-10",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/08/Copertine-Articolo-Blog.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/08/Copertine-Articolo-Blog.jpg",
+      "original_title": "EYUC 2026 – Al via gli Europei Under 17 a Vienna",
+      "original_summary": "Vienna, Austria, 3–8 agosto 2026 Dal 3 all’8 agosto Vienna ospita gli European Youth Ultimate Championships U17 2026, la rassegna continentale dedicata alle Nazionali giovanili Under 17 di Ultimate. La competizione si svolgerà presso l’ÖFB Campus di Seestadt…",
+      "translated": true
     },
     {
-      "title": "EYUC 2026 – Al via gli Europei Under 17 a Vienna",
+      "title": "EYUC 2026 – The Under 17 European Championships begin in Vienna",
       "url": "https://flyingdisc.it/news/ultimate/2026/5601/",
       "summary": "",
       "source": "FIFD Italia",
@@ -2676,7 +2937,10 @@
       "lang": "it",
       "published": "2026-08-03",
       "added": "2026-08-17",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/08/Copertine-Articolo-Blog.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/08/Copertine-Articolo-Blog.jpg",
+      "original_title": "EYUC 2026 – Al via gli Europei Under 17 a Vienna",
+      "original_summary": "",
+      "translated": true
     },
     {
       "title": "US Open 2026: Tiering the Contenders (Mixed Div. Day Two Recap)",
@@ -2930,15 +3194,18 @@
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2025/10/USAUltimate_YCC_08022025_BSG_2108-ZF-4873-20533-1-007.jpg"
     },
     {
-      "title": "Showdown im Mixed Ultimate: Alles bereit für die Finalwochenenden der Deutschen Meisterschaft 2026",
+      "title": "Showdown in Mixed Ultimate: Everything ready for the final weekends of the German Championships 2026",
       "url": "https://www.frisbeesportverband.de/showdown-im-mixed-ultimate-alles-bereit-fuer-die-finalwochenenden-der-deutschen-meisterschaft-2026/",
-      "summary": "Sechs Wochen nach dem Auftakt Mitte Juni geht die Deutsche Mixed-Meisterschaft in die Entscheidung. Am 25. und 26. Juli fallen …",
+      "summary": "Six weeks after the start in mid-June, the German Mixed Championship will be decided. On July 25th and 26th…",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-07-24",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Showdown im Mixed Ultimate: Alles bereit für die Finalwochenenden der Deutschen Meisterschaft 2026",
+      "original_summary": "Sechs Wochen nach dem Auftakt Mitte Juni geht die Deutsche Mixed-Meisterschaft in die Entscheidung. Am 25. und 26. Juli fallen …",
+      "translated": true
     },
     {
       "title": "WFDF Advances Para Sport Disciplines at 2026 IPC Annual Classification Meeting",
@@ -2989,30 +3256,36 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/07/world-youth-clubs-scaled.jpg"
     },
     {
-      "title": "Championnats du monde U20 d’Ultimate 2026 à Logroño",
+      "title": "2026 U20 Ultimate World Championships in Logroño",
       "url": "https://www.ff-flyingdisc.fr/2026/07/21/championnats-du-monde-u20-dultimate-2026-a-logrono/",
-      "summary": "Les équipes de France brillent sur la scène mondiale Logroño (Espagne), le 18 juillet 2026 La Fédération Française de Flying Disc (FFFD) est fière des performances réalisées par ses trois équipes de France U20 lors des Championnats du monde d’Ultimate…",
+      "summary": "The French teams shine on the world stage Logroño (Spain), July 18, 2026 The French Flying Disc Federation (FFFD) is proud of the performances achieved by its three French U20 teams during the Ultimate World Championships…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-07-21",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Championnats du monde U20 d’Ultimate 2026 à Logroño",
+      "original_summary": "Les équipes de France brillent sur la scène mondiale Logroño (Espagne), le 18 juillet 2026 La Fédération Française de Flying Disc (FFFD) est fière des performances réalisées par ses trois équipes de France U20 lors des Championnats du monde d’Ultimate…",
+      "translated": true
     },
     {
-      "title": "WJUC 2026: il bilancio finale delle Nazionali Under 20 ai Mondiali in Spagna",
+      "title": "WJUC 2026: the final balance of the Under 20 National Teams at the World Cup in Spain",
       "url": "https://flyingdisc.it/news/featured/2026/5593/",
-      "summary": "Logroño, Spagna, 11–18 luglio 2026 Dall’11 al 18 luglio Logroño ha ospitato i WFDF World Junior Ultimate Championships 2026, il principale appuntamento mondiale dedicato alle Nazionali Under 20 di Ultimate. L’Italia ha partecipato con due rappresentative…",
+      "summary": "Logroño, Spain, 11–18 July 2026 From 11 to 18 July Logroño hosted the WFDF World Junior Ultimate Championships 2026, the main global event dedicated to the Under 20 Ultimate National Teams. Italy participated with two representatives…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-07-20",
       "added": "2026-08-02",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/Copertine-Articolo-Blog-1.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/Copertine-Articolo-Blog-1.jpg",
+      "original_title": "WJUC 2026: il bilancio finale delle Nazionali Under 20 ai Mondiali in Spagna",
+      "original_summary": "Logroño, Spagna, 11–18 luglio 2026 Dall’11 al 18 luglio Logroño ha ospitato i WFDF World Junior Ultimate Championships 2026, il principale appuntamento mondiale dedicato alle Nazionali Under 20 di Ultimate. L’Italia ha partecipato con due rappresentative…",
+      "translated": true
     },
     {
-      "title": "WJUC 2026: il bilancio finale delle Nazionali Under 20 ai Mondiali in Spagna",
+      "title": "WJUC 2026: the final balance of the Under 20 National Teams at the World Cup in Spain",
       "url": "https://flyingdisc.it/news/ultimate/2026/5593/",
       "summary": "",
       "source": "FIFD Italia",
@@ -3021,7 +3294,10 @@
       "lang": "it",
       "published": "2026-07-20",
       "added": "2026-08-31",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/Copertine-Articolo-Blog-1.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/Copertine-Articolo-Blog-1.jpg",
+      "original_title": "WJUC 2026: il bilancio finale delle Nazionali Under 20 ai Mondiali in Spagna",
+      "original_summary": "",
+      "translated": true
     },
     {
       "title": "WFDF Board Approves Conditional Reinstatement Framework for the National Federations of Belarus and Russia",
@@ -3072,38 +3348,47 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/07/20250718UP_MastersMensIW056-ZF-7496-23842-1-001-header-1200x450.jpg"
     },
     {
-      "title": "Frisbeesport Nachrichtensplitter vier, Juli 2026",
+      "title": "Frisbeesport news splitter four, July 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-vier-juli-2026/",
-      "summary": "Zwischenergebnisse der Jugend Ultimate-WM in Spanien Fachartikel zu Ultimate in der Schule von Julius Wierichs in der Sportpraxis Kostenfreie Selbstlernkurse zu Jugendcoaching in der WFDF Academy Ontario Ultimate mit Schautafel zu In und Aus im Ultimate",
+      "summary": "Interim results of the Youth Ultimate World Championships in Spain Specialist article on ultimate in school by Julius Wierichs in sports practice Free self-study courses on youth coaching in the WFDF Academy Ontario Ultimate with a display board on the ins…",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-07-15",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Frisbeesport Nachrichtensplitter vier, Juli 2026",
+      "original_summary": "Zwischenergebnisse der Jugend Ultimate-WM in Spanien Fachartikel zu Ultimate in der Schule von Julius Wierichs in der Sportpraxis Kostenfreie Selbstlernkurse zu Jugendcoaching in der WFDF Academy Ontario Ultimate mit Schautafel zu In und Aus im Ultimate",
+      "translated": true
     },
     {
-      "title": "Zwei DM-Titel für Bianca Kostelova",
+      "title": "Two DM titles for Bianca Kostelova",
       "url": "https://www.frisbeesportverband.de/zwei-dm-titel-fuer-bianca-kostelova/",
-      "summary": "Erfolgreiche Freestyle Frisbee-DM vom 10. bis 12. Juli 2026 auf der Insel Grafenwerth Bei hochsommerlichen Temperaturen haben die Deutschen Meisterschaften …",
+      "summary": "Successful Freestyle Frisbee Championships from July 10th to 12th, 2026 on the island of Grafenwerth In mid-summer temperatures, the German Championships...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-07-14",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Zwei DM-Titel für Bianca Kostelova",
+      "original_summary": "Erfolgreiche Freestyle Frisbee-DM vom 10. bis 12. Juli 2026 auf der Insel Grafenwerth Bei hochsommerlichen Temperaturen haben die Deutschen Meisterschaften …",
+      "translated": true
     },
     {
       "title": "WJUC 2026 – Team Italy Day 4 Recap",
       "url": "https://flyingdisc.it/news/ultimate/2026/5586/",
-      "summary": "Quarta giornata di gare ai WFDF World Junior Ultimate Championships 2026 di Logroño e altra giornata estremamente positiva per le Nazionali Azzurre, protagoniste di tre importanti vittorie che consolidano il percorso dell’Italia nella competizione. Team Italy…",
+      "summary": "Fourth day of competition at the WFDF World Junior Ultimate Championships 2026 in Logroño and another extremely positive day for the Italian national teams, protagonists of three important victories that consolidate Italy's path in the competition. Team Italy…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-07-14",
       "added": "2026-08-02",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/ChatGPT-Image-14-lug-2026-22_03_00.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/ChatGPT-Image-14-lug-2026-22_03_00.jpg",
+      "original_title": "WJUC 2026 – Team Italy Day 4 Recap",
+      "original_summary": "Quarta giornata di gare ai WFDF World Junior Ultimate Championships 2026 di Logroño e altra giornata estremamente positiva per le Nazionali Azzurre, protagoniste di tre importanti vittorie che consolidano il percorso dell’Italia nella competizione. Team Italy…",
+      "translated": true
     },
     {
       "title": "USA Ultimate Releases Results of Participation Study",
@@ -3120,14 +3405,17 @@
     {
       "title": "WJUC 2026 – Team Italy Day 3 Recap",
       "url": "https://flyingdisc.it/news/ultimate/2026/5579/",
-      "summary": "Terzo giorno di Mondiale Under 20 a Logroño, con una giornata piena di partite importanti per entrambe le Nazionali Azzurre. Team Italy U20 Women Dopo la giornata di riposo, le Azzurre tornano in campo e conquistano due vittorie fondamentali nella Pool A…",
+      "summary": "Third day of the Under 20 World Cup in Logroño, with a day full of important matches for both Italian national teams. Team Italy U20 Women After the day of rest, the Azzurre return to the field and achieve two fundamental victories in Pool A…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-07-13",
       "added": "2026-08-02",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/ChatGPT-Image-13-lug-2026-18_45_05.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/ChatGPT-Image-13-lug-2026-18_45_05.jpg",
+      "original_title": "WJUC 2026 – Team Italy Day 3 Recap",
+      "original_summary": "Terzo giorno di Mondiale Under 20 a Logroño, con una giornata piena di partite importanti per entrambe le Nazionali Azzurre. Team Italy U20 Women Dopo la giornata di riposo, le Azzurre tornano in campo e conquistano due vittorie fondamentali nella Pool A…",
+      "translated": true
     },
     {
       "title": "USA Ultimate Affiliate Program Expands to 50",
@@ -3144,14 +3432,17 @@
     {
       "title": "WJUC 2026 – Team Italy Day 2 Recap",
       "url": "https://flyingdisc.it/news/ultimate/2026/5571/",
-      "summary": "Secondo giorno di Mondiale Under 20 a Logroño, in Spagna, con una giornata breve per Team Italy e una sola partita in programma per le Nazionali Azzurre. A scendere in campo è stata la Nazionale Open U20, impegnata nella seconda sfida della Pool B contro…",
+      "summary": "Second day of the Under 20 World Cup in Logroño, Spain, with a short day for Team Italy and only one match scheduled for the Italian National Team. The National Open U20 team took to the field, engaged in the second match of Pool B against…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-07-12",
       "added": "2026-08-02",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/ChatGPT-Image-13-lug-2026-00_27_56.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/ChatGPT-Image-13-lug-2026-00_27_56.jpg",
+      "original_title": "WJUC 2026 – Team Italy Day 2 Recap",
+      "original_summary": "Secondo giorno di Mondiale Under 20 a Logroño, in Spagna, con una giornata breve per Team Italy e una sola partita in programma per le Nazionali Azzurre. A scendere in campo è stata la Nazionale Open U20, impegnata nella seconda sfida della Pool B contro…",
+      "translated": true
     },
     {
       "title": "World U20 Championships begin in Logroño",
@@ -3168,14 +3459,17 @@
     {
       "title": "WJUC 2026 – Team Italy Day 1 Recap",
       "url": "https://flyingdisc.it/news/ultimate/2026/5567/",
-      "summary": "Si è aperta oggi a Logroño, in Spagna, l’edizione 2026 dei WFDF World Junior Ultimate Championships, i Mondiali Under 20 di Ultimate in programma dall’11 al 18 luglio. L’Italia, presente al torneo con due rappresentative nelle divisioni Women e Open, ha…",
+      "summary": "The 2026 edition of the WFDF World Junior Ultimate Championships, the Under 20 Ultimate World Championships scheduled from 11 to 18 July, opened today in Logroño, Spain. Italy, present at the tournament with two representatives in the Women and Open…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-07-11",
       "added": "2026-08-02",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/ChatGPT-Image-11-lug-2026-21_55_00.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/07/ChatGPT-Image-11-lug-2026-21_55_00.jpg",
+      "original_title": "WJUC 2026 – Team Italy Day 1 Recap",
+      "original_summary": "Si è aperta oggi a Logroño, in Spagna, l’edizione 2026 dei WFDF World Junior Ultimate Championships, i Mondiali Under 20 di Ultimate in programma dall’11 al 18 luglio. L’Italia, presente al torneo con due rappresentative nelle divisioni Women e Open, ha…",
+      "translated": true
     },
     {
       "title": "U-20 National Teams Head to World Championships in Spain",
@@ -3190,18 +3484,21 @@
       "image": "https://usaultimate.org/wp-content/uploads/2026/07/U-20-Team-Header-1200x450.jpg"
     },
     {
-      "title": "WJUC 2026 – Le Nazionali Under 20 volano ai Mondiali in Spagna",
+      "title": "WJUC 2026 – The Under 20 National Teams fly to the World Cup in Spain",
       "url": "https://flyingdisc.it/news/featured/2026/5563/",
-      "summary": "Logroño, Spagna, 11–18 luglio 2026 Dall’11 al 18 luglio 2026 la città di Logroño, in Spagna, ospiterà i WFDF World Junior Ultimate Championships 2026, il principale appuntamento mondiale dedicato alle nazionali Under 20 di Ultimate. L’evento riunirà alcune…",
+      "summary": "Logroño, Spain, 11–18 July 2026 From 11 to 18 July 2026, the city of Logroño, Spain, will host the WFDF World Junior Ultimate Championships 2026, the main global event dedicated to the Under 20 Ultimate national teams. The event will bring together some…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-07-09",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "WJUC 2026 – Le Nazionali Under 20 volano ai Mondiali in Spagna",
+      "original_summary": "Logroño, Spagna, 11–18 luglio 2026 Dall’11 al 18 luglio 2026 la città di Logroño, in Spagna, ospiterà i WFDF World Junior Ultimate Championships 2026, il principale appuntamento mondiale dedicato alle nazionali Under 20 di Ultimate. L’evento riunirà alcune…",
+      "translated": true
     },
     {
-      "title": "WJUC 2026 – Le Nazionali Under 20 volano ai Mondiali in Spagna",
+      "title": "WJUC 2026 – The Under 20 National Teams fly to the World Cup in Spain",
       "url": "https://flyingdisc.it/news/ultimate/2026/5563/",
       "summary": "",
       "source": "FIFD Italia",
@@ -3209,7 +3506,10 @@
       "region": "Italy",
       "lang": "it",
       "published": "2026-07-09",
-      "added": "2026-08-31"
+      "added": "2026-08-31",
+      "original_title": "WJUC 2026 – Le Nazionali Under 20 volano ai Mondiali in Spagna",
+      "original_summary": "",
+      "translated": true
     },
     {
       "title": "Road to Limerick: 136 clubs set for the 2026 World Ultimate Club Championships",
@@ -3225,15 +3525,18 @@
       "image": "https://wucc.sport/wp-content/uploads/2020/11/UL-Maguires-Pitches-aerial-e1607525902298-1024x506.jpg"
     },
     {
-      "title": "Frisbeesport Nachrichtensplitter drei, Juli 2026",
+      "title": "Frisbeesport news fragment three, July 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-drei-juli-2026/",
-      "summary": "Programm der Freestyle Frisbee-DM am 10.-12. Juli 2026 am Rhein bei Bonn Rollstuhl Ultimate-Workshops in München und in Hamburg Vereinsfinder auf der DFV-Homepage aktualisiert Neue*r DFV Datenschutzbeauftragte*r gesucht",
+      "summary": "Program of the Freestyle Frisbee DM on 10th-12th July 2026 on the Rhine near Bonn Wheelchair Ultimate workshops in Munich and Hamburg Club finder updated on the DFV homepage New DFV data protection officer wanted",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-07-09",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Frisbeesport Nachrichtensplitter drei, Juli 2026",
+      "original_summary": "Programm der Freestyle Frisbee-DM am 10.-12. Juli 2026 am Rhein bei Bonn Rollstuhl Ultimate-Workshops in München und in Hamburg Vereinsfinder auf der DFV-Homepage aktualisiert Neue*r DFV Datenschutzbeauftragte*r gesucht",
+      "translated": true
     },
     {
       "title": "Every result from WMUCC 2026",
@@ -3248,48 +3551,60 @@
       "curated": true
     },
     {
-      "title": "Das deutsche U17 Women Ultimate-Team auf dem Weg nach Wien",
+      "title": "The German U17 Women Ultimate team on the way to Vienna",
       "url": "https://www.frisbeesportverband.de/das-deutsche-u17-women-ultimate-team-auf-dem-weg-nach-wien/",
-      "summary": "Ende Juli reist die Deutschlandauswahl der U17-Mädchen nach Wien zur Jugend Ultimate-EM (EYUC, vom 1. bis 9. August 2026). Ein …",
+      "summary": "At the end of July, the Germany U17 girls selection will travel to Vienna for the Youth Ultimate European Championship (EYUC, from August 1st to 9th, 2026). A …",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-07-09",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Das deutsche U17 Women Ultimate-Team auf dem Weg nach Wien",
+      "original_summary": "Ende Juli reist die Deutschlandauswahl der U17-Mädchen nach Wien zur Jugend Ultimate-EM (EYUC, vom 1. bis 9. August 2026). Ein …",
+      "translated": true
     },
     {
-      "title": "2026U23アルティメット地区選抜対抗戦 各地区活動について",
+      "title": "2026U23 Ultimate District Selection Competition About each district activity",
       "url": "https://www.jfda.or.jp/2026/07/08/2026u23regionalselected-prep/",
-      "summary": "大会趣旨 「2026U23アルティメット地区選抜対抗戦」は、U23世代を対象として、将来的な日本代表選手及び指導者の育成環境を向上させることで「世界一のニッポン」を目指すことを目的としたプロジェクトです。全国5地区より選[...] The post 2026U23アルティメット地区選抜対抗戦 各地区活動について first appeared on JFDA .",
+      "summary": "Purpose of the Tournament The \"2026 U23 Ultimate District Selection Tournament\" is a project aimed at the U23 generation and aims to make Japan the best in the world by improving the training environment for future Japanese national team players and coaches…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-07-08",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "2026U23アルティメット地区選抜対抗戦 各地区活動について",
+      "original_summary": "大会趣旨 「2026U23アルティメット地区選抜対抗戦」は、U23世代を対象として、将来的な日本代表選手及び指導者の育成環境を向上させることで「世界一のニッポン」を目指すことを目的としたプロジェクトです。全国5地区より選[...] The post 2026U23アルティメット地区選抜対抗戦 各地区活動について first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "WFDF2027世界U24アルティメット選手権大会（2027WU24）日本代表特設ページ",
+      "title": "WFDF2027 World U24 Ultimate Championship (2027WU24) Japan National Team Special Page",
       "url": "https://www.jfda.or.jp/2026/07/07/wfdf2027-japan-nationalteam-wu24-main/",
-      "summary": "2027年6月に日本・茨城県神栖市にて開催される「WFDF2027世界U24アルティメット選手権大会(2027WU24)」に派遣する日本代表に関する特設ページです。 大会情報 WFDF2027世界U24アルティメット選手[...] The post WFDF2027世界U24アルティメット選手権大会（2027WU24）日本代表特設ページ first appeared on JFDA .",
+      "summary": "This is a special page regarding the Japanese representative who will be dispatched to the \"WFDF2027 World U24 Ultimate Championship (2027WU24)\" to be held in Kamisu City, Ibaraki Prefecture, Japan in June 2027. Tournament Information WFDF2027 World U24…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-07-07",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "WFDF2027世界U24アルティメット選手権大会（2027WU24）日本代表特設ページ",
+      "original_summary": "2027年6月に日本・茨城県神栖市にて開催される「WFDF2027世界U24アルティメット選手権大会(2027WU24)」に派遣する日本代表に関する特設ページです。 大会情報 WFDF2027世界U24アルティメット選手[...] The post WFDF2027世界U24アルティメット選手権大会（2027WU24）日本代表特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "第51回全日本フライングディスク個人総合選手権大会 大会特設ページ",
+      "title": "51st All Japan Flying Disc Individual Comprehensive Championship Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/07/06/2026alljapan-overall-flyingdisc-main/",
-      "summary": "大会趣旨 フライングディスク競技各種個人種目および個人総合の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 2026年9月20日(日)-22日(火・祝) 熊本県水俣市 エコパーク水俣 開催要項 主催競技[...] The post 第51回全日本フライングディスク個人総合選手権大会 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament This is a national tournament to determine the best flying disc competition in various individual events and individual overall. Official Sponsor Tournament Information September 20th (Sunday) - September 22nd, 2026 (Tuesday/Holiday)…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-07-05",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "第51回全日本フライングディスク個人総合選手権大会 大会特設ページ",
+      "original_summary": "大会趣旨 フライングディスク競技各種個人種目および個人総合の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 2026年9月20日(日)-22日(火・祝) 熊本県水俣市 エコパーク水俣 開催要項 主催競技[...] The post 第51回全日本フライングディスク個人総合選手権大会 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
       "title": "USA dominate the 2026 World Masters Club Championships — and Clapham make history at home",
@@ -3305,15 +3620,18 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/07/GB-Joins-USA-and-Canada-Among-Gold-Medalists-at-the-WFDF-2026-WMUCC-scaled-1.jpg"
     },
     {
-      "title": "Frisbeesport Nachrichtensplitter zwei, Juli 2026",
+      "title": "Frisbeesport news fragment two, July 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-zwei-juli-2026/",
-      "summary": "Jugendliche gesucht für Ultimate Leadership Lab-Projekt Hoher Andrang zum Frisbee Festival München Anfang August 2026 Zwischenergebnisse der Masters Ultimate Club-WM Jugend-Scheiben für alle Spieler*innen der WMUCC und der WJUC",
+      "summary": "Young people wanted for Ultimate Leadership Lab project High turnout for the Frisbee Festival Munich at the beginning of August 2026 Interim results of the Masters Ultimate Club World Cup Youth targets for all players of the WMUCC and WJUC",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-07-03",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Frisbeesport Nachrichtensplitter zwei, Juli 2026",
+      "original_summary": "Jugendliche gesucht für Ultimate Leadership Lab-Projekt Hoher Andrang zum Frisbee Festival München Anfang August 2026 Zwischenergebnisse der Masters Ultimate Club-WM Jugend-Scheiben für alle Spieler*innen der WMUCC und der WJUC",
+      "translated": true
     },
     {
       "title": "First world champions crowned in Nottingham",
@@ -3329,140 +3647,176 @@
       "image": "https://wfdf.sport/wp-content/uploads/2026/07/First-World-Champions-Crowned-at-2026-WMUCC-scaled-1.jpg"
     },
     {
-      "title": "Frisbeesport Nachrichtensplitter eins, Juli 2026",
+      "title": "Frisbee sports news splitter one, July 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-eins-juli-2026/",
-      "summary": "Mache die Trainer*innen-Ausbildung 2026 beim DFV Berliner Frauen-Ultimateteam JinX beim Allstars-Turnier in Belgien Geolino berichtet über Jugend-Ultimate Diabetes-Ratgebermagazin empfiehlt Discgolf",
+      "summary": "Do the trainer training in 2026 with the DFV Berlin women's ultimate team JinX at the Allstars tournament in Belgium Geolino reports on youth ultimate Diabetes advice magazine recommends disc golf",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-07-01",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Frisbeesport Nachrichtensplitter eins, Juli 2026",
+      "original_summary": "Mache die Trainer*innen-Ausbildung 2026 beim DFV Berliner Frauen-Ultimateteam JinX beim Allstars-Turnier in Belgien Geolino berichtet über Jugend-Ultimate Diabetes-Ratgebermagazin empfiehlt Discgolf",
+      "translated": true
     },
     {
-      "title": "第1回全日本U18アルティメット選手権大会 大会特設ページ",
+      "title": "1st All Japan U18 Ultimate Championship Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/06/30/2026alljapan-u18-ultimate-main/",
-      "summary": "大会趣旨 フライングディスク競技「アルティメット」において、全国のU18世代の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 第1回全日本U18アルティメット選手権大会 オープン部門：2026年9月12[...] The post 第1回全日本U18アルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament This is a national tournament to determine the best U18 generation in Japan in the flying disc competition \"Ultimate.\" Official Sponsor Tournament Information 1st All Japan U18 Ultimate Championship Open Division: September 12, 2026",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-06-29",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "第1回全日本U18アルティメット選手権大会 大会特設ページ",
+      "original_summary": "大会趣旨 フライングディスク競技「アルティメット」において、全国のU18世代の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 第1回全日本U18アルティメット選手権大会 オープン部門：2026年9月12[...] The post 第1回全日本U18アルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "第14回全日本マスターズアルティメット選手権大会 大会特設ページ",
+      "title": "14th All Japan Masters Ultimate Championship Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/06/29/2026alljapan-masters-ultimate-main/",
-      "summary": "大会趣旨 フライングディスク競技「アルティメット」において、各種マスター部門の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 第14回全日本マスターズアルティメット選手権大会 マスターオープン部門：20[...] The post 第14回全日本マスターズアルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament This is a national tournament to determine the best in Japan in various master categories in the flying disc competition \"Ultimate\". Official Sponsor Tournament Information 14th All Japan Masters Ultimate Championship Master Open…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-06-28",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "第14回全日本マスターズアルティメット選手権大会 大会特設ページ",
+      "original_summary": "大会趣旨 フライングディスク競技「アルティメット」において、各種マスター部門の日本一を決定する全国大会です。 オフィシャルスポンサー 大会情報 第14回全日本マスターズアルティメット選手権大会 マスターオープン部門：20[...] The post 第14回全日本マスターズアルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "Outdoorsaison der Ultimate Jugend im vollen Gange",
+      "title": "Ultimate Youth outdoor season in full swing",
       "url": "https://www.frisbeesportverband.de/outdoorsaison-der-ultimate-jugend-im-vollen-gange/",
-      "summary": "Am Wochenende 20./21. Juni 2026 haben in allen Regionen die Qualifikationsturniere für U14 und U17 stattgefunden, einige U20 Divisionen wurden …",
+      "summary": "On the weekend of 20/21. In June 2026, the qualifying tournaments for U14 and U17 took place in all regions, some U20 divisions were...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-06-27",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Outdoorsaison der Ultimate Jugend im vollen Gange",
+      "original_summary": "Am Wochenende 20./21. Juni 2026 haben in allen Regionen die Qualifikationsturniere für U14 und U17 stattgefunden, einige U20 Divisionen wurden …",
+      "translated": true
     },
     {
-      "title": "第37回全日本大学アルティメット選手権大会 大会特設ページ",
+      "title": "37th All Japan University Ultimate Championship Tournament Special Page",
       "url": "https://www.jfda.or.jp/2026/06/25/2026alljapan-university-ultimate-main/",
-      "summary": "大会趣旨 フライングディスク競技「アルティメット」において、全国の大学チームの日本一を決定する全国大会です。 オフィシャルスポンサー 地区予選 北海道・東北地区予選 2026年8月29日(土)-30日(日) 宮城県石巻市[...] The post 第37回全日本大学アルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "summary": "Purpose of the Tournament This is a national tournament to determine the best university team in Japan in the flying disc competition \"Ultimate.\" Official Sponsor Regional Preliminary Hokkaido/Tohoku Regional Preliminary August 29th (Sat) - 30th (Sun), 2026…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-06-24",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "第37回全日本大学アルティメット選手権大会 大会特設ページ",
+      "original_summary": "大会趣旨 フライングディスク競技「アルティメット」において、全国の大学チームの日本一を決定する全国大会です。 オフィシャルスポンサー 地区予選 北海道・東北地区予選 2026年8月29日(土)-30日(日) 宮城県石巻市[...] The post 第37回全日本大学アルティメット選手権大会 大会特設ページ first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "La commission médicale 2027",
+      "title": "The 2027 medical commission",
       "url": "https://www.ff-flyingdisc.fr/2026/06/24/la-commission-medicale-2027/",
-      "summary": "Cette commission est composée de professionnels médicaux et paramédicaux. Nos objectifs sont multiples, nous souhaitons accompagner les joueurs.euses dans leur pratique et soutenir les clubs dans leurs problématique touchant la santé. Notre première mission…",
+      "summary": "This commission is made up of medical and paramedical professionals. Our objectives are multiple, we want to support players in their practice and support clubs in their health issues. Our first mission…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-06-24",
       "added": "2026-08-02",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/06/ComMed2026.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/06/ComMed2026.png",
+      "original_title": "La commission médicale 2027",
+      "original_summary": "Cette commission est composée de professionnels médicaux et paramédicaux. Nos objectifs sont multiples, nous souhaitons accompagner les joueurs.euses dans leur pratique et soutenir les clubs dans leurs problématique touchant la santé. Notre première mission…",
+      "translated": true
     },
     {
-      "title": "Frisbeesport Nachrichtensplitter zwei, Juni 2026",
+      "title": "Frisbeesport news fragment two, June 2026",
       "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-zwei-juni-2026/",
-      "summary": "Schlussspurt beim Crowd Funding der U17 Ultimate-Nationalteams Ultimate Sparringsteam für U17-Nationalteamlehrgang gesucht Deutsche Teams im Einsatz bei der Masters Ultimate Club-WM Jörg Benner im internationalen Einsatz für TAFISA",
+      "summary": "Final spurt in crowd funding for the U17 Ultimate national teams Ultimate sparring team wanted for U17 national team course German teams in action at the Masters Ultimate Club World Cup Jörg Benner in international action for TAFISA",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-06-24",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Frisbeesport Nachrichtensplitter zwei, Juni 2026",
+      "original_summary": "Schlussspurt beim Crowd Funding der U17 Ultimate-Nationalteams Ultimate Sparringsteam für U17-Nationalteamlehrgang gesucht Deutsche Teams im Einsatz bei der Masters Ultimate Club-WM Jörg Benner im internationalen Einsatz für TAFISA",
+      "translated": true
     },
     {
-      "title": "Bolognas Machtdemonstration",
+      "title": "Bologna's show of force",
       "url": "https://www.frisbeesportverband.de/bolognas-machtdemonstration/",
-      "summary": "Am Wochenende 20./21. Juni 2026 wurde erstmals das Elite Open Ultimate-Turnier „Bad Skid Invite“ ausgetragen Erstmals lud der TSV Massenbach …",
+      "summary": "On the weekend of 20/21. The Elite Open Ultimate tournament “Bad Skid Invite” was held for the first time in June 2026. For the first time, TSV Massenbach invited...",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-06-23",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Bolognas Machtdemonstration",
+      "original_summary": "Am Wochenende 20./21. Juni 2026 wurde erstmals das Elite Open Ultimate-Turnier „Bad Skid Invite“ ausgetragen Erstmals lud der TSV Massenbach …",
+      "translated": true
     },
     {
-      "title": "大学アルティメット構想委員会 1期生募集について",
+      "title": "University Ultimate Concept Committee Recruiting 1st generation students",
       "url": "https://www.jfda.or.jp/2026/06/22/univ-ultimate-kousou-com-application-202606/",
-      "summary": "一般社団法人日本フライングディスク協会では、大学生が主体となって大学アルティメットの発展に取り組める環境をつくることを目的として、大学アルティメット構想委員会を設立しました。この度、大学アルティメット構想委員会の第1期委[...] The post 大学アルティメット構想委員会 1期生募集について first appeared on JFDA .",
+      "summary": "The Japan Flying Disc Association, a general incorporated association, has established the University Ultimate Concept Committee with the aim of creating an environment where university students can take the lead in developing University Ultimate. This time…",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-06-22",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "大学アルティメット構想委員会 1期生募集について",
+      "original_summary": "一般社団法人日本フライングディスク協会では、大学生が主体となって大学アルティメットの発展に取り組める環境をつくることを目的として、大学アルティメット構想委員会を設立しました。この度、大学アルティメット構想委員会の第1期委[...] The post 大学アルティメット構想委員会 1期生募集について first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "WFDF2027世界U24アルティメット選手権大会の日本開催が決定しました",
+      "title": "It has been decided that the WFDF2027 World U24 Ultimate Championship will be held in Japan.",
       "url": "https://www.jfda.or.jp/2026/06/18/2027wu24-ultimate-host-in-japan/",
-      "summary": "概要 世界フライングディスク連盟 (WFDF) は、WFDF2027世界U24アルティメット選手権大会 (WU24) を、2027年6月19日 (土) 〜26日 (土) の日程で、茨城県神栖市にて開催することを公表しまし[...] The post WFDF2027世界U24アルティメット選手権大会の日本開催が決定しました first appeared on JFDA .",
+      "summary": "Overview The World Flying Disc Federation (WFDF) has announced that the WFDF2027 World U24 Ultimate Championship (WU24) will be held from Saturday, June 19th to Saturday, June 26th, 2027 in Kamisu City, Ibaraki Prefecture.",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-06-18",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "WFDF2027世界U24アルティメット選手権大会の日本開催が決定しました",
+      "original_summary": "概要 世界フライングディスク連盟 (WFDF) は、WFDF2027世界U24アルティメット選手権大会 (WU24) を、2027年6月19日 (土) 〜26日 (土) の日程で、茨城県神栖市にて開催することを公表しまし[...] The post WFDF2027世界U24アルティメット選手権大会の日本開催が決定しました first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "マレーシアアルティメットオープン2026（MUO）日本代表メンバー",
+      "title": "Malaysia Ultimate Open 2026 (MUO) Japan representative members",
       "url": "https://www.jfda.or.jp/2026/06/12/2026muo_member_mixed/",
-      "summary": "2026年6月にマレーシア・プトラジャヤにて開催される「マレーシアアルティメットオープン2026（MUO）」に派遣するアルティメット日本代表メンバーをお知らせいたします。 選手 #1吉田 楓ヨシダ カエデ東京マーベリック[...] The post マレーシアアルティメットオープン2026（MUO）日本代表メンバー first appeared on JFDA .",
+      "summary": "We would like to inform you of the members of the Ultimate Japan representative who will be dispatched to the \"Malaysia Ultimate Open 2026 (MUO)\" to be held in Putrajaya, Malaysia in June 2026. Player #1 Yoshida Kaede Yoshida Kaede Tokyo Maverick",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-06-12",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "マレーシアアルティメットオープン2026（MUO）日本代表メンバー",
+      "original_summary": "2026年6月にマレーシア・プトラジャヤにて開催される「マレーシアアルティメットオープン2026（MUO）」に派遣するアルティメット日本代表メンバーをお知らせいたします。 選手 #1吉田 楓ヨシダ カエデ東京マーベリック[...] The post マレーシアアルティメットオープン2026（MUO）日本代表メンバー first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "Finali Serie A Open e Women 2026: a Padova assegnati i titoli nazionali",
+      "title": "Serie A Open and Women Finals 2026: the national titles awarded in Padua",
       "url": "https://flyingdisc.it/news/featured/2026/5426/",
-      "summary": "Sabato 6 giugno il centro sportivo di Padova ha ospitato la giornata conclusiva dei Campionati Italiani di Serie A Open e Women 2026. Un ultimo appuntamento concentrato in poche ore, durante il quale semifinali, finali e partite di piazzamento hanno…",
+      "summary": "On Saturday 6 June, the Padua sports center hosted the final day of the 2026 Italian Serie A Open and Women Championships. A final event concentrated in a few hours, during which semi-finals, finals and placement matches…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-06-09",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Finali Serie A Open e Women 2026: a Padova assegnati i titoli nazionali",
+      "original_summary": "Sabato 6 giugno il centro sportivo di Padova ha ospitato la giornata conclusiva dei Campionati Italiani di Serie A Open e Women 2026. Un ultimo appuntamento concentrato in poche ore, durante il quale semifinali, finali e partite di piazzamento hanno…",
+      "translated": true
     },
     {
-      "title": "Finali Serie A Open e Women 2026: a Padova assegnati i titoli nazionali",
+      "title": "Serie A Open and Women Finals 2026: the national titles awarded in Padua",
       "url": "https://flyingdisc.it/news/ultimate/2026/5426/",
       "summary": "",
       "source": "FIFD Italia",
@@ -3470,147 +3824,186 @@
       "region": "Italy",
       "lang": "it",
       "published": "2026-06-09",
-      "added": "2026-09-03"
+      "added": "2026-09-03",
+      "original_title": "Finali Serie A Open e Women 2026: a Padova assegnati i titoli nazionali",
+      "original_summary": "",
+      "translated": true
     },
     {
-      "title": "Championnats de France UNSS 2026",
+      "title": "UNSS French Championships 2026",
       "url": "https://www.ff-flyingdisc.fr/2026/06/08/championnats-de-france-unss-2026/",
-      "summary": "Du mardi 02 au vendredi 05 juin 2026, la ville de Mer a accueilli les Championnats de France UNSS 2026 d’Ultimate. Tout au long de la compétition, les équipes constituées de collégiens et de lycéens se sont dépassées pour représenter leurs établissements…",
+      "summary": "From Tuesday 02 to Friday 05 June 2026, the city of Mer hosted the 2026 UNSS French Ultimate Championships. Throughout the competition, the teams made up of middle and high school students went above and beyond to represent their establishments…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-06-08",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Championnats de France UNSS 2026",
+      "original_summary": "Du mardi 02 au vendredi 05 juin 2026, la ville de Mer a accueilli les Championnats de France UNSS 2026 d’Ultimate. Tout au long de la compétition, les équipes constituées de collégiens et de lycéens se sont dépassées pour représenter leurs établissements…",
+      "translated": true
     },
     {
-      "title": "Recherche commentateurs phases finales (13 &14 juin 2026)",
+      "title": "Looking for final phase commentators (June 13 & 14, 2026)",
       "url": "https://www.ff-flyingdisc.fr/2026/06/05/recherche-commentateurs-phases-finales/",
-      "summary": "La FFFD et ULTI TV recrutent deux commentateurs pour couvrir les phases finales des Championnats de France Open & Féminin.Vous voulez commenter les plus gros matchs du championnat et faire vivre l’événement au public ? Rejoignez l’équipe live du week-end…",
+      "summary": "The FFFD and ULTI TV are recruiting two commentators to cover the final phases of the French Open & Women's Championships. Do you want to comment on the biggest matches of the championship and bring the event to the public? Join the weekend live team…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-06-05",
       "added": "2026-08-02",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/06/715590164_18180226351396718_4884779180923401277_n-Copie.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/06/715590164_18180226351396718_4884779180923401277_n-Copie.jpg",
+      "original_title": "Recherche commentateurs phases finales (13 &14 juin 2026)",
+      "original_summary": "La FFFD et ULTI TV recrutent deux commentateurs pour couvrir les phases finales des Championnats de France Open & Féminin.Vous voulez commenter les plus gros matchs du championnat et faire vivre l’événement au public ? Rejoignez l’équipe live du week-end…",
+      "translated": true
     },
     {
-      "title": "WFDF2026世界ジュニアアルティメット選手権大会（2026WJUC）ウィメン部門日本代表メンバー",
+      "title": "WFDF2026 World Junior Ultimate Championship (2026WJUC) Women's Division Japan Representative Members",
       "url": "https://www.jfda.or.jp/2026/06/04/wfdf2026_wjuc_member_women/",
-      "summary": "2026年7月にスペイン・ログローニョにて開催される「WFDF2026世界ジュニアアルティメット選手権大会（2026WJUC）」に派遣するアルティメットウィメン部門日本代表メンバーをお知らせいたします。 選手 #0興梠 [...] The post WFDF2026世界ジュニアアルティメット選手権大会（2026WJUC）ウィメン部門日本代表メンバー first appeared on JFDA .",
+      "summary": "We would like to inform you of the members of Japan's Ultimate Women's Division who will be dispatched to the WFDF2026 World Junior Ultimate Championship (2026WJUC) to be held in Logrono, Spain in July 2026. Player #0 Koro",
       "source": "Japan Flying Disc Association",
       "source_key": "jfda",
       "region": "Japan",
       "lang": "ja",
       "published": "2026-06-04",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "WFDF2026世界ジュニアアルティメット選手権大会（2026WJUC）ウィメン部門日本代表メンバー",
+      "original_summary": "2026年7月にスペイン・ログローニョにて開催される「WFDF2026世界ジュニアアルティメット選手権大会（2026WJUC）」に派遣するアルティメットウィメン部門日本代表メンバーをお知らせいたします。 選手 #0興梠 [...] The post WFDF2026世界ジュニアアルティメット選手権大会（2026WJUC）ウィメン部門日本代表メンバー first appeared on JFDA .",
+      "translated": true
     },
     {
-      "title": "Finali CIU 2026: Padova pronta a incoronare campionesse e campioni d’Italia",
+      "title": "CIU Finals 2026: Padua ready to crown Italian champions and champions",
       "url": "https://flyingdisc.it/news/ultimate/2026/5423/",
-      "summary": "Sabato 6 giugno la stagione 2026 dei Campionati Italiani di Ultimate entrerà nel suo ultimo atto. Sui campi di Padova si disputerà la giornata conclusiva della Serie A Open e Women, con semifinali, finali e partite decisive per completare le classifiche…",
+      "summary": "Sabato 6 giugno la stagione 2026 dei Campionati Italiani di Ultimate entrerà nel suo ultimo atto. The final day of the Serie A Open and Women will be played on the fields of Padua, with semi-finals, finals and decisive matches to complete the rankings...",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-06-04",
       "added": "2026-08-02",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/06/ChatGPT-Image-4-giu-2026-20_18_41.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/06/ChatGPT-Image-4-giu-2026-20_18_41.jpg",
+      "original_title": "Finali CIU 2026: Padova pronta a incoronare campionesse e campioni d’Italia",
+      "original_summary": "Sabato 6 giugno la stagione 2026 dei Campionati Italiani di Ultimate entrerà nel suo ultimo atto. Sui campi di Padova si disputerà la giornata conclusiva della Serie A Open e Women, con semifinali, finali e partite decisive per completare le classifiche…",
+      "translated": true
     },
     {
-      "title": "Agissons ensemble contre les violences sexistes, sexuelles, le harcèlement et les discriminations",
+      "title": "Let's act together against sexist and sexual violence, harassment and discrimination",
       "url": "https://www.ff-flyingdisc.fr/2026/05/29/agissons-ensemble-contre-les-violences-sexistes-sexuelles-le-harcelement-et-les-discriminations/",
-      "summary": "Que vous soyez témoin d’une situation de violences ou qu’une personne victime se confie à vous, chacun peut agir par des gestes simples, une écoute attentive et un signalement adapté. Face à une situation qui semble anormale, il est important de ne pas rester…",
+      "summary": "Whether you witness a situation of violence or a victim confides in you, everyone can act through simple gestures, attentive listening and appropriate reporting. When faced with a situation that seems abnormal, it is important not to stay…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-05-29",
       "added": "2026-08-02",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/05/Sans-titre-3.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/05/Sans-titre-3.png",
+      "original_title": "Agissons ensemble contre les violences sexistes, sexuelles, le harcèlement et les discriminations",
+      "original_summary": "Que vous soyez témoin d’une situation de violences ou qu’une personne victime se confie à vous, chacun peut agir par des gestes simples, une écoute attentive et un signalement adapté. Face à une situation qui semble anormale, il est important de ne pas rester…",
+      "translated": true
     },
     {
-      "title": "Recap Terza Tappa CIU Serie A 2026",
+      "title": "Recap Third Stage CIU Serie A 2026",
       "url": "https://flyingdisc.it/news/ultimate/2026/5418/",
-      "summary": "Il weekend di Padova ha rappresentato uno snodo fondamentale nella stagione 2026 della Serie A Open e Women. Sui campi di Teolo sono arrivati gli ultimi verdetti dei gironi, gli incroci decisivi dei power pool e la definizione del percorso verso le finali…",
+      "summary": "The Padua weekend represented a fundamental turning point in the 2026 season of the Serie A Open and Women. The last verdicts of the groups arrived on the Teolo courts, the decisive matches of the power pools and the definition of the path towards the…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-05-20",
       "added": "2026-08-02",
-      "image": "https://flyingdisc.it/wp-content/uploads/2026/05/ChatGPT-Image-20-mag-2026-09_13_22.jpg"
+      "image": "https://flyingdisc.it/wp-content/uploads/2026/05/ChatGPT-Image-20-mag-2026-09_13_22.jpg",
+      "original_title": "Recap Terza Tappa CIU Serie A 2026",
+      "original_summary": "Il weekend di Padova ha rappresentato uno snodo fondamentale nella stagione 2026 della Serie A Open e Women. Sui campi di Teolo sono arrivati gli ultimi verdetti dei gironi, gli incroci decisivi dei power pool e la definizione del percorso verso le finali…",
+      "translated": true
     },
     {
-      "title": "Preview Terza Tappa CIU Serie A 2026",
+      "title": "Preview Third Stage CIU Serie A 2026",
       "url": "https://flyingdisc.it/news/ultimate/2026/5412/",
-      "summary": "Il weekend del 16–17 maggio segnerà uno dei passaggi centrali della stagione 2026 dei Campionati Italiani di Serie A Open e Women. Per la prima volta in questa stagione, tutte le squadre delle due divisioni saranno riunite nello stesso impianto. I campi di…",
+      "summary": "The weekend of May 16-17 will mark one of the central stages of the 2026 season of the Italian Serie A Open and Women Championships. For the first time this season, all teams from the two divisions will be brought together in the same venue. The fields of…",
       "source": "FIFD Italia",
       "source_key": "fifd",
       "region": "Italy",
       "lang": "it",
       "published": "2026-05-15",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Preview Terza Tappa CIU Serie A 2026",
+      "original_summary": "Il weekend del 16–17 maggio segnerà uno dei passaggi centrali della stagione 2026 dei Campionati Italiani di Serie A Open e Women. Per la prima volta in questa stagione, tutte le squadre delle due divisioni saranno riunite nello stesso impianto. I campi di…",
+      "translated": true
     },
     {
-      "title": "Demande d’organisation de Tournois Nationaux – Disc Golf",
+      "title": "Request for organization of National Tournaments – Disc Golf",
       "url": "https://www.ff-flyingdisc.fr/2026/03/27/demande-dorganisation-de-tournois-nationaux-disc-golf/",
-      "summary": "Alors que la saison 2026 progresse, nous nous projetons déjà vers l’avenir, envisageant les fondations de la prochaine saison de disc golf. Tout d’abord, la FFFD et la commission DG tenons à remercier très sincèrement les clubs organisateurs d’événements, sur…",
+      "summary": "As the 2026 season progresses, we are already looking ahead, envisioning the foundations for the next disc golf season. First of all, the FFFD and the DG commission would like to sincerely thank the event organizing clubs, on…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-03-27",
-      "added": "2026-08-02"
+      "added": "2026-08-02",
+      "original_title": "Demande d’organisation de Tournois Nationaux – Disc Golf",
+      "original_summary": "Alors que la saison 2026 progresse, nous nous projetons déjà vers l’avenir, envisageant les fondations de la prochaine saison de disc golf. Tout d’abord, la FFFD et la commission DG tenons à remercier très sincèrement les clubs organisateurs d’événements, sur…",
+      "translated": true
     },
     {
-      "title": "Championnat de France Universitaire d’Ultimate – 26 & 27 mars 2026",
+      "title": "French University Ultimate Championship – March 26 & 27, 2026",
       "url": "https://www.ff-flyingdisc.fr/2026/03/23/championnat-de-france-universitaire-dultimate-26-27-mars-2026/",
-      "summary": "Le Championnat de France Universitaire d’Ultimate se déroulera les 26 et 27 mars 2026 à Saint-Denis-En-Val. Lieu de la compétition : La Ligue Centre-Val de Loire du Sport Universitaire vous donne rendez-vous au Stade de Chemeau le mercredi 25 mars 2026 de…",
+      "summary": "The French University Ultimate Championship will take place on March 26 and 27, 2026 in Saint-Denis-En-Val. Venue of the competition: The Centre-Val de Loire University Sports League will meet you at the Stade de Chemeau on Wednesday March 25, 2026 from…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-03-23",
       "added": "2026-08-02",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/03/002b.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/03/002b.png",
+      "original_title": "Championnat de France Universitaire d’Ultimate – 26 & 27 mars 2026",
+      "original_summary": "Le Championnat de France Universitaire d’Ultimate se déroulera les 26 et 27 mars 2026 à Saint-Denis-En-Val. Lieu de la compétition : La Ligue Centre-Val de Loire du Sport Universitaire vous donne rendez-vous au Stade de Chemeau le mercredi 25 mars 2026 de…",
+      "translated": true
     },
     {
-      "title": "Partenariat TOKAY Ultimate",
+      "title": "TOKAY Ultimate Partnership",
       "url": "https://www.ff-flyingdisc.fr/2026/03/20/partenariat-tokay-ultimate/",
-      "summary": "Nous sommes fiers d’annoncer l’arrivée de TOKAY comme nouveau fournisseur officiel de crampons des équipes de France d’Ultimate. Marque française née au cœur de la communauté, TOKAY conçoit des crampons spécifiquement pensés pour les exigences de notre sport…",
+      "summary": "We are proud to announce the arrival of TOKAY as the new official supplier of cleats to the French Ultimate teams. French brand born at the heart of the community, TOKAY designs crampons specifically designed for the demands of our sport...",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-03-20",
       "added": "2026-08-02",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/03/655193943_18448981930105320_5930859363731500266_n.jpg"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/03/655193943_18448981930105320_5930859363731500266_n.jpg",
+      "original_title": "Partenariat TOKAY Ultimate",
+      "original_summary": "Nous sommes fiers d’annoncer l’arrivée de TOKAY comme nouveau fournisseur officiel de crampons des équipes de France d’Ultimate. Marque française née au cœur de la communauté, TOKAY conçoit des crampons spécifiquement pensés pour les exigences de notre sport…",
+      "translated": true
     },
     {
-      "title": "Partenariat B&B Hôtels",
+      "title": "B&B Hotels Partnership",
       "url": "https://www.ff-flyingdisc.fr/2026/03/20/partenariat-bb-hotels/",
-      "summary": "L’offre SPORT pensée pour vous ! Dédiée aux licenciés sportifs, clubs amateurs, aux associations sportives et fédérations sportives, l’offre sport de B&B HOTELS est pensée pour vos besoins d’hébergement en équipe ou individuel. Faites le plein d’énergie dès…",
+      "summary": "The SPORT offer designed for you! Dedicated to sports licensees, amateur clubs, sports associations and sports federations, the B&B HOTELS sports offer is designed for your team or individual accommodation needs. Fill up on energy from…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-03-20",
       "added": "2026-08-02",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/03/BB-Hotel.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/03/BB-Hotel.png",
+      "original_title": "Partenariat B&B Hôtels",
+      "original_summary": "L’offre SPORT pensée pour vous ! Dédiée aux licenciés sportifs, clubs amateurs, aux associations sportives et fédérations sportives, l’offre sport de B&B HOTELS est pensée pour vos besoins d’hébergement en équipe ou individuel. Faites le plein d’énergie dès…",
+      "translated": true
     },
     {
-      "title": "Partenariat FFFD, FORCE & GREATEST",
+      "title": "FFFD, FORCE & GREATEST partnership",
       "url": "https://www.ff-flyingdisc.fr/2026/03/19/partenariat-fffd-force-greatest/",
-      "summary": "Ensemble pour faire grandir l’Ultimate en France ! La Fédération Française de Flying Disc, FORCE & Greatest unissent leurs forces. Une ambition commune : Proposer aux joueur·euses des équipements à la hauteur de leur engagement. Tenues performantes &…",
+      "summary": "Together to make Ultimate grow in France! The French Flying Disc Federation, FORCE & Greatest join forces. A common ambition: To offer players equipment that matches their commitment. Performance outfits &…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-03-19",
       "added": "2026-08-02",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/03/FORCE-1-scaled.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/03/FORCE-1-scaled.png",
+      "original_title": "Partenariat FFFD, FORCE & GREATEST",
+      "original_summary": "Ensemble pour faire grandir l’Ultimate en France ! La Fédération Française de Flying Disc, FORCE & Greatest unissent leurs forces. Une ambition commune : Proposer aux joueur·euses des équipements à la hauteur de leur engagement. Tenues performantes &…",
+      "translated": true
     }
   ]
 }

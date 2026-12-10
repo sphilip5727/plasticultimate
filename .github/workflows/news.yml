@@ -39,6 +39,10 @@ jobs:
         run: python3 scripts/fetch_news.py --refresh-images
         continue-on-error: true
 
+      - name: Translate any articles still not in English
+        run: python3 scripts/fetch_news.py --translate
+        continue-on-error: true
+
       - name: Rebuild news.html
         run: python3 scripts/build_news.py
 

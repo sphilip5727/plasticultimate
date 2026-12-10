@@ -12,7 +12,11 @@ image and renders with no image area at all — never a placeholder.
 
 Standard library only, so the GitHub Action needs no pip install.
 
-Usage:  python3 scripts/fetch_news.py [--dry-run]
+Non-English articles have their title and summary machine-translated into English
+(free, keyless — see translate.py); the original text is kept alongside. If
+translation fails, `--translate` retries any article still untranslated.
+
+Usage:  python3 scripts/fetch_news.py [--dry-run | --refresh-images | --translate]
 """
 
 import json
@@ -29,6 +33,7 @@ from email.utils import parsedate_to_datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sources import SOURCES  # noqa: E402
+from translate import translate  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS_JSON = os.path.join(ROOT, "news.json")
@@ -79,7 +84,8 @@ def strip_html(raw):
 
 
 BOILERPLATE = [
-    re.compile(r"\s*The post\b.*?appeared first on\b.*?$", re.I | re.S),
+    re.compile(r"\s*The post\b.*?(appeared first|first appeared) on\b.*?$", re.I | re.S),
+    re.compile(r"\s*\[(\.\.\.|…)\]\s*$"),
     re.compile(r"\s*(Continue reading|Read more|Read the full story|Leggi tutto|"
                r"Weiterlesen|Lire la suite)\s*[.…>»]*\s*$", re.I),
     re.compile(r"\s*Source\s*$", re.I),
@@ -295,6 +301,48 @@ def read_feed(source):
     return parsed
 
 
+def translate_article(article):
+    """Translate a non-English article's title and summary into English, in place.
+
+    The originals are kept in original_title / original_summary. Returns True if the
+    article is now in English (or never needed translating).
+    """
+    lang = article.get("lang", "en")
+    if lang == "en" or article.get("translated"):
+        return True
+    title = translate(article.get("original_title", article["title"]), lang)
+    summary_src = clean_summary(article.get("original_summary", article.get("summary", "")))
+    summary = translate(summary_src, lang) if summary_src else ""
+    if not title or summary is None:
+        log(f"      translation failed — left in original language, will retry next run")
+        return False
+    article.setdefault("original_title", article["title"])
+    article.setdefault("original_summary", article.get("summary", ""))
+    article["title"] = title
+    article["summary"] = shorten(summary)
+    article["translated"] = True
+    log(f"      translated: {title[:70]}")
+    return True
+
+
+def translate_pending(data, dry_run):
+    """Translate every logged article still in its original language."""
+    targets = [a for a in data["articles"] if a.get("lang", "en") != "en" and not a.get("translated")]
+    log(f"Translating {len(targets)} article(s) not yet in English")
+    done = 0
+    for article in targets:
+        log(f"   ~ [{article['lang']}] {article['title'][:70]}")
+        if translate_article(article):
+            done += 1
+    log(f"\nTranslated {done} of {len(targets)}.")
+    if done and not dry_run:
+        with open(NEWS_JSON, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, indent=2, ensure_ascii=False)
+            fh.write("\n")
+        log(f"Wrote {NEWS_JSON}")
+    return 0
+
+
 def load_log():
     if not os.path.exists(NEWS_JSON):
         return {"articles": []}
@@ -336,6 +384,8 @@ def main():
 
     if "--refresh-images" in sys.argv:
         return refresh_images(data, dry_run)
+    if "--translate" in sys.argv:
+        return translate_pending(data, dry_run)
 
     known = {normalise_url(a["url"]) for a in data["articles"]}
     log(f"Existing log: {len(data['articles'])} articles")
@@ -373,6 +423,7 @@ def main():
             }
             if image:
                 article["image"] = image
+            translate_article(article)
             added.append(article)
             known.add(key)
             taken += 1
