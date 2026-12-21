@@ -1,7 +1,69 @@
 {
-  "updated": "2026-12-17",
-  "count": 328,
+  "updated": "2026-12-21",
+  "count": 336,
   "articles": [
+    {
+      "title": "WFDF and PDGA Sign Memorandum of Understanding to Advance Disc Golf Worldwide",
+      "url": "https://wfdf.sport/2026/12/wfdf-and-pdga-sign-memorandum-of-understanding-to-advance-disc-golf-worldwide/",
+      "summary": "WFDF and PDGA sign a Memorandum of Understanding to strengthen global Disc Golf development, recognize each other’s World Championships and expand international cooperation.",
+      "source": "WFDF",
+      "source_key": "wfdf",
+      "region": "Global",
+      "lang": "en",
+      "published": "2026-12-21",
+      "added": "2026-12-21",
+      "image": "https://wfdf.sport/wp-content/uploads/2026/12/WFDF_PDGA_MOU_FINAL-scaled.jpg"
+    },
+    {
+      "title": "12 Days of College Ultimate 2027: 9 Notable U24 Selections",
+      "url": "https://ultiworld.com/2026/12/20/12-days-of-college-ultimate-2027-9-notable-u24-selections/",
+      "summary": "On the ninth day of Christmas Ultiworld gave to me...nine U24 Team USA selections who have already made their mark on the college division!",
+      "source": "Ultiworld",
+      "source_key": "ultiworld",
+      "region": "USA",
+      "lang": "en",
+      "published": "2026-12-21",
+      "added": "2026-12-21",
+      "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/12/D1-Champs-20260525161144KL8_8721-ZF-3331-39724-1-001.jpg"
+    },
+    {
+      "title": "WFDF Board Approves Neutral Participation for Russian Flying Disc Teams and Individual Athletes in 2027",
+      "url": "https://wfdf.sport/2026/12/wfdf-board-approves-neutral-participation-for-russian-flying-disc-teams-and-individual-athletes-in-2027/",
+      "summary": "The WFDF Board has approved a 2027 neutral participation policy allowing eligible Russian flying disc teams and individual athletes to compete as Neutral Flying Disc Athletes (NFA), subject to specific conditions, international regulations and host-country…",
+      "source": "WFDF",
+      "source_key": "wfdf",
+      "region": "Global",
+      "lang": "en",
+      "published": "2026-12-18",
+      "added": "2026-12-21",
+      "image": "https://wfdf.sport/wp-content/uploads/2026/12/NFA_2.png"
+    },
+    {
+      "title": "Team USA U24 Snubs",
+      "url": "https://ultiworld.com/2026/12/18/team-usa-u24-snubs/",
+      "summary": "14 players who have great cases to have been rostered on Team USA",
+      "source": "Ultiworld",
+      "source_key": "ultiworld",
+      "region": "USA",
+      "lang": "en",
+      "published": "2026-12-18",
+      "added": "2026-12-21",
+      "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/03/pdi_wcb_246010_20260215_135556-ZF-1273-29309-1-006.jpg"
+    },
+    {
+      "title": "Frisbeesport News Splitter 3, December 2026",
+      "url": "https://www.frisbeesportverband.de/frisbeesport-nachrichtensplitter-3-dezember-2026/",
+      "summary": "Christmas greetings from DOSB and adh Karin Fehres reports on board work in TAFISA Paul Walczak from the Frisbee Sports Association Berlin on sports promotion Hamburg Congress for Inclusion and Sport was a win for everyone",
+      "source": "Deutscher Frisbeesport-Verband",
+      "source_key": "dfv",
+      "region": "Germany",
+      "lang": "de",
+      "published": "2026-12-18",
+      "added": "2026-12-21",
+      "original_title": "Frisbeesport-Nachrichtensplitter 3, Dezember 2026",
+      "original_summary": "Weihnachtsgrüße von DOSB und adh Karin Fehres berichtet über Vorstandsarbeit in der TAFISA Paul Walczak vom Frisbeesport-Landesverband Berlin zu Sportförderung Hamburger Kongress für Inklusion und Sport war ein Gewinn für alle",
+      "translated": true
+    },
     {
       "title": "WFDF Strengthens Relations with the Olympic Movement at the XXVIII ANOC General Assembly",
       "url": "https://wfdf.sport/2026/12/wfdf-strengthens-relations-with-the-olympic-movement-at-the-xxviii-anoc-general-assembly/",
@@ -25,6 +87,44 @@
       "published": "2026-12-17",
       "added": "2026-12-17",
       "image": "https://cdn.ultiworld.com/wordpress/wp-content/uploads/2026/12/1000051930.jpg"
+    },
+    {
+      "title": "USA Ultimate Recognizes Key Volunteers",
+      "url": "https://usaultimate.org/news/2026/12/usa-ultimate-recognizes-key-volunteers-2/",
+      "summary": "Colorado Springs, Colo. (December 17, 2026) – Every year, USA Ultimate – the national governing body for the sport of ultimate in the United States and member of the U.S. Olympic & Paralympic Committee – recognizes its top volunteers who contribute to the…",
+      "source": "USA Ultimate",
+      "source_key": "usau",
+      "region": "USA",
+      "lang": "en",
+      "published": "2026-12-17",
+      "added": "2026-12-21",
+      "image": "https://usaultimate.org/wp-content/uploads/2026/06/USA-Ultimate-General-Header-1.jpg"
+    },
+    {
+      "title": "U-24 National Teams Announced for 2027",
+      "url": "https://usaultimate.org/news/2026/12/u-24-national-teams-announced-for-2027/",
+      "summary": "Colorado Springs, Colo. (December 17, 2026) – USA Ultimate, the national governing body for the sport of ultimate in the United States, announced today the 72 athletes who have been selected to represent the U.S. at the 2027 World Flying Disc Federation…",
+      "source": "USA Ultimate",
+      "source_key": "usau",
+      "region": "USA",
+      "lang": "en",
+      "published": "2026-12-17",
+      "added": "2026-12-21",
+      "image": "https://usaultimate.org/wp-content/uploads/2026/12/WU24-20250627132907KZL_1085-ZF-2037-32003-1-020-header.jpg"
+    },
+    {
+      "title": "Planning DFV outdoor season 2027",
+      "url": "https://www.frisbeesportverband.de/planung-dfv-outdoorsaison-2027/",
+      "summary": "An exciting year with many ultimate events is coming to an end. But it doesn't take long until the next highlight...",
+      "source": "Deutscher Frisbeesport-Verband",
+      "source_key": "dfv",
+      "region": "Germany",
+      "lang": "de",
+      "published": "2026-12-17",
+      "added": "2026-12-21",
+      "original_title": "Planung DFV-Outdoorsaison 2027",
+      "original_summary": "Ein aufregendes Jahr mit vielen Ultimate-Events neigt sich dem Ende zu. Aber bis zum nächsten Highlight muss gar nicht lange …",
+      "translated": true
     },
     {
       "title": "2027 JAPAN ULTIMATE SPRING CAMP Official Website",
