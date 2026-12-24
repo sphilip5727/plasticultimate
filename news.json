@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-21",
-  "count": 336,
+  "updated": "2026-12-24",
+  "count": 338,
   "articles": [
+    {
+      "title": "BIJOUX ET COUVRE-CHEFS : PENSEZ À VÉRIFIER VOTRE ÉQUIPEMENT !",
+      "url": "https://www.ff-flyingdisc.fr/2026/12/23/bijoux-et-couvre-chefs-pensez-a-verifier-votre-equipement/",
+      "summary": "Sur un terrain d’Ultimate, certains accessoires peuvent présenter des risques de blessures, pour soi-même comme pour les autres. BIJOUX : ATTENTION AUX ACCROCHAGES : Bagues, montres, bracelets, colliers, boucles d’oreilles ou piercings saillants peuvent…",
+      "source": "FFDF France",
+      "source_key": "ffdf",
+      "region": "France",
+      "lang": "fr",
+      "published": "2026-12-23",
+      "added": "2026-12-24",
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/12/Protection.png"
+    },
     {
       "title": "WFDF and PDGA Sign Memorandum of Understanding to Advance Disc Golf Worldwide",
       "url": "https://wfdf.sport/2026/12/wfdf-and-pdga-sign-memorandum-of-understanding-to-advance-disc-golf-worldwide/",
@@ -139,6 +151,17 @@
       "original_title": "2027 JAPAN ULTIMATE SPRING CAMP Official Website",
       "original_summary": "Purpose The 2027 Japan Ultimate Spring Camp is a match-format training camp aimed at improving the competitive",
       "translated": true
+    },
+    {
+      "title": "2. inklusives Ultimate Hat-Turnier in Aschaffenburg",
+      "url": "https://www.frisbeesportverband.de/2-inklusives-ultimate-hat-turnier-in-aschaffenburg/",
+      "summary": "Kurz vor Weihnachten 2026 veranstaltete das Inklusionssportzentrum Alzenau/Rhein-Main (ISZ) zum zweiten Mal ein Ultimate Hat-Turnier. Den Kern der Veranstaltung bildet …",
+      "source": "Deutscher Frisbeesport-Verband",
+      "source_key": "dfv",
+      "region": "Germany",
+      "lang": "de",
+      "published": "2026-12-17",
+      "added": "2026-12-24"
     },
     {
       "title": "Applications Open for Head Coach of Women’s U-20 National Team",
