@@ -1,18 +1,33 @@
 {
-  "updated": "2026-12-24",
-  "count": 338,
+  "updated": "2026-12-28",
+  "count": 339,
   "articles": [
     {
-      "title": "BIJOUX ET COUVRE-CHEFS : PENSEZ À VÉRIFIER VOTRE ÉQUIPEMENT !",
+      "title": "WFDF Strengthens Engagement with Portuguese Speaking Olympic Committees at ACOLOP General Assembly in Macau",
+      "url": "https://wfdf.sport/2026/12/wfdf-strengthens-engagement-with-portuguese-speaking-olympic-committees-at-acolop-general-assembly-in-macau/",
+      "summary": "WFDF strengthens its engagement with Portuguese-speaking National Olympic Committees through participation in the ACOLOP General Assembly in Macau, promoting the development of Flying Disc Sports across Lusophone countries.",
+      "source": "WFDF",
+      "source_key": "wfdf",
+      "region": "Global",
+      "lang": "en",
+      "published": "2026-12-28",
+      "added": "2026-12-28",
+      "image": "https://wfdf.sport/wp-content/uploads/2026/12/ACOLOP-general-assembly-2026-scaled.jpg"
+    },
+    {
+      "title": "JEWELRY AND HEADWEAR: REMEMBER CHECKING YOUR EQUIPMENT!",
       "url": "https://www.ff-flyingdisc.fr/2026/12/23/bijoux-et-couvre-chefs-pensez-a-verifier-votre-equipement/",
-      "summary": "Sur un terrain d’Ultimate, certains accessoires peuvent présenter des risques de blessures, pour soi-même comme pour les autres. BIJOUX : ATTENTION AUX ACCROCHAGES : Bagues, montres, bracelets, colliers, boucles d’oreilles ou piercings saillants peuvent…",
+      "summary": "On an Ultimate court, certain accessories can present a risk of injury, to yourself and others. JEWELRY: BE CAREFUL OF SNAPSHOT: Rings, watches, bracelets, necklaces, earrings or protruding piercings can…",
       "source": "FFDF France",
       "source_key": "ffdf",
       "region": "France",
       "lang": "fr",
       "published": "2026-12-23",
       "added": "2026-12-24",
-      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/12/Protection.png"
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/12/Protection.png",
+      "original_title": "BIJOUX ET COUVRE-CHEFS : PENSEZ À VÉRIFIER VOTRE ÉQUIPEMENT !",
+      "original_summary": "Sur un terrain d’Ultimate, certains accessoires peuvent présenter des risques de blessures, pour soi-même comme pour les autres. BIJOUX : ATTENTION AUX ACCROCHAGES : Bagues, montres, bracelets, colliers, boucles d’oreilles ou piercings saillants peuvent…",
+      "translated": true
     },
     {
       "title": "WFDF and PDGA Sign Memorandum of Understanding to Advance Disc Golf Worldwide",
@@ -153,15 +168,18 @@
       "translated": true
     },
     {
-      "title": "2. inklusives Ultimate Hat-Turnier in Aschaffenburg",
+      "title": "2nd inclusive Ultimate Hat tournament in Aschaffenburg",
       "url": "https://www.frisbeesportverband.de/2-inklusives-ultimate-hat-turnier-in-aschaffenburg/",
-      "summary": "Kurz vor Weihnachten 2026 veranstaltete das Inklusionssportzentrum Alzenau/Rhein-Main (ISZ) zum zweiten Mal ein Ultimate Hat-Turnier. Den Kern der Veranstaltung bildet …",
+      "summary": "Shortly before Christmas 2026, the Alzenau/Rhein-Main Inclusion Sports Center (ISZ) held an Ultimate Hat tournament for the second time. The core of the event is…",
       "source": "Deutscher Frisbeesport-Verband",
       "source_key": "dfv",
       "region": "Germany",
       "lang": "de",
       "published": "2026-12-17",
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "original_title": "2. inklusives Ultimate Hat-Turnier in Aschaffenburg",
+      "original_summary": "Kurz vor Weihnachten 2026 veranstaltete das Inklusionssportzentrum Alzenau/Rhein-Main (ISZ) zum zweiten Mal ein Ultimate Hat-Turnier. Den Kern der Veranstaltung bildet …",
+      "translated": true
     },
     {
       "title": "Applications Open for Head Coach of Women’s U-20 National Team",
