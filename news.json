@@ -1,7 +1,48 @@
 {
-  "updated": "2026-12-28",
-  "count": 339,
+  "updated": "2026-12-31",
+  "count": 342,
   "articles": [
+    {
+      "title": "Regarding the system design for the 2027 sponsored competition",
+      "url": "https://www.jfda.or.jp/2026/12/31/official-events-structure-2027/",
+      "summary": "We would like to inform you about the system design for the 2027 competition as follows. We aim to create an environment that makes it easier to participate in competitions, so if you have any opinions or questions, please send them to us using our…",
+      "source": "Japan Flying Disc Association",
+      "source_key": "jfda",
+      "region": "Japan",
+      "lang": "ja",
+      "published": "2026-12-31",
+      "added": "2026-12-31",
+      "original_title": "2027年度主催競技会 制度設計について",
+      "original_summary": "2027年度主催競技会の制度設計について、以下の通りお知らせいたします。より競技に取り組みやすい環境構築を目指していきますので、ご意見・ご質問がありましたら、当協会ご意見フォーム／お問い合わせフォームよりお送りください。",
+      "translated": true
+    },
+    {
+      "title": "WFDF Development Initiatives Strengthen Communities and Expand Global Participation in 2026",
+      "url": "https://wfdf.sport/2026/12/wfdf-development-initiatives-strengthen-communities-and-expand-global-participation-in-2026/",
+      "summary": "WFDF highlights 24 development initiatives across 18 countries in 2026, showcasing the global impact of Flying Disc Sports in promoting youth participation, gender equality, social inclusion and grassroots community development.",
+      "source": "WFDF",
+      "source_key": "wfdf",
+      "region": "Global",
+      "lang": "en",
+      "published": "2026-12-29",
+      "added": "2026-12-31",
+      "image": "https://wfdf.sport/wp-content/uploads/2026/12/%C2%AENF-NED-NGO-Youth-Ultimate-Foundation-scaled.jpg"
+    },
+    {
+      "title": "FDGC 2027: request your wild card until January 13",
+      "url": "https://www.ff-flyingdisc.fr/2026/12/29/fdgc-2027-demandez-votre-wild-card-jusquau-13-janvier/",
+      "summary": "The first 116 places for the 2027 French Disc Golf Championships (FDGC) are allocated. Are you not on the list? You can request a wild card until January 13, 2027 inclusive. The FDGC 2027 will take place in Larra (Haute-Garonne) on the 27th…",
+      "source": "FFDF France",
+      "source_key": "ffdf",
+      "region": "France",
+      "lang": "fr",
+      "published": "2026-12-29",
+      "added": "2026-12-31",
+      "image": "https://www.ff-flyingdisc.fr/wp-content/uploads/2026/12/b791f4b4-8003-4e5b-9e0a-4fc3bf4168d5.png",
+      "original_title": "FDGC 2027 : demandez votre wild card jusqu’au 13 janvier",
+      "original_summary": "Les 116 premières places pour les Championnats de France de Disc Golf (FDGC) 2027 sont attribuées. Vous n’êtes pas dans la liste ? Vous pouvez demander une wild card jusqu’au 13 janvier 2027 inclus. Les FDGC 2027 se dérouleront à Larra (Haute-Garonne) les 27…",
+      "translated": true
+    },
     {
       "title": "WFDF Strengthens Engagement with Portuguese Speaking Olympic Committees at ACOLOP General Assembly in Macau",
       "url": "https://wfdf.sport/2026/12/wfdf-strengthens-engagement-with-portuguese-speaking-olympic-committees-at-acolop-general-assembly-in-macau/",
@@ -154,20 +195,6 @@
       "translated": true
     },
     {
-      "title": "2027 JAPAN ULTIMATE SPRING CAMP Official Website",
-      "url": "https://www.jfda.or.jp/2026/12/17/2027-japan-ultimate-spring-camp-official-website/",
-      "summary": "Purpose: The 2027 Japan Ultimate Spring Camp is a match-format training camp aimed at improving competitive",
-      "source": "Japan Flying Disc Association",
-      "source_key": "jfda",
-      "region": "Japan",
-      "lang": "ja",
-      "published": "2026-12-17",
-      "added": "2026-12-17",
-      "original_title": "2027 JAPAN ULTIMATE SPRING CAMP Official Website",
-      "original_summary": "Purpose The 2027 Japan Ultimate Spring Camp is a match-format training camp aimed at improving the competitive",
-      "translated": true
-    },
-    {
       "title": "2nd inclusive Ultimate Hat tournament in Aschaffenburg",
       "url": "https://www.frisbeesportverband.de/2-inklusives-ultimate-hat-turnier-in-aschaffenburg/",
       "summary": "Shortly before Christmas 2026, the Alzenau/Rhein-Main Inclusion Sports Center (ISZ) held an Ultimate Hat tournament for the second time. The core of the event is…",
@@ -179,6 +206,20 @@
       "added": "2026-12-24",
       "original_title": "2. inklusives Ultimate Hat-Turnier in Aschaffenburg",
       "original_summary": "Kurz vor Weihnachten 2026 veranstaltete das Inklusionssportzentrum Alzenau/Rhein-Main (ISZ) zum zweiten Mal ein Ultimate Hat-Turnier. Den Kern der Veranstaltung bildet …",
+      "translated": true
+    },
+    {
+      "title": "2027 JAPAN ULTIMATE SPRING CAMP Official Website",
+      "url": "https://www.jfda.or.jp/2026/12/17/2027-japan-ultimate-spring-camp-official-website/",
+      "summary": "Purpose: The 2027 Japan Ultimate Spring Camp is a match-format training camp aimed at improving competitive",
+      "source": "Japan Flying Disc Association",
+      "source_key": "jfda",
+      "region": "Japan",
+      "lang": "ja",
+      "published": "2026-12-17",
+      "added": "2026-12-17",
+      "original_title": "2027 JAPAN ULTIMATE SPRING CAMP Official Website",
+      "original_summary": "Purpose The 2027 Japan Ultimate Spring Camp is a match-format training camp aimed at improving the competitive",
       "translated": true
     },
     {
